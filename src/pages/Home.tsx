@@ -1,15 +1,14 @@
 import { useMemo } from 'react';
-import { Link, useNavigate } from 'react-router-dom';
-import { Compass, Flag, Landmark, Gamepad2, BarChart3, ArrowRight, Target, Play, RotateCcw, CalendarDays } from 'lucide-react';
+import { Link } from 'react-router-dom';
+import { Compass, Flag, Landmark, Gamepad2, BarChart3, ArrowRight, RotateCcw, CalendarDays } from 'lucide-react';
 import { useWeakCounts } from '../components/MistakeReview';
 import { useData } from '../components/useData';
 import { ERAS, fmtRange, shortEraName } from '../data/eras';
-import { WorldMap } from '../components/WorldMap';
+import { DailyChallenge } from '../components/DailyChallenge';
 import { CountrySearch } from '../components/CountrySearch';
-import { ButtonLink, Card, SourceNote } from '../components/ui';
+import { Card } from '../components/ui';
 import { COUNTRIES, countryPath, getCountry, todaysCountry, type Country } from '../data/countries';
 import { sovereignIn } from '../lib/regions';
-import { fmtPeople } from '../lib/format';
 
 const SECTIONS = [
   { to: '/explore', icon: Compass, title: 'Explore', text: 'Browse the world map region by region.' },
@@ -74,7 +73,6 @@ function WeakSpotsChip() {
 }
 
 export function Home() {
-  const navigate = useNavigate();
   const today = todaysCountry();
   const region = today.region.toLowerCase();
   const neighbour = nextDoor(today);
@@ -85,38 +83,15 @@ export function Home() {
       <section className="hero container" aria-labelledby="hero-h">
         <div className="hero-grid">
           <div className="hero-copy">
-            <Link to={`/games/find-on-map?region=${region}&start=${today.cca3}`} className="sticker sticker-coral hero-sticker">
-              <Target size={16} strokeWidth={2.5} aria-hidden="true" /> Today: can you find {today.name}?
-            </Link>
             <h1 id="hero-h">Know the world better than your friends.</h1>
-            <p className="hero-lede">Open any country, learn the good stuff, then prove it in quizzes and map games.</p>
-            <CountrySearch placeholder="Search any country…" />
-            <div className="hero-actions">
-              <ButtonLink to={`/games/find-on-map?region=${region}&start=${today.cca3}`} variant="primary">
-                <Play size={18} strokeWidth={2.5} aria-hidden="true" /> Play today's challenge
-              </ButtonLink>
-              <ButtonLink to="/explore">Explore the map</ButtonLink>
-            </div>
-            <WeakSpotsChip />
+            <p className="hero-lede">A new country to find every day. Every country to explore. Games that remember what you got wrong.</p>
           </div>
-
-          <div className="hero-map">
-            <div className="hero-map-stage">
-            <WorldMap
-              label={`World map with today's country, ${today.name}, highlighted. Select any country to open its profile, or use the search box.`}
-              onSelect={(code) => navigate(`/countries/${code.toLowerCase()}`)}
-              classFor={(code) => (code === today.cca3 ? 'active' : undefined)}
-              pin={today.cca3}
-            />
-            <Link to={countryPath(today)} className="sticker hero-map-label">Today's country: {today.name}</Link>
-            <div className="hero-map-facts">
-              {today.capital[0] && <span className="sticker sticker-flat">Capital · {today.capital[0]}</span>}
-              {today.population && <span className="sticker sticker-flat sticker-sun">{fmtPeople(today.population.value)} people</span>}
-            </div>
-            </div>
-            <div className="map-caption">
-              <span className="muted">Tap any country to open its profile</span>
-              <SourceNote sources={today.population ? ['natural-earth', today.population.source] : ['natural-earth']} />
+          <DailyChallenge />
+          <div className="hero-more">
+            <CountrySearch placeholder="Search any country…" />
+            <div className="hero-links">
+              <Link className="text-link" to="/explore">Explore the map <ArrowRight size={16} aria-hidden="true" /></Link>
+              <WeakSpotsChip />
             </div>
           </div>
         </div>
