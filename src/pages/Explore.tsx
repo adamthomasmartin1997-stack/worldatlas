@@ -4,6 +4,8 @@ import { WorldMap } from '../components/WorldMap';
 import { CountrySearch } from '../components/CountrySearch';
 import { PageHeader, SourceNote } from '../components/ui';
 import { COUNTRIES, REGIONS, countryPath } from '../data/countries';
+import { THEMES, themePath } from '../data/geography';
+import { ArrowRight } from 'lucide-react';
 
 export function Explore() {
   const [params, setParams] = useSearchParams();
@@ -34,7 +36,21 @@ export function Explore() {
           <SourceNote sources={['natural-earth']}>Some disputed areas are shown without a profile.</SourceNote>
         </div>
       </div>
-      <section className="section container" aria-labelledby="list-h">
+      <section className="section container" id="geography" aria-labelledby="geo-h">
+        <h2 id="geo-h">Geography</h2>
+        <p className="muted">Mountains, coastlines and natural wonders, country by country.</p>
+        <ul className="geo-themes">
+          {THEMES.map((t) => (
+            <li key={t.slug}>
+              <Link to={themePath(t)} className="card geo-theme">
+                <span className="geo-theme-name">{t.name} <ArrowRight size={18} aria-hidden="true" /></span>
+                <span className="muted">{t.blurb}</span>
+              </Link>
+            </li>
+          ))}
+        </ul>
+      </section>
+      <section className="section container" style={{ paddingTop: 0 }} aria-labelledby="list-h">
         <div className="list-head">
           <h2 id="list-h">{inRegion.length} countries and territories</h2>
           <CountrySearch label="Search all countries" />

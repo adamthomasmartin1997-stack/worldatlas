@@ -36,6 +36,7 @@ const NameTheCapitals = page(() => import('./pages/games/NameTheCapitals'), 'Nam
 const Data = page(() => import('./pages/Data'), 'Data');
 const DataSources = page(() => import('./pages/DataSources'), 'DataSources');
 const DataTopic = page(() => import('./pages/DataTopic'), 'DataTopic');
+const ExploreTheme = page(() => import('./pages/ExploreTheme'), 'ExploreTheme');
 const NotFound = page(() => import('./pages/NotFound'), 'NotFound');
 const DeepDive = page(() => import('./pages/DeepDive'), 'DeepDive');
 
@@ -52,6 +53,7 @@ const router = createRouter([
     children: [
       { path: '/', element: <Home /> },
       { path: '/explore', element: <Explore /> },
+      { path: '/explore/:theme', element: <ExploreTheme /> },
       { path: '/countries', element: <Countries /> },
       { path: '/countries/:code', element: <CountryProfile /> },
       { path: '/countries/:code/quiz/:topic', element: <CountryQuiz /> },

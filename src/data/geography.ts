@@ -1,0 +1,95 @@
+// The Geography themes in Explore. Everything here is read from countries.json and
+// heritage.json (Wikidata, mledoze/countries); the only working-out is which landlocked
+// countries are "double landlocked" (every neighbour is landlocked too), which says so on its page.
+import { REGIONS, SOVEREIGN, fmt, type Country } from './countries';
+import type { Measure } from './measures';
+
+export interface Theme { slug: string; name: string; blurb: string }
+
+export const THEMES: Theme[] = [
+  { slug: 'mountains', name: 'Highest and lowest points', blurb: 'The top of every country, and the places that sit below sea level.' },
+  { slug: 'landlocked', name: 'Landlocked countries', blurb: 'The countries with no coast at all, and the two that are surrounded by them.' },
+  { slug: 'natural-wonders', name: 'Natural wonders', blurb: 'World Heritage Sites picked for their nature: reefs, volcanoes, forests and canyons.' },
+];
+
+export const getTheme = (slug: string | undefined) => THEMES.find((t) => t.slug === slug);
+export const themePath = (t: Theme) => `/explore/${t.slug}`;
+
+const metres = (v: number) => `${fmt.format(Math.round(v))} m`;
+
+/** Each country's highest point, as a measure so the Data map helpers (ranking, key) can be reused. */
+export const HIGHEST_POINT: Measure = {
+  slug: 'highest-point', name: 'Highest point', group: 'Planet', unit: 'metres above sea level',
+  explain: 'The height of the highest place in each country.',
+  get: (c) => (c.highestPoint?.elevation != null ? { value: c.highestPoint.elevation, source: 'wikidata' } : null),
+  format: metres, short: (v) => fmt.format(Math.round(v)), sources: ['wikidata'],
+};
+
+/**
+ * The lowest dry land on Earth is the shore of the Dead Sea, about 430 m below sea level.
+ * Wikidata gives some coastal countries a point on the sea bed instead (Greece: Calypso Deep,
+ * −5,269 m), which isn't land, so anything deeper than this is left out.
+ */
+const LOWEST_DRY_LAND = -450;
+
+export interface LowPlace { country: Country; name: string; elevation: number }
+
+/** Countries whose lowest point on land is below sea level, lowest first. */
+export function belowSeaLevel(countries: Country[] = SOVEREIGN): LowPlace[] {
+  return countries
+    .flatMap((c) => {
+      const lp = c.lowestPoint;
+      return lp && lp.elevation != null && lp.elevation < 0 && lp.elevation >= LOWEST_DRY_LAND ? [{ country: c, name: lp.name, elevation: lp.elevation }] : [];
+    })
+    .sort((a, b) => a.elevation - b.elevation || a.country.name.localeCompare(b.country.name));
+}
+
+/** Landlocked countries (no coast on the open sea), by name. */
+export function landlockedCountries(countries: Country[] = SOVEREIGN): Country[] {
+  return countries.filter((c) => c.landlocked).sort((a, b) => a.name.localeCompare(b.name));
+}
+
+/** Landlocked countries whose neighbours are all landlocked too, so reaching the sea means crossing two borders. */
+export function doubleLandlocked(countries: Country[] = SOVEREIGN): Country[] {
+  const inland = new Set(landlockedCountries(countries).map((c) => c.cca3));
+  const byCode = new Map(countries.map((c) => [c.cca3, c]));
+  return landlockedCountries(countries).filter((c) => c.borders.length > 0 && c.borders.every((b) => !byCode.has(b) || inland.has(b)));
+}
+
+/** How many landlocked countries each region has, most first. */
+export function landlockedByRegion(countries: Country[] = SOVEREIGN) {
+  return REGIONS.map((region) => ({
+    region,
+    total: countries.filter((c) => c.region === region).length,
+    list: landlockedCountries(countries).filter((c) => c.region === region),
+  })).sort((a, b) => b.list.length - a.list.length || a.region.localeCompare(b.region));
+}
+
+// ---- Natural wonders --------------------------------------------------------------------------
+
+export interface HeritageFile { retrieved: string; countries: Record<string, { n: string; lat: number; lon: number; kind: string; shared?: 1 }[]> }
+export interface Wonder { name: string; lat: number; lon: number; kind: 'natural' | 'mixed'; countries: Country[] }
+
+const cap = (s: string) => s[0].toUpperCase() + s.slice(1);
+
+/**
+ * The natural and mixed (nature and culture) sites in heritage.json, one entry per site even when
+ * it crosses a border, sorted by name. Only sovereign countries are counted.
+ */
+export function naturalWonders(file: HeritageFile, countries: Country[] = SOVEREIGN): Wonder[] {
+  const byCode = new Map(countries.map((c) => [c.cca3, c]));
+  const sites = new Map<string, Wonder>();
+  for (const [code, list] of Object.entries(file.countries)) {
+    const country = byCode.get(code);
+    if (!country) continue;
+    for (const s of list) {
+      if (s.kind !== 'natural' && s.kind !== 'mixed') continue;
+      const key = s.n.toLowerCase();
+      const seen = sites.get(key);
+      if (seen) { if (!seen.countries.includes(country)) seen.countries.push(country); continue; }
+      sites.set(key, { name: cap(s.n), lat: s.lat, lon: s.lon, kind: s.kind, countries: [country] });
+    }
+  }
+  for (const w of sites.values()) w.countries.sort((a, b) => a.name.localeCompare(b.name));
+  return [...sites.values()].sort((a, b) => a.name.localeCompare(b.name));
+}

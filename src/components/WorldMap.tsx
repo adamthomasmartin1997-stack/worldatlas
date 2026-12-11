@@ -27,6 +27,16 @@ function NumberPin({ at, n }: { at: [number, number]; n: number }) {
   );
 }
 
+/** Small dots for many places at once, kept the same size on screen at any zoom. */
+function MapDots({ dots }: { dots: { xy: [number, number]; className?: string }[] }) {
+  const k = useZoomScale();
+  return (
+    <g className="map-dots" aria-hidden="true">
+      {dots.map((d, i) => <circle key={i} cx={d.xy[0]} cy={d.xy[1]} r={5 / k} strokeWidth={1.5 / k} className={d.className} />)}
+    </g>
+  );
+}
+
 const WIDTH = 960;
 
 /** Transcontinental countries left out when framing a region, so Europe isn't stretched to the Pacific. */
@@ -57,17 +67,19 @@ export interface WorldMapProps {
   pin?: string;
   /** Places to mark, as [lat, lon]. With a number `n` they show as numbered markers (listed beside the map); without, as a pin. */
   points?: { at: [number, number]; n?: number }[];
+  /** Many small places to mark, as [lat, lon] with a class (e.g. a kind). Drawn as small dots, not pins. */
+  dots?: { at: [number, number]; className?: string }[];
   aspect?: number;
 }
 
-function WorldMapInner({ label, onSelect, classFor, focus, hideNames, onlyFocusRegion, pin, points, aspect = 0.5 }: WorldMapProps) {
+function WorldMapInner({ label, onSelect, classFor, focus, hideNames, onlyFocusRegion, pin, points, dots, aspect = 0.5 }: WorldMapProps) {
   const { features, error } = useWorld();
   const frame = useRef<HTMLDivElement>(null);
   const [tip, setTip] = useState<{ x: number; y: number; text: string } | null>(null);
   const height = Math.round(WIDTH * aspect);
 
-  const { paths, pinAt, marks } = useMemo(() => {
-    if (!features) return { paths: [], pinAt: null, marks: [] };
+  const { paths, pinAt, marks, dotMarks } = useMemo(() => {
+    if (!features) return { paths: [], pinAt: null, marks: [], dotMarks: [] };
     const focusSet = new Set(focus ?? []);
     const regions = new Set([...focusSet].map((c) => getCountry(c)?.region));
     const visible = features.filter((f) => {
@@ -86,8 +98,9 @@ function WorldMapInner({ label, onSelect, classFor, focus, hideNames, onlyFocusR
     const pinCountry = getCountry(pin);
     const pinAt = pinCountry ? projection([pinCountry.latlng[1], pinCountry.latlng[0]]) : null;
     const marks = (points ?? []).map((p) => ({ xy: projection([p.at[1], p.at[0]]), n: p.n })).filter((m): m is { xy: [number, number]; n: number | undefined } => Boolean(m.xy));
-    return { paths: visible.map((f: CountryFeature) => ({ f, d: path(f) ?? '' })), pinAt, marks };
-  }, [features, focus, height, onlyFocusRegion, pin, points]);
+    const dotMarks = (dots ?? []).map((p) => ({ xy: projection([p.at[1], p.at[0]]), className: p.className })).filter((m): m is { xy: [number, number]; className: string | undefined } => Boolean(m.xy));
+    return { paths: visible.map((f: CountryFeature) => ({ f, d: path(f) ?? '' })), pinAt, marks, dotMarks };
+  }, [features, focus, height, onlyFocusRegion, pin, points, dots]);
 
   if (error) return <div className="map-frame map-loading" role="alert">{error}</div>;
   if (!features) return <div className="map-frame map-loading">Loading map…</div>;
@@ -117,6 +130,7 @@ function WorldMapInner({ label, onSelect, classFor, focus, hideNames, onlyFocusR
             />
           );
         })}
+        {dotMarks.length > 0 && <MapDots dots={dotMarks} />}
         {pinAt && <MapPin at={pinAt as [number, number]} />}
         {marks.map((m, i) => (m.n ? <NumberPin key={i} at={m.xy} n={m.n} /> : <MapPin key={i} at={m.xy} />))}
       </ZoomableSvg>

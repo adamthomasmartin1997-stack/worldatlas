@@ -30,7 +30,7 @@ export function MeasureNav({ current }: { current?: string }) {
   );
 }
 
-function Legend({ cuts, m }: { cuts: number[]; m: Measure }) {
+export function Legend({ cuts, m }: { cuts: number[]; m: Measure }) {
   const labels = [
     `Under ${m.short(cuts[0])}`,
     ...cuts.slice(0, -1).map((c, i) => `${m.short(c)} to ${m.short(cuts[i + 1])}`),

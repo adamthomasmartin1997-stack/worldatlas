@@ -800,3 +800,24 @@ a.chip:hover { color: var(--ink); background: var(--sun); background: var(--tint
 .rank-links a:hover { background: var(--tint-sun); color: var(--ink); }
 .rank-links-n { font-family: var(--font-pen); color: var(--pen); font-size: var(--text-xl); min-width: 3.2rem; }
 .rank-links .muted { font-weight: 400; }
+
+/* Explore → Geography themes */
+.geo-themes { list-style: none; margin: var(--space-4) 0 0; padding: 0; display: grid; gap: var(--space-4); grid-template-columns: 1fr; }
+@media (min-width: 640px) { .geo-themes { grid-template-columns: repeat(3, 1fr); } }
+.geo-theme { display: grid; gap: var(--space-2); height: 100%; padding: var(--space-4); color: var(--ink); text-decoration: none; transition: background var(--ease); }
+.geo-theme:hover { background: var(--tint-sun); color: var(--ink); }
+.geo-theme-name { display: inline-flex; align-items: center; gap: var(--space-2); font-family: var(--font-display); font-weight: 900; font-stretch: 125%; font-size: var(--text-lg); line-height: 1.2; }
+.geo-note { color: var(--pen); font-size: var(--text-lg); margin: var(--space-4) 0 0; transform: rotate(-2deg); }
+.geo-place { display: flex; flex-wrap: wrap; gap: 0 var(--space-2); align-items: baseline; padding: var(--space-1) 0; }
+.geo-place strong { color: var(--ink); }
+.map-dots circle { stroke: var(--ink); pointer-events: none; }
+.map-dots .dot-natural, .geo-dot.dot-natural { fill: var(--green); background: var(--green); }
+.map-dots .dot-mixed, .geo-dot.dot-mixed { fill: var(--sun); background: var(--sun); }
+.geo-dot { display: inline-block; width: 14px; height: 14px; border-radius: 50%; border: 2px solid var(--ink); flex: none; }
+.geo-wonders { list-style: none; margin: 0; padding: 0; display: grid; gap: var(--space-2); grid-template-columns: 1fr; }
+@media (min-width: 1025px) { .geo-wonders { grid-template-columns: repeat(2, 1fr); column-gap: var(--space-6); } }
+.geo-wonders li { padding: var(--space-2) 0; border-bottom: 1px solid var(--line); }
+.geo-countries { display: block; font-size: var(--text-sm); }
+.geo-countries a { display: inline-block; min-height: 32px; line-height: 32px; }
+.geo-tag { margin-left: var(--space-2); vertical-align: middle; }
+.bar-sub { display: block; font-weight: 400; font-size: var(--text-sm); color: var(--ink-muted); line-height: 1.3; }
