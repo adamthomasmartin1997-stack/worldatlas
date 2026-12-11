@@ -1,11 +1,12 @@
 import { useMemo, useState } from 'react';
 import { useSearchParams } from 'react-router-dom';
 import { QuizRunner } from '../../components/QuizRunner';
+import { GameSettings } from '../../components/GameSettings';
 import { RegionPicker } from '../../components/RegionPicker';
 import { DifficultyPicker } from '../../components/DifficultyPicker';
 import { PageHeader, ButtonLink, SourceNote } from '../../components/ui';
 import { countryPath } from '../../data/countries';
-import { parseDifficulty, pickDistractors, pickTargets, sizeSimilarity, type Difficulty } from '../../lib/difficulty';
+import { parseDifficulty, pickDistractors, pickTargets, sizeSimilarity, type Difficulty, difficultyLabel } from '../../lib/difficulty';
 import { shuffleOptions, type Question } from '../../lib/quiz';
 import { parseRegion, sovereignIn, type RegionKey } from '../../lib/regions';
 
@@ -35,8 +36,10 @@ export function Silhouettes() {
         <p className="muted">Name the country from its outline alone. Far-off islands and overseas regions are left out.</p>
       </PageHeader>
       <div className="container play-body">
-        <RegionPicker value={region.key} onChange={(k) => set({ region: k })} />
-        <DifficultyPicker value={level} onChange={(d) => set({ level: d })} />
+        <GameSettings summary={`${region.label} · ${difficultyLabel(level)}`}>
+          <RegionPicker value={region.key} onChange={(k) => set({ region: k })} />
+          <DifficultyPicker value={level} onChange={(d) => set({ level: d })} />
+        </GameSettings>
         <QuizRunner key={`${region.key}-${level}-${round}`} questions={questions} gameId={`silhouettes-${region.key}-${level}`} onRestart={() => setRound((r) => r + 1)} resultsExtra={<ButtonLink to="/games">More games</ButtonLink>} />
         <SourceNote sources={['natural-earth']}>Outlines are not to scale with each other.</SourceNote>
       </div>

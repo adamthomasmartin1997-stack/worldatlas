@@ -2,13 +2,14 @@ import { useMemo, useState } from 'react';
 import { Link, useSearchParams } from 'react-router-dom';
 import { Flag, RotateCcw, Undo2 } from 'lucide-react';
 import { CountrySearch } from '../../components/CountrySearch';
+import { GameSettings } from '../../components/GameSettings';
 import { DifficultyPicker } from '../../components/DifficultyPicker';
 import { WorldMap } from '../../components/WorldMap';
 import { PageHeader, SourceNote } from '../../components/ui';
 import { SOVEREIGN, countryPath, getCountry, type Country } from '../../data/countries';
 import { shuffle } from '../../lib/answers';
 import { neighbours, shortestPath } from '../../lib/borders';
-import { fameOf, parseDifficulty, type Difficulty } from '../../lib/difficulty';
+import { fameOf, parseDifficulty, type Difficulty, difficultyLabel } from '../../lib/difficulty';
 import { saveBest } from '../../lib/progress';
 
 // How many border crossings the shortest route should take.
@@ -78,7 +79,9 @@ export function BorderChain() {
         <p className="muted">Travel overland from one country to another. Each country you name must share a land border with the last one.</p>
       </PageHeader>
       <div className="container play-body">
-        <DifficultyPicker blurbs={{ easy: 'Well-known countries, two or three borders apart.', medium: 'Any countries, four or five borders apart.', hard: 'Long routes of six or more border crossings.' }} value={level} onChange={(d) => { setParams({ level: d }); reset(); }} />
+        <GameSettings summary={`Level: ${difficultyLabel(level)}`}>
+          <DifficultyPicker blurbs={{ easy: 'Well-known countries, two or three borders apart.', medium: 'Any countries, four or five borders apart.', hard: 'Long routes of six or more border crossings.' }} value={level} onChange={(d) => { setParams({ level: d }); reset(); }} />
+        </GameSettings>
         <div className="quiz-card chain">
           <h2 className="quiz-question">From {puzzle.from.name} to {puzzle.to.name}</h2>
           <p className="muted">The shortest route crosses {par} border{par > 1 ? 's' : ''}.</p>

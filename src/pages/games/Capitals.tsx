@@ -1,11 +1,12 @@
 import { useMemo, useState } from 'react';
 import { useSearchParams } from 'react-router-dom';
 import { QuizRunner } from '../../components/QuizRunner';
+import { GameSettings } from '../../components/GameSettings';
 import { RegionPicker } from '../../components/RegionPicker';
 import { DifficultyPicker } from '../../components/DifficultyPicker';
 import { PageHeader, ButtonLink } from '../../components/ui';
 import { countryPath } from '../../data/countries';
-import { parseDifficulty, pickDistractors, pickTargets, type Difficulty } from '../../lib/difficulty';
+import { parseDifficulty, pickDistractors, pickTargets, type Difficulty, difficultyLabel } from '../../lib/difficulty';
 import { shuffleOptions, type Question } from '../../lib/quiz';
 import { parseRegion, sovereignIn, type RegionKey } from '../../lib/regions';
 
@@ -31,8 +32,10 @@ export function Capitals() {
     <div className="dark play-screen">
       <PageHeader dark crumbs={[{ to: '/games', label: 'Games' }, { label: 'Capitals' }]} title={`Capitals: ${region.label}`} />
       <div className="container play-body">
-        <RegionPicker value={region.key} onChange={(k) => set({ region: k })} />
-        <DifficultyPicker value={level} onChange={(d) => set({ level: d })} />
+        <GameSettings summary={`${region.label} · ${difficultyLabel(level)}`}>
+          <RegionPicker value={region.key} onChange={(k) => set({ region: k })} />
+          <DifficultyPicker value={level} onChange={(d) => set({ level: d })} />
+        </GameSettings>
         <QuizRunner key={`${region.key}-${level}-${round}`} questions={questions} gameId={`capitals-${region.key}-${level}`} onRestart={() => setRound((r) => r + 1)} resultsExtra={<ButtonLink to="/games">More games</ButtonLink>} />
       </div>
     </div>

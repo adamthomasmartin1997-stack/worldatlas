@@ -2,11 +2,12 @@ import { useEffect, useRef, useState } from 'react';
 import { Link, useSearchParams } from 'react-router-dom';
 import { Play, RotateCcw } from 'lucide-react';
 import { RegionPicker } from '../../components/RegionPicker';
+import { GameSettings } from '../../components/GameSettings';
 import { DifficultyPicker } from '../../components/DifficultyPicker';
 import { PageHeader, SourceNote } from '../../components/ui';
 import { countryPath, type Country } from '../../data/countries';
 import { formatTime, shuffle } from '../../lib/answers';
-import { flagSimilarity, flagUrl, parseDifficulty, pickDistractors, pickTargets, type Difficulty } from '../../lib/difficulty';
+import { flagSimilarity, flagUrl, parseDifficulty, pickDistractors, pickTargets, type Difficulty, difficultyLabel } from '../../lib/difficulty';
 import { getBest, saveBest } from '../../lib/progress';
 import { recordAnswer } from '../../lib/review';
 import { MistakeReview } from '../../components/MistakeReview';
@@ -85,11 +86,13 @@ export function SpeedRound() {
         <p className="muted">{SECONDS} seconds. Answer as many as you can. A wrong answer costs {PENALTY} seconds.</p>
       </PageHeader>
       <div className="container play-body">
-        <div className="segmented" role="group" aria-label="Game mode">
-          {(['flags', 'capitals'] as Mode[]).map((m) => <button key={m} className={mode === m ? 'on' : ''} aria-pressed={mode === m} disabled={status === 'playing'} onClick={() => set({ mode: m })}>{m === 'flags' ? 'Flags' : 'Capitals'}</button>)}
-        </div>
-        <RegionPicker value={region.key} onChange={(k) => set({ region: k })} disabled={status === 'playing'} />
-        {status !== 'playing' && <DifficultyPicker value={level} onChange={(d) => set({ level: d })} />}
+        <GameSettings summary={`${mode === 'flags' ? 'Flags' : 'Capitals'} · ${region.label} · ${difficultyLabel(level)}`}>
+          <div className="segmented" role="group" aria-label="Game mode">
+            {(['flags', 'capitals'] as Mode[]).map((m) => <button key={m} className={mode === m ? 'on' : ''} aria-pressed={mode === m} disabled={status === 'playing'} onClick={() => set({ mode: m })}>{m === 'flags' ? 'Flags' : 'Capitals'}</button>)}
+          </div>
+          <RegionPicker value={region.key} onChange={(k) => set({ region: k })} disabled={status === 'playing'} />
+          {status !== 'playing' && <DifficultyPicker value={level} onChange={(d) => set({ level: d })} />}
+        </GameSettings>
 
         <div className="game-bar">
           <div className="stat"><span className="stat-label">Correct</span><span className="stat-value">{right}</span></div>

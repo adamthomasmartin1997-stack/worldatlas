@@ -2,13 +2,14 @@ import { useEffect, useMemo, useRef, useState } from 'react';
 import { Link, useSearchParams } from 'react-router-dom';
 import { ArrowDown, ArrowRight, ArrowUp, Check, RotateCcw, X } from 'lucide-react';
 import { DifficultyPicker } from '../../components/DifficultyPicker';
+import { GameSettings } from '../../components/GameSettings';
 import { MistakeReview } from '../../components/MistakeReview';
 import { PageHeader, SourceNote } from '../../components/ui';
 import { getCountry } from '../../data/countries';
 import { ERAS, eraBySlug } from '../../data/eras';
 import { formatSpan, type HistoryEvent } from '../../data/events';
 import { useEvents } from '../../data/useEvents';
-import { parseDifficulty } from '../../lib/difficulty';
+import { parseDifficulty, difficultyLabel } from '../../lib/difficulty';
 import { saveBest } from '../../lib/progress';
 import { recordAnswer } from '../../lib/review';
 import { PER_ROUND, inOrder, marks, pickRound } from '../../lib/timelineGame';
@@ -71,18 +72,20 @@ export function TimelineGame() {
         <p className="muted">Put five real events in order, earliest at the top. Use the arrows to move them.</p>
       </PageHeader>
       <div className="container play-body">
-        <DifficultyPicker
-          value={level}
-          onChange={(d) => restart({ level: d })}
-          blurbs={{ easy: 'Famous events from all of history, at least a century apart.', medium: 'Events from one era, spread across it.', hard: 'Events close together in time. Know your dates!' }}
-        />
-        <label className="field inline timeline-era-pick">
-          <span>Era</span>
-          <select className="input" value={era?.slug ?? ''} onChange={(e) => restart({ era: e.target.value })}>
-            <option value="">{level === 'easy' ? 'All of history' : 'A different era each round'}</option>
-            {ERAS.slice(1).map((e) => <option key={e.slug} value={e.slug}>{e.name}</option>)}
-          </select>
-        </label>
+        <GameSettings summary={`${era?.name ?? (level === 'easy' ? 'All of history' : 'Any era')} · ${difficultyLabel(level)}`}>
+          <DifficultyPicker
+            value={level}
+            onChange={(d) => restart({ level: d })}
+            blurbs={{ easy: 'Famous events from all of history, at least a century apart.', medium: 'Events from one era, spread across it.', hard: 'Events close together in time. Know your dates!' }}
+          />
+          <label className="field inline timeline-era-pick">
+            <span>Era</span>
+            <select className="input" value={era?.slug ?? ''} onChange={(e) => restart({ era: e.target.value })}>
+              <option value="">{level === 'easy' ? 'All of history' : 'A different era each round'}</option>
+              {ERAS.slice(1).map((e) => <option key={e.slug} value={e.slug}>{e.name}</option>)}
+            </select>
+          </label>
+        </GameSettings>
 
         <div className="quiz-card timeline-game">
           {!all ? <p className="muted" role="status">Loading events…</p> : !events.length ? (

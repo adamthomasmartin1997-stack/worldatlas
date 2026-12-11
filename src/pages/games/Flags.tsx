@@ -1,11 +1,12 @@
 import { useMemo, useState } from 'react';
 import { useSearchParams } from 'react-router-dom';
 import { QuizRunner } from '../../components/QuizRunner';
+import { GameSettings } from '../../components/GameSettings';
 import { RegionPicker } from '../../components/RegionPicker';
 import { DifficultyPicker } from '../../components/DifficultyPicker';
 import { PageHeader, ButtonLink, SourceNote } from '../../components/ui';
 import { countryPath } from '../../data/countries';
-import { flagSimilarity, flagUrl, parseDifficulty, pickDistractors, pickTargets, type Difficulty } from '../../lib/difficulty';
+import { flagSimilarity, flagUrl, parseDifficulty, pickDistractors, pickTargets, type Difficulty, difficultyLabel } from '../../lib/difficulty';
 import { shuffleOptions, type Question } from '../../lib/quiz';
 import { parseRegion, sovereignIn, type RegionKey } from '../../lib/regions';
 
@@ -42,11 +43,13 @@ export function Flags() {
     <div className="dark play-screen">
       <PageHeader dark crumbs={[{ to: '/games', label: 'Games' }, { label: 'Flags' }]} title={`Flags: ${region.label}`} />
       <div className="container play-body">
-        <div className="segmented" role="group" aria-label="Game mode">
-          {MODES.map((m) => <button key={m.key} className={mode === m.key ? 'on' : ''} aria-pressed={mode === m.key} onClick={() => set({ mode: m.key })}>{m.label}</button>)}
-        </div>
-        <RegionPicker value={region.key} onChange={(k) => set({ region: k })} />
-        <DifficultyPicker value={level} onChange={(d) => set({ level: d })} />
+        <GameSettings summary={`${MODES.find((x) => x.key === mode)!.label} · ${region.label} · ${difficultyLabel(level)}`}>
+          <div className="segmented" role="group" aria-label="Game mode">
+            {MODES.map((m) => <button key={m.key} className={mode === m.key ? 'on' : ''} aria-pressed={mode === m.key} onClick={() => set({ mode: m.key })}>{m.label}</button>)}
+          </div>
+          <RegionPicker value={region.key} onChange={(k) => set({ region: k })} />
+          <DifficultyPicker value={level} onChange={(d) => set({ level: d })} />
+        </GameSettings>
         <QuizRunner key={`${region.key}-${level}-${mode}-${round}`} questions={questions} gameId={`flags-${mode}-${region.key}-${level}`} onRestart={() => setRound((r) => r + 1)} resultsExtra={<ButtonLink to="/games">More games</ButtonLink>} />
         <SourceNote sources={['flag-icons']}>Flags are shown at the same 4:3 shape, so a few (such as Nepal, Switzerland and Vatican City) look different from their real proportions.</SourceNote>
       </div>

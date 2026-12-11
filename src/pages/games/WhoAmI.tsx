@@ -2,11 +2,12 @@ import { useMemo, useState } from 'react';
 import { Link, useSearchParams } from 'react-router-dom';
 import { RotateCcw, SkipForward } from 'lucide-react';
 import { CountrySearch } from '../../components/CountrySearch';
+import { GameSettings } from '../../components/GameSettings';
 import { DifficultyPicker } from '../../components/DifficultyPicker';
 import { PageHeader, SourceNote } from '../../components/ui';
 import { SOVEREIGN, countryPath, fmt, getCountry, type Country } from '../../data/countries';
 import { neighbours } from '../../lib/borders';
-import { flagUrl, parseDifficulty, pickTargets } from '../../lib/difficulty';
+import { flagUrl, parseDifficulty, pickTargets, difficultyLabel } from '../../lib/difficulty';
 import { fmtPeople } from '../../lib/format';
 import { saveBest } from '../../lib/progress';
 import { recordAnswer } from '../../lib/review';
@@ -74,7 +75,9 @@ export function WhoAmI() {
         <p className="muted">Guess the country from as few clues as you can. Each new clue is easier, but worth one point less.</p>
       </PageHeader>
       <div className="container play-body">
-        <DifficultyPicker blurbs={{ easy: 'Well-known countries.', medium: 'Any country.', hard: 'Lesser-known countries.' }} value={level} onChange={(d) => restart(d)} />
+        <GameSettings summary={`Level: ${difficultyLabel(level)}`}>
+          <DifficultyPicker blurbs={{ easy: 'Well-known countries.', medium: 'Any country.', hard: 'Lesser-known countries.' }} value={level} onChange={(d) => restart(d)} />
+        </GameSettings>
         <div className="quiz-card who">
           {done ? (
             <div aria-live="polite">

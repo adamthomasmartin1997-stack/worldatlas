@@ -74,3 +74,5 @@ export function sizeSimilarity(a: Country, b: Country): number {
   if (!x || !y) return 0;
   return Math.max(0, 1 - Math.abs(Math.log10(x / y)) / 1.5);
 }
+
+export const difficultyLabel = (d: Difficulty) => DIFFICULTIES.find((x) => x.key === d)!.label;

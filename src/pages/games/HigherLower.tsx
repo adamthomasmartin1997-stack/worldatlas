@@ -2,12 +2,13 @@ import { useMemo, useRef, useState, useEffect } from 'react';
 import { Link, useSearchParams } from 'react-router-dom';
 import { ArrowDown, ArrowUp, RotateCcw } from 'lucide-react';
 import { RegionPicker } from '../../components/RegionPicker';
+import { GameSettings } from '../../components/GameSettings';
 import { DifficultyPicker } from '../../components/DifficultyPicker';
 import { PageHeader, SourceNote } from '../../components/ui';
 import { countryPath, fmt, type Country, type Fact } from '../../data/countries';
 import type { SourceId } from '../../data/sources';
 import { shuffle } from '../../lib/answers';
-import { flagUrl, parseDifficulty, type Difficulty } from '../../lib/difficulty';
+import { flagUrl, parseDifficulty, type Difficulty, difficultyLabel } from '../../lib/difficulty';
 import { fmtPeople, fmtUsd, fmtYears } from '../../lib/format';
 import { getBest, saveBest } from '../../lib/progress';
 import { parseRegion, sovereignIn } from '../../lib/regions';
@@ -106,11 +107,13 @@ export function HigherLower() {
         <p className="muted">Does the second country have {m.question}? Keep going until you get one wrong.</p>
       </PageHeader>
       <div className="container play-body">
-        <div className="segmented" role="group" aria-label="Compare by">
-          {(Object.keys(METRICS) as MetricKey[]).map((k) => <button key={k} className={k === metric ? 'on' : ''} aria-pressed={k === metric} onClick={() => set({ metric: k })}>{METRICS[k].label}</button>)}
-        </div>
-        <RegionPicker value={region.key} onChange={(k) => set({ region: k })} />
-        <DifficultyPicker blurbs={{ easy: 'The two numbers are far apart.', medium: 'The numbers are fairly close.', hard: 'The numbers are very close together.' }} value={level} onChange={(d) => set({ level: d })} />
+        <GameSettings summary={`${m.label} · ${region.label} · ${difficultyLabel(level)}`}>
+          <div className="segmented" role="group" aria-label="Compare by">
+            {(Object.keys(METRICS) as MetricKey[]).map((k) => <button key={k} className={k === metric ? 'on' : ''} aria-pressed={k === metric} onClick={() => set({ metric: k })}>{METRICS[k].label}</button>)}
+          </div>
+          <RegionPicker value={region.key} onChange={(k) => set({ region: k })} />
+          <DifficultyPicker blurbs={{ easy: 'The two numbers are far apart.', medium: 'The numbers are fairly close.', hard: 'The numbers are very close together.' }} value={level} onChange={(d) => set({ level: d })} />
+        </GameSettings>
 
         <div className="quiz-card">
           <div className="quiz-progress"><span>Streak {streak}</span>{best != null && <span>Best {best}</span>}</div>

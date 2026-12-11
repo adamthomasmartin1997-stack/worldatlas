@@ -707,3 +707,16 @@ a.chip:hover { color: var(--ink); background: var(--sun); transform: translate(2
   .daily { padding: var(--space-3); }
   .daily-actions .btn { flex: 1 1 auto; justify-content: center; }
 }
+
+/* Game settings folded behind "Change": play first, settings second. */
+.game-settings { margin-bottom: var(--space-4); }
+.game-settings-bar { display: flex; flex-wrap: wrap; align-items: center; gap: var(--space-2) var(--space-3); font-weight: 600; }
+.game-settings-bar .text-link { background: none; border: 0; padding: 0 var(--space-2); color: inherit; text-decoration: underline; text-underline-offset: 3px; cursor: pointer; font: inherit; font-weight: 700; }
+.game-settings-panel { margin-top: var(--space-3); padding-top: var(--space-3); border-top: 2px dashed currentColor; }
+.game-settings-panel[hidden] { display: none; }
+.game-settings-panel .segmented { margin-bottom: var(--space-3); }
+@media (max-width: 639px) {
+  .play-screen .page-header { padding-top: var(--space-6); padding-bottom: var(--space-4); }
+  .play-screen .page-header h1 { font-size: 2rem; }
+  .play-screen .page-header p { font-size: var(--text-base); }
+}
