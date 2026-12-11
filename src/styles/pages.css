@@ -116,7 +116,7 @@ code { font-size: 0.9em; background: var(--tint-green); padding: 1px 4px; border
 .chip-links a:hover { background: var(--sun); color: var(--ink); }
 .best { font-weight: 500; }
 .game-bar { display: flex; flex-wrap: wrap; gap: var(--space-4); align-items: stretch; padding: var(--space-4) 0; }
-.stat { display: grid; background: var(--surface); border: var(--outline); border-radius: 16px; box-shadow: var(--shadow-md); padding: var(--space-2) var(--space-4); }
+.stat { display: grid; background: var(--surface); border: var(--outline); border-radius: 16px; padding: var(--space-2) var(--space-4); }
 .stat-label { font-size: var(--text-xs); font-weight: 700; color: var(--ink-muted); }
 .stat-value { font-family: var(--font-display); font-size: var(--text-2xl); font-weight: 800; line-height: 1; font-variant-numeric: tabular-nums; }
 .stat-value small { font-size: var(--text-base); color: var(--ink-muted); font-weight: 600; }
@@ -173,6 +173,9 @@ code { font-size: 0.9em; background: var(--tint-green); padding: 1px 4px; border
 .country-hero-copy .breadcrumbs { margin: 0; }
 .country-official { margin: 0; font-size: var(--text-lg); color: var(--ink-muted); }
 .country-summary { margin: 0; font-size: var(--text-lg); line-height: 1.6; max-width: 60ch; }
+.country-summary.quiet { font-size: var(--text-base); color: var(--ink-muted); }
+.country-hook { margin: 0; max-width: 52ch; font-family: var(--font-display); font-weight: 800; font-size: var(--text-xl); line-height: 1.25; }
+.country-hook-label { display: inline-block; margin-right: var(--space-2); padding: 2px var(--space-2); border: var(--outline); border-radius: 10px; background: var(--sun); font-family: var(--font-sans); font-size: var(--text-sm); vertical-align: 0.2em; }
 .country-hero-map { margin: 0; min-width: 0; }
 .country-hero-map figcaption { margin-top: var(--space-4); }
 .sticker-green { background: var(--land-4); }
@@ -248,7 +251,7 @@ a.chip:hover { color: var(--ink); background: var(--sun); transform: translate(2
 .option-caption { font-weight: 600; font-size: 15px; text-align: center; }
 .difficulty-note { margin: calc(-1 * var(--space-4)) 0 var(--space-6); font-size: 15px; }
 .country-title { display: flex; align-items: center; gap: var(--space-4); flex-wrap: wrap; min-width: 0; }
-.country-flag { width: clamp(64px, 10vw, 96px); box-shadow: var(--shadow-sm); }
+.country-flag { width: clamp(64px, 10vw, 96px); }
 .country-cell { display: flex; align-items: center; gap: var(--space-3); min-height: var(--touch); }
 .country-cell .flag { width: 32px; border-radius: 4px; flex: none; }
 
@@ -720,3 +723,5 @@ a.chip:hover { color: var(--ink); background: var(--sun); transform: translate(2
   .play-screen .page-header h1 { font-size: 2rem; }
   .play-screen .page-header p { font-size: var(--text-base); }
 }
+
+/* Hard shadows are for things you can press, and cards. Labels, logo and counters sit flat. */

@@ -51,7 +51,7 @@ export function Games() {
   return (
     <div className="dark play-screen">
       <PageHeader dark eyebrow="Games" title="Test yourself">
-        <p className="muted">Pick a game and a region. Best scores are saved in this browser.</p>
+        <p className="muted">Pick a game and you're straight in. The quiz games remember what you got wrong, so you can win it back.</p>
       </PageHeader>
       <div className="container play-body">
         <ReviewBanner />
@@ -88,6 +88,7 @@ export function Games() {
             <p className="muted">Every country has its own quizzes: geography (with easy, medium and hard), plus history, culture and sport built from its pages. Start with <Link to="/countries/fra/quiz/geography">France</Link>.</p>
           </Card>
         </section>
+        <p className="muted">Best scores and mistakes are kept on this device. No account needed.</p>
       </div>
     </div>
   );

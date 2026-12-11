@@ -4,7 +4,7 @@
 .brand {
   display: inline-flex; align-items: center; gap: var(--space-2); min-height: var(--touch);
   padding: var(--space-1) var(--space-4) var(--space-1) var(--space-2);
-  background: var(--surface); border: var(--outline); border-radius: 12px; box-shadow: var(--shadow-sm);
+  background: var(--surface); border: var(--outline); border-radius: 12px;
   color: var(--ink); text-decoration: none; font-family: var(--font-display); font-size: var(--text-xl); font-weight: 800;
 }
 .brand:hover { color: var(--ink); }
@@ -81,13 +81,13 @@
 .tag-placeholder { border-style: dashed; }
 .sticker {
   display: inline-flex; align-items: center; gap: var(--space-2); padding: var(--space-1) var(--space-3);
-  border: var(--outline); border-radius: var(--radius-pill); box-shadow: 2px 2px 0 var(--ink);
+  border: var(--outline); border-radius: var(--radius-pill);
   background: var(--surface); font-weight: 700; font-size: var(--text-sm); transform: rotate(-3deg);
 }
 .sticker-coral { background: var(--coral); }
 .sticker-sun { background: var(--sun); }
 .sticker-flat { transform: none; }
-a.sticker { color: var(--ink); text-decoration: none; transition: transform var(--ease), box-shadow var(--ease); }
+a.sticker { color: var(--ink); text-decoration: none; box-shadow: 2px 2px 0 var(--ink); transition: transform var(--ease), box-shadow var(--ease); }
 a.sticker:hover { color: var(--ink); box-shadow: none; transform: rotate(-3deg) translate(2px, 2px); }
 .placeholder { border: 2px dashed var(--ink-muted); border-radius: var(--radius-card); padding: var(--space-6); color: var(--ink-muted); background: transparent; }
 .placeholder h3 { color: var(--ink); display: flex; align-items: center; gap: var(--space-2); }

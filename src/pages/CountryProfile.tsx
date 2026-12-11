@@ -166,6 +166,9 @@ function ProfileLoader({ c }: { c: Country }) {
 }
 
 function Profile({ c, content }: { c: Country; content: CountryContent | undefined }) {
+  // The most surprising fact leads the page; the rest sit in the overview.
+  const hook = content?.didYouKnow?.[0];
+  const moreFacts = content?.didYouKnow?.slice(1) ?? [];
   const { data: series } = useSeries(c.cca3, c.hasSeries);
   const neighbours = useMemo(() => names(c.borders).sort((a, b) => a.name.localeCompare(b.name)), [c]);
   const nearby = useMemo(() => COUNTRIES.filter((x) => x.subregion === c.subregion && x.cca3 !== c.cca3 && !c.borders.includes(x.cca3) && x.sovereign).slice(0, 6), [c]);
@@ -210,10 +213,10 @@ function Profile({ c, content }: { c: Country; content: CountryContent | undefin
               </div>
             </section>
           )}
-          {content?.didYouKnow && content.didYouKnow.length > 0 && (
-            <section className="dyk" aria-label="Did you know?">
-              <h3 className="panel-h">Did you know?</h3>
-              <ul className="dyk-list">{content.didYouKnow.map((f) => <li key={f} className="dyk-item">{f}</li>)}</ul>
+          {moreFacts.length > 0 && (
+            <section className="dyk" aria-label="More to know">
+              <h3 className="panel-h">More to know</h3>
+              <ul className="dyk-list">{moreFacts.map((f) => <li key={f} className="dyk-item">{f}</li>)}</ul>
             </section>
           )}
         </div>
@@ -410,7 +413,10 @@ function Profile({ c, content }: { c: Country; content: CountryContent | undefin
           </div>
           {c.officialName !== c.name && <p className="country-official">{c.officialName}</p>}
           {!c.sovereign && <span className="tag">{c.status}</span>}
-          <p className="country-summary">{summary(c)}</p>
+          {hook && (
+            <p className="country-hook"><span className="country-hook-label">Did you know?</span> {hook}</p>
+          )}
+          <p className={hook ? 'country-summary quiet' : 'country-summary'}>{summary(c)}</p>
           <div className="chip-row">
             {c.population && <span className="chip chip-static">{fmtPeople(c.population.value)} people<span className="fact-note">{year(c.population.year)}</span></span>}
             {c.area && <span className="chip chip-static">{fmt.format(c.area.value)} km²</span>}
