@@ -14,9 +14,11 @@ body {
   background-size: 24px 24px;
   overflow-x: hidden;
 }
-@media (min-width: 1025px) {
+/* The margin rule sits in the gutter, 32px left of the content, and only on screens wide enough
+   that it never crosses text. */
+@media (min-width: 1280px) {
   body::before {
-    content: ''; position: fixed; top: 0; bottom: 0; left: 40px; width: 2px; background: var(--margin-line);
+    content: ''; position: fixed; top: 0; bottom: 0; left: calc((100% - var(--content-width)) / 2 - 8px); width: 2px; background: var(--margin-line);
     pointer-events: none; z-index: -1;
   }
 }

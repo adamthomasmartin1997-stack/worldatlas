@@ -34,7 +34,7 @@ Keep these five as the top-level sections. New subjects get added inside them, n
 | Token | Value | Use |
 |---|---|---|
 | `--page` | `#FBFAF4` | Page background (off-white paper) |
-| `--paper-grid` / `--margin-line` | `#E3EAF3` / `#E9A3A3` | The 24px squared grid on the page; the red margin rule (desktop only) |
+| `--paper-grid` / `--margin-line` | `#E3EAF3` / `#E9A3A3` | The 24px squared grid on the page; the red margin rule (wide screens only, always in the gutter, never across text) |
 | `--surface` | `#FFFFFF` | Cards, inputs |
 | `--ink` | `#1E2A5A` | Biro blue: text, the 2px outlines, the one button shadow |
 | `--ink-muted` | `#3B4670` | Secondary text, captions, source notes |
