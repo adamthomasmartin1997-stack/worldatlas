@@ -27,30 +27,33 @@ Keep these five as the top-level sections. New subjects get added inside them, n
 
 ## Design direction
 
-**Audience: teenagers.** The look is a **sticker atlas**: bright, chunky and playful, like a well-made game or sticker book, while staying trustworthy (real data, a source on every number). It should feel like a challenge to take on, not a textbook and not a generic AI/SaaS site. The chosen direction is **"Green 1 · Atlas Green"** in the design canvas.
+**Audience: teenagers.** The look is an **exercise book**: squared paper, biro-blue ink, a yellow highlighter and a teacher's red pen. It is quirky and classroom-like while staying trustworthy (real data, a source on every number). It should feel like a challenge to take on, not a textbook and not a generic AI/SaaS site. The chosen direction is **"A · Exercise book"** in the design canvas (it replaced "Atlas Green" in December 2026). Tokens live in `src/styles/tokens.css`.
 
 ### Design tokens (define once and reuse everywhere; never hard-code values in components)
 
 | Token | Value | Use |
 |---|---|---|
-| `--page` | `#EEF5EC` | Page background (pale green) |
-| `--surface` | `#FFFFFF` | Cards, inputs, stickers |
-| `--ink` | `#10261C` | Text, the 2px outlines and the hard shadows |
-| `--ink-muted` | `#3F5248` | Secondary text, captions, source notes |
+| `--page` | `#FBFAF4` | Page background (off-white paper) |
+| `--paper-grid` / `--margin-line` | `#E3EAF3` / `#E9A3A3` | The 24px squared grid on the page; the red margin rule (desktop only) |
+| `--surface` | `#FFFFFF` | Cards, inputs |
+| `--ink` | `#1E2A5A` | Biro blue: text, the 2px outlines, the one button shadow |
+| `--ink-muted` | `#3B4670` | Secondary text, captions, source notes |
 | `--ocean` | `#4DA8DA` | Map sea / map panels |
 | `--land-1` … `--land-5` | `#4FAE73` `#5DBB6E` `#6CC58C` `#8ED081` `#A6D96A` | Map land, one shade per continent; also tag fills |
-| `--sun` | `#FFD23F` | The main accent: primary buttons, active nav item, the highlighted country |
-| `--coral` | `#FF6B4A` | Second accent: "today" stickers, wrong answers |
-| `--green` | `#2FA36B` | Correct answers, found countries, small labels |
+| `--sun` | `#F5C518` | Pencil yellow, the main accent: primary buttons, active nav item, highlighted country |
+| `--pen` | `#D7263D` | Red pen: handwritten notes, crosses, the TODAY stamp. Text and strokes only, never a fill |
+| `--tick` | `#1F8A4C` | Ticks and right-answer strokes |
+| `--coral` | `#F28C7E` | Fill for wrong answers |
+| `--green` | `#3FB378` | Fill for correct answers and found countries |
 
-- **Text on colour:** always `--ink` on `--sun`, `--coral`, `--green` and the land greens (white text on them fails contrast).
+- **Text on colour:** always `--ink` on `--sun`, `--coral`, `--green` and the land greens (white text on them fails contrast). `--pen` is only used as text or strokes on white or paper (4.7:1 or better).
 - **Whole site is light.** Maps sit in `--ocean` panels. No dark page backgrounds.
-- **Typography:** **Bricolage Grotesque** (800) for headlines and card titles; **DM Sans** for UI, body and data. No serif. Body text at least 16px, line length about 65–75 characters.
-- **Outlines and shadows:** interactive and card elements get a `2px solid var(--ink)` border and ONE hard offset shadow with no blur (`3px 3px 0`, `4px 4px 0` for buttons and inputs, `5px` for cards, `8px` for the hero map). Never blurred, never stacked. On hover/press the shadow shrinks and the element moves towards it (feels like pressing a sticker).
-- **Corners:** 10px nav pills and tags, 14px buttons and inputs, 18–22px cards and map panels. Round pills only for small stickers and chips.
-- **Stickers:** small labels (facts on the map, "today" badges) may be rotated by 2–4°. At most 3–4 rotated items per screen; body content and buttons are never rotated.
+- **Typography:** **Archivo** at weight 900 and width 125% for headlines and card titles (`--font-display`); **Atkinson Hyperlegible Next** for UI, body and data (`--font-sans`); **Kalam** (`--font-pen`, the `.pen` class) for short red-pen notes only: wrong-guess hints, "Did you know?", results. Never handwriting for body text or buttons. No serif, no uppercase eyebrow labels. Body text at least 16px, line length about 65–75 characters.
+- **Outlines and shadows:** cards, inputs and controls are flat paper with a `2px solid var(--ink)` border and **no shadow**. The only shadow is the primary button's hard `3px 3px 0` (no blur); on press it shrinks and the button moves into it. Hover on other things is a `--tint-sun` fill.
+- **Corners:** small and square-ish: 4px tags, 6px buttons, inputs, cards and map panels. Round pills only for small chips.
+- **Rotated items:** red-pen notes and the TODAY stamp may be rotated 2–7°. At most 3–4 per screen; body content and buttons are never rotated.
 - **Spacing:** 4px base scale (4, 8, 12, 16, 24, 32, 48, 64, 96).
-- **Buttons:** one primary action (`--sun` fill) per section. Secondary is white with an ink outline and no shadow, or a text link.
+- **Buttons:** one primary action (`--sun` fill, the one shadow) per section. Secondary is white with an ink outline and no shadow, or a text link.
 - **Icons:** one consistent line-icon set (Lucide), 2–2.5px stroke. **No emoji as icons.**
 - **Motion:** small hover and press effects (150–250ms). Animate only where it explains something, such as a map zoom or a country turning green when found.
 
@@ -112,5 +115,5 @@ Keep these five as the top-level sections. New subjects get added inside them, n
 - Flags come from flag-icons (MIT), copied to `public/data/flags/<cca3>.svg` by `npm run data:build`.
 
 ## Reference
-- Visual mockups are in the design canvas (https://claude.ai/artifact/Xa6pwUKooFR7TjaivgKExi). The chosen style is **"Green 1 · Atlas Green"**; the homepage headline is "Know the world better than your friends." Match the direction, not pixel-perfect.
+- Visual mockups: the current style is **"A · Exercise book"** in the comparison canvas (https://claude.ai/artifact/66d9QxzB3J61tazYMZharb), which also holds unused colour and font variants. The older canvas (https://claude.ai/artifact/Xa6pwUKooFR7TjaivgKExi) shows the retired Atlas Green style. The homepage headline is "Know the world better than your friends." Match the direction, not pixel-perfect.
 - Inspiration: newworldatlas.com (an atlas plus thematic information) and Gapminder (data storytelling).

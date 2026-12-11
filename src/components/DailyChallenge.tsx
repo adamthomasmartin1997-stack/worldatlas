@@ -59,9 +59,9 @@ export function DailyChallenge() {
   return (
     <section className="daily" aria-labelledby="daily-h">
       <div className="daily-head">
-        <p className="daily-eyebrow">Today's challenge</p>
+        <p className="daily-stamp">Today</p>
         <h2 id="daily-h" className="daily-title">Find {target.name}</h2>
-        {!done && <p className="daily-status" aria-live="polite">{hint ?? `Tap it on the map. ${left} ${left === 1 ? 'try' : 'tries'} left.`}{hint && ` ${left} ${left === 1 ? 'try' : 'tries'} left.`}</p>}
+        {!done && <p className={hint ? 'daily-status pen' : 'daily-status'} aria-live="polite">{hint ?? `Tap it on the map. ${left} ${left === 1 ? 'try' : 'tries'} left.`}{hint && ` ${left} ${left === 1 ? 'try' : 'tries'} left.`}</p>}
       </div>
 
       <div className="daily-map">
@@ -79,11 +79,11 @@ export function DailyChallenge() {
 
       {done ? (
         <div className="daily-result" role="status">
-          <p className="daily-outcome">
+          <p className="daily-outcome pen">
             {day.found ? <><Check size={22} aria-hidden="true" /> Found it in {day.guesses.length} {day.guesses.length === 1 ? 'try' : 'tries'}!</> : <><X size={22} aria-hidden="true" /> It was {target.name}. Tomorrow's another chance.</>}
           </p>
           <div className="daily-tries" aria-label={`Tries: ${day.guesses.map((g) => (g === target.cca3 ? 'right' : 'wrong')).join(', ')}`}>
-            {day.guesses.map((g, i) => <span key={i} className={g === target.cca3 ? 'ok' : 'miss'} aria-hidden="true" />)}
+            {day.guesses.map((g, i) => <span key={i} className={g === target.cca3 ? 'ok' : 'miss'} aria-hidden="true">{g === target.cca3 ? <Check size={22} strokeWidth={3.5} /> : <X size={22} strokeWidth={3.5} />}</span>)}
           </div>
           {days > 0 && <p className="daily-streak"><Flame size={20} aria-hidden="true" /> {days}-day streak</p>}
           <div className="daily-actions">

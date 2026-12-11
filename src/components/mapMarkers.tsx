@@ -10,7 +10,7 @@ let measureCtx: CanvasRenderingContext2D | null | undefined;
 function textWidth(text: string, size: number, capital: boolean) {
   if (measureCtx === undefined) measureCtx = typeof document !== 'undefined' ? document.createElement('canvas').getContext('2d') : null;
   if (measureCtx) {
-    measureCtx.font = capital ? `800 ${size}px "Bricolage Grotesque", sans-serif` : `700 ${size}px "DM Sans", sans-serif`;
+    measureCtx.font = capital ? `900 ${size}px "Archivo", sans-serif` : `700 ${size}px "Atkinson Hyperlegible Next", sans-serif`;
     // The web font may not have loaded yet, so never trust a measurement narrower than a generous estimate.
     return Math.max(measureCtx.measureText(text).width, text.length * size * 0.6) + 10; // + the white halo
   }

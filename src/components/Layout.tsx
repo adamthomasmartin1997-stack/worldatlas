@@ -1,7 +1,7 @@
 import { Suspense } from 'react';
 import { useEffect, useState } from 'react';
 import { Link, NavLink, Outlet, useLocation } from 'react-router-dom';
-import { Globe2, Menu, X } from 'lucide-react';
+import { Menu, X } from 'lucide-react';
 
 export const NAV_ITEMS = [
   { to: '/explore', label: 'Explore' },
@@ -26,7 +26,8 @@ export function Layout() {
       <header className="site-header">
         <div className="container">
           <Link to="/" className="brand" aria-label="Worldwise home">
-            <span className="brand-globe" aria-hidden="true"><Globe2 size={18} strokeWidth={2.25} /></span> Worldwise
+            Worldwise
+            <svg className="brand-squiggle" viewBox="0 0 170 10" preserveAspectRatio="none" aria-hidden="true"><path d="M2 6 C 40 2, 90 9, 168 4" fill="none" stroke="currentColor" strokeWidth="3" strokeLinecap="round" vectorEffect="non-scaling-stroke" /></svg>
           </Link>
           <button className="nav-toggle" aria-expanded={open} aria-controls="site-nav" onClick={() => setOpen((o) => !o)}>
             {open ? <X size={20} aria-hidden="true" /> : <Menu size={20} aria-hidden="true" />}

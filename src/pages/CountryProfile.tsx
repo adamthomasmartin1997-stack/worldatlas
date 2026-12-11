@@ -414,7 +414,7 @@ function Profile({ c, content }: { c: Country; content: CountryContent | undefin
           {c.officialName !== c.name && <p className="country-official">{c.officialName}</p>}
           {!c.sovereign && <span className="tag">{c.status}</span>}
           {hook && (
-            <p className="country-hook"><span className="country-hook-label">Did you know?</span> {hook}</p>
+            <p className="country-hook"><span className="country-hook-label pen">Did you know?</span> {hook}</p>
           )}
           <p className={hook ? 'country-summary quiet' : 'country-summary'}>{summary(c)}</p>
           <div className="chip-row">
