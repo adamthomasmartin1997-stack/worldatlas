@@ -31,6 +31,15 @@
   --tint-lime: #eef8e2;
   --tint-leaf: #e4f4e6;
 
+  /* Data maps: one green, light to dark, for "how much" (light = less). The sea goes pale so the land reads. */
+  --seq-1: #e6f4d7;
+  --seq-2: #b5de95;
+  --seq-3: #7cc36a;
+  --seq-4: #3f9b4e;
+  --seq-5: #1c6b3a;
+  --seq-none: #e4e2d8; /* no data */
+  --seq-sea: #e8f1f8;
+
   /* Map */
   --map-sea: var(--ocean);
   --map-border: var(--ink);

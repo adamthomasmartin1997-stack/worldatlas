@@ -16,6 +16,7 @@ import { TOPICS, hasQuiz, questionCount, questionsFor, type Topic } from '../lib
 import { flagUrl } from '../lib/difficulty';
 import { fmtCompact, fmtPeople, fmtUsd, fmtUsdAxis, fmtYears } from '../lib/format';
 import { NotFound } from './NotFound';
+import { getMeasure, measurePath, ordinal, rankCountries } from '../data/measures';
 
 type Row = { label: string; value: ReactNode };
 
@@ -123,6 +124,36 @@ function CountryChips({ codes }: { codes: string[] }) {
   const cs = names(codes);
   if (!cs.length) return null;
   return <div className="chip-row">{cs.map((n) => <Link key={n.cca3} to={countryPath(n)} className="chip">{n.name}</Link>)}</div>;
+}
+
+const RANK_SLUGS = ['population', 'area', 'life-expectancy', 'gdp-per-person', 'internet', 'forest', 'co2'];
+
+/** Where the country sits on the Data maps, each linking to that map with the country picked. */
+function RankLinks({ c }: { c: Country }) {
+  if (!c.sovereign) return null;
+  const rows = RANK_SLUGS.flatMap((slug) => {
+    const m = getMeasure(slug)!;
+    const ranked = rankCountries(m);
+    const r = ranked.find((x) => x.country.cca3 === c.cca3);
+    return r ? [{ m, rank: r.rank, of: ranked.length }] : [];
+  });
+  if (!rows.length) return null;
+  return (
+    <section className="container section" style={{ paddingBottom: 0 }} aria-labelledby="ranks-h">
+      <h2 id="ranks-h">How {c.name} ranks</h2>
+      <ul className="rank-links">
+        {rows.map(({ m, rank, of }) => (
+          <li key={m.slug}>
+            <Link to={`${measurePath(m)}?c=${c.cca3.toLowerCase()}`}>
+              <span className="rank-links-n">{ordinal(rank)}</span>
+              <span>{m.name} <span className="muted">of {of}</span></span>
+            </Link>
+          </li>
+        ))}
+      </ul>
+      <SourceNote sources={['world-bank', 'wikidata']}>Out of the countries with data. Higher isn't always better: 1st means the most.</SourceNote>
+    </section>
+  );
 }
 
 /** Short headed sub-sections under a tab's main paragraph, e.g. Climate and Wildlife. */
@@ -444,6 +475,8 @@ function Profile({ c, content }: { c: Country; content: CountryContent | undefin
           )}
         </FolderTabs>
       </section>
+
+      <RankLinks c={c} />
 
       <section className="container section" aria-labelledby="games-h">
         <h2 id="games-h">Think you know {c.name}?</h2>

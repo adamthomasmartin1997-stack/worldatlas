@@ -737,3 +737,66 @@ a.chip:hover { color: var(--ink); background: var(--sun); background: var(--tint
 }
 
 /* Hard shadows are for things you can press, and cards. Labels, logo and counters sit flat. */
+
+/* ---------- Data: hub and measure pages ---------- */
+.measure-groups { display: grid; gap: var(--space-4); grid-template-columns: 1fr; }
+@media (min-width: 640px) { .measure-groups { grid-template-columns: repeat(2, 1fr); } }
+@media (min-width: 1025px) { .measure-groups { grid-template-columns: repeat(4, 1fr); } }
+.measure-group { padding: var(--space-4); }
+.measure-group ul { list-style: none; margin: var(--space-3) 0 0; padding: 0; display: grid; gap: var(--space-2); }
+.measure-link { display: grid; min-height: var(--touch); align-content: center; padding: var(--space-2) var(--space-3); border: var(--outline); border-radius: var(--radius-control); background: var(--surface); color: var(--ink); text-decoration: none; transition: background var(--ease); }
+.measure-link:hover { background: var(--tint-sun); color: var(--ink); }
+.measure-link-name { font-weight: 700; }
+.measure-link-lead { font-size: var(--text-sm); color: var(--ink-muted); }
+
+.measure-grid { display: grid; gap: var(--space-6); grid-template-columns: minmax(0, 1fr); align-items: start; }
+@media (min-width: 1025px) { .measure-grid { grid-template-columns: minmax(0, 1fr) 340px; } }
+.measure-map { min-width: 0; }
+.data-map .map-frame { background: var(--seq-sea); }
+.map-country.q0 { fill: var(--seq-1); }
+.map-country.q1 { fill: var(--seq-2); }
+.map-country.q2 { fill: var(--seq-3); }
+.map-country.q3 { fill: var(--seq-4); }
+.map-country.q4 { fill: var(--seq-5); }
+.map-country.nodata { fill: var(--seq-none); }
+.data-map .map-country.active { fill: var(--sun); }
+.choro-legend { list-style: none; margin: var(--space-3) 0 0; padding: 0; display: flex; flex-wrap: wrap; gap: var(--space-2) var(--space-4); font-size: var(--text-sm); }
+.choro-legend li { display: inline-flex; align-items: center; gap: var(--space-2); }
+.choro-swatch { width: 18px; height: 18px; border: 2px solid var(--ink); border-radius: 4px; flex: none; }
+.choro-swatch.q0 { background: var(--seq-1); }
+.choro-swatch.q1 { background: var(--seq-2); }
+.choro-swatch.q2 { background: var(--seq-3); }
+.choro-swatch.q3 { background: var(--seq-4); }
+.choro-swatch.q4 { background: var(--seq-5); }
+.choro-swatch.nodata { background: var(--seq-none); }
+
+.measure-rank { display: grid; gap: var(--space-3); padding: var(--space-4); }
+.measure-rank h2 { font-size: var(--text-xl); margin: 0; }
+.measure-rank .search { max-width: none; }
+.measure-rank p { margin: 0; }
+.rank-result { display: grid; gap: var(--space-2); }
+.rank-big { font-family: var(--font-display); font-weight: 900; font-size: var(--text-2xl); line-height: 1.1; }
+.rank-big .pen { font-size: 1.3em; margin-right: var(--space-1); }
+.measure-rank .btn { justify-self: start; }
+
+.measure-lists { display: grid; gap: var(--space-6); grid-template-columns: minmax(0, 1fr); align-items: start; }
+@media (min-width: 1025px) { .measure-lists { grid-template-columns: 3fr 2fr; } }
+.measure-lists h2 { font-size: var(--text-xl); }
+.low-list { list-style: none; margin: 0; padding: 0; display: grid; gap: var(--space-1); }
+.low-list li { display: flex; align-items: center; gap: var(--space-3); min-height: var(--touch); border-bottom: 1px solid var(--line); }
+.low-rank { min-width: 2.5rem; font-variant-numeric: tabular-nums; color: var(--ink-muted); }
+.low-list a { font-weight: 700; color: var(--ink); }
+.low-value { margin-left: auto; text-align: right; font-variant-numeric: tabular-nums; }
+.full-ranking summary { display: flex; align-items: center; min-height: var(--touch); cursor: pointer; }
+.full-ranking summary h2 { margin: 0; font-size: var(--text-xl); }
+.full-ranking .table-scroll { max-height: 480px; overflow-y: auto; margin-top: var(--space-4); }
+.data-table tr.is-picked td { background: var(--tint-sun); font-weight: 700; }
+.measure-lists .bar-chart th { vertical-align: middle; }
+.choro-unit { font-weight: 700; }
+
+/* Country page: where it ranks on the Data maps */
+.rank-links { list-style: none; margin: 0; padding: 0; display: grid; gap: var(--space-2); grid-template-columns: repeat(auto-fill, minmax(200px, 1fr)); }
+.rank-links a { display: flex; align-items: center; gap: var(--space-3); min-height: var(--touch); padding: var(--space-2) var(--space-3); border: var(--outline); border-radius: var(--radius-control); background: var(--surface); color: var(--ink); text-decoration: none; font-weight: 700; }
+.rank-links a:hover { background: var(--tint-sun); color: var(--ink); }
+.rank-links-n { font-family: var(--font-pen); color: var(--pen); font-size: var(--text-xl); min-width: 3.2rem; }
+.rank-links .muted { font-weight: 400; }

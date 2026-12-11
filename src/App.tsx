@@ -35,6 +35,7 @@ const SpeedRound = page(() => import('./pages/games/SpeedRound'), 'SpeedRound');
 const NameTheCapitals = page(() => import('./pages/games/NameTheCapitals'), 'NameTheCapitals');
 const Data = page(() => import('./pages/Data'), 'Data');
 const DataSources = page(() => import('./pages/DataSources'), 'DataSources');
+const DataTopic = page(() => import('./pages/DataTopic'), 'DataTopic');
 const NotFound = page(() => import('./pages/NotFound'), 'NotFound');
 const DeepDive = page(() => import('./pages/DeepDive'), 'DeepDive');
 
@@ -78,6 +79,7 @@ const router = createRouter([
       { path: '/games/name-the-capitals', element: <NameTheCapitals /> },
       { path: '/data', element: <Data /> },
       { path: '/data/sources', element: <DataSources /> },
+      { path: '/data/:measure', element: <DataTopic /> },
       { path: '*', element: <NotFound /> },
     ],
   },
