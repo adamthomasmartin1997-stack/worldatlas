@@ -69,7 +69,7 @@
   --radius-tag: 4px;
   --radius-control: 6px;
   --radius-card: 6px;
-  --radius-pill: 999px;
+  --radius-pill: 6px; /* was a full pill in the sticker style; chips are now flat paper too */
   --shadow-sm: none;
   --shadow-md: none;
   --shadow-button: 3px 3px 0 var(--ink);
