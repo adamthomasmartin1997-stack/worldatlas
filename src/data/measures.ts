@@ -5,10 +5,10 @@ import { SOVEREIGN, WORLD, fmt, type Country, type Fact } from './countries';
 import type { SourceId } from './sources';
 import { fmtCompact, fmtPeople, fmtUsd, fmtUsdAxis, fmtYears, fmtYearsAxis } from '../lib/format';
 
-export type MeasureGroup = 'People' | 'Money' | 'Planet' | 'Daily life';
+export type MeasureGroup = 'People' | 'Economy' | 'Planet' | 'Daily life';
 export const MEASURE_GROUPS: { name: MeasureGroup; blurb: string }[] = [
   { name: 'People', blurb: 'How many, how crowded, how long they live.' },
-  { name: 'Money', blurb: 'How big each economy is, in total and per person.' },
+  { name: 'Economy', blurb: 'How big each economy is, what it is made of and how much it sells abroad.' },
   { name: 'Planet', blurb: 'Land, forests, farms, rain and carbon.' },
   { name: 'Daily life', blurb: 'Cities, the internet and reading.' },
 ];
@@ -39,6 +39,22 @@ export interface Measure {
 }
 
 const pct = (v: number) => `${Math.round(v)}%`;
+/** Shares of GDP: one decimal place for small values, so 0.4% doesn't read as 0%. */
+const gdpPct = (v: number) => `${v < 10 ? v.toFixed(1) : Math.round(v)}%`;
+
+/**
+ * A country's economy split into services, industry and farming (World Bank), or null when the
+ * three add up to less than 70% of GDP: that means figures are missing (Venezuela reports 0 for
+ * all three), not that the economy is made of something else.
+ */
+export function economyMix(c: Country) {
+  const m = c.economyMix;
+  return m && m.services + m.industry + m.agriculture >= 70 ? m : null;
+}
+const mixShare = (k: 'services' | 'industry' | 'agriculture') => (c: Country): Fact | null => {
+  const m = economyMix(c);
+  return m ? { value: m[k], year: m.year, source: 'world-bank' } : null;
+};
 const ind = (k: keyof NonNullable<Country['indicators']>) => (c: Country) => c.indicators?.[k] ?? null;
 
 export const MEASURES: Measure[] = [
@@ -61,16 +77,41 @@ export const MEASURES: Measure[] = [
     series: { key: 'lifeExpectancy', axis: fmtYearsAxis, zero: false }, game: 'lifeExpectancy',
   },
   {
-    slug: 'gdp', unit: 'US dollars', name: 'Size of the economy (GDP)', group: 'Money', get: (c) => c.gdp, format: fmtUsd, short: fmtUsdAxis,
+    slug: 'gdp', unit: 'US dollars', name: 'Size of the economy (GDP)', group: 'Economy', get: (c) => c.gdp, format: fmtUsd, short: fmtUsdAxis,
     explain: 'The value of everything a country produces in a year, in US dollars.',
     note: 'Current US dollars, not adjusted for prices. Big populations push this up, so also look at GDP per person.',
     sources: ['world-bank'], series: { key: 'gdp', axis: fmtUsdAxis, zero: true },
   },
   {
-    slug: 'gdp-per-person', unit: 'US dollars per person', name: 'GDP per person', group: 'Money', get: (c) => c.gdpPerCapita, format: fmtUsd, short: fmtUsdAxis,
+    slug: 'gdp-per-person', unit: 'US dollars per person', name: 'GDP per person', group: 'Economy', get: (c) => c.gdpPerCapita, format: fmtUsd, short: fmtUsdAxis,
     explain: 'The size of the economy shared out equally between everyone. A rough guide to how rich a country is.',
     note: 'Current US dollars, not adjusted for living costs, and it hides how unequally money is shared.',
     sources: ['world-bank'], series: { key: 'gdpPerCapita', axis: fmtUsdAxis, zero: true }, game: 'gdpPerCapita',
+  },
+  {
+    slug: 'services', unit: '% of GDP', name: 'Services', group: 'Economy', get: mixShare('services'), format: (v) => `${gdpPct(v)} of GDP`, short: gdpPct,
+    explain: 'How much of the economy comes from services: shops, banks, tourism, transport, teaching, health and so on.',
+    note: 'Shares of GDP are measured separately and leave out taxes on products, so services, industry and farming rarely add up to exactly 100%.',
+    sources: ['world-bank'],
+  },
+  {
+    slug: 'industry', unit: '% of GDP', name: 'Industry', group: 'Economy', get: mixShare('industry'), format: (v) => `${gdpPct(v)} of GDP`, short: gdpPct,
+    explain: 'How much of the economy comes from industry: mining, factories, building, and power and water supply.',
+    note: 'Oil and gas count as industry, which is why oil producers top this map.',
+    sources: ['world-bank'],
+  },
+  {
+    slug: 'farming', unit: '% of GDP', name: 'Farming and fishing', group: 'Economy', get: mixShare('agriculture'), format: (v) => `${gdpPct(v)} of GDP`, short: gdpPct,
+    explain: 'How much of the economy comes from farming, forestry and fishing.',
+    note: 'A big share usually means a poorer country where many people grow their own food, not that it farms more land.',
+    sources: ['world-bank'],
+  },
+  {
+    slug: 'exports', unit: '% of GDP', name: 'Exports', group: 'Economy', get: (c) => (c.economyMix?.exports ? { ...c.economyMix.exports, source: 'world-bank' } : null),
+    format: (v) => `${gdpPct(v)} of GDP`, short: gdpPct,
+    explain: 'The value of the goods and services a country sells to other countries, compared with the size of its economy.',
+    note: 'It can be over 100%: exports count the full value of goods sold, even parts that were imported first, while GDP only counts what was added at home.',
+    sources: ['world-bank'],
   },
   {
     slug: 'area', unit: 'km²', name: 'Area', group: 'Planet', get: (c) => c.area, format: (v) => `${fmt.format(v)} km²`, short: fmtCompact,

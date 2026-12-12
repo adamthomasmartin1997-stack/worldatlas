@@ -1,6 +1,6 @@
 import { describe, expect, it } from 'vitest';
-import { MEASURES, MEASURE_GROUPS, bucketOf, getMeasure, ordinal, quintileCuts, rankCountries } from './measures';
-import { SOVEREIGN } from './countries';
+import { MEASURES, MEASURE_GROUPS, bucketOf, economyMix, getMeasure, ordinal, quintileCuts, rankCountries } from './measures';
+import { SOVEREIGN, getCountry } from './countries';
 
 describe('measures', () => {
   it('have unique slugs and belong to a known group', () => {
@@ -61,5 +61,18 @@ describe('quintiles', () => {
 describe('ordinal', () => {
   it('writes ranks the English way', () => {
     expect([1, 2, 3, 4, 11, 12, 13, 21, 22, 23, 101, 111].map(ordinal)).toEqual(['1st', '2nd', '3rd', '4th', '11th', '12th', '13th', '21st', '22nd', '23rd', '101st', '111th']);
+  });
+
+  it('leave out economy splits with missing figures and rank exports', () => {
+    expect(economyMix(getCountry('VEN')!)).toBeNull(); // reports 0 for all three
+    expect(economyMix(getCountry('FRA')!)).not.toBeNull();
+    for (const slug of ['services', 'industry', 'farming']) {
+      const ranked = rankCountries(getMeasure(slug)!);
+      expect(ranked.length).toBeGreaterThan(150);
+      expect(ranked.some((r) => r.country.cca3 === 'VEN')).toBe(false);
+    }
+    const exp = rankCountries(getMeasure('exports')!);
+    expect(exp.length).toBeGreaterThan(150);
+    expect(exp[0].fact.value).toBeGreaterThan(100);
   });
 });

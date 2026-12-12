@@ -821,3 +821,4 @@ a.chip:hover { color: var(--ink); background: var(--sun); background: var(--tint
 .geo-countries a { display: inline-block; min-height: 32px; line-height: 32px; }
 .geo-tag { margin-left: var(--space-2); vertical-align: middle; }
 .bar-sub { display: block; font-weight: 400; font-size: var(--text-sm); color: var(--ink-muted); line-height: 1.3; }
+.mix-maps { margin: var(--space-4) 0 var(--space-2); font-weight: 700; }

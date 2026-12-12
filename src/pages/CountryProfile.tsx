@@ -16,7 +16,7 @@ import { TOPICS, hasQuiz, questionCount, questionsFor, type Topic } from '../lib
 import { flagUrl } from '../lib/difficulty';
 import { fmtCompact, fmtPeople, fmtUsd, fmtUsdAxis, fmtYears } from '../lib/format';
 import { NotFound } from './NotFound';
-import { getMeasure, measurePath, ordinal, rankCountries } from '../data/measures';
+import { economyMix, getMeasure, measurePath, ordinal, rankCountries } from '../data/measures';
 
 type Row = { label: string; value: ReactNode };
 
@@ -83,13 +83,13 @@ function governmentSummary(c: Country) {
 
 /** One stacked bar: how much of the economy comes from services, industry and farming. */
 function EconomyMix({ c }: { c: Country }) {
-  const m = c.economyMix!;
+  const m = economyMix(c)!;
   // Shares are measured separately (taxes are left out), so scale the three to fill the bar.
   const total = m.services + m.industry + m.agriculture;
   const parts = [
-    { key: 'services', label: 'Services', value: m.services, cls: 'mix-services' },
-    { key: 'industry', label: 'Industry', value: m.industry, cls: 'mix-industry' },
-    { key: 'agriculture', label: 'Farming, forestry and fishing', value: m.agriculture, cls: 'mix-farming' },
+    { key: 'services', label: 'Services', value: m.services, cls: 'mix-services', slug: 'services', short: 'Services' },
+    { key: 'industry', label: 'Industry', value: m.industry, cls: 'mix-industry', slug: 'industry', short: 'Industry' },
+    { key: 'agriculture', label: 'Farming, forestry and fishing', value: m.agriculture, cls: 'mix-farming', slug: 'farming', short: 'Farming' },
   ];
   return (
     <figure className="chart mix">
@@ -101,6 +101,11 @@ function EconomyMix({ c }: { c: Country }) {
         {parts.map((p) => <li key={p.key}><i className={p.cls} aria-hidden="true" />{p.label} <b>{Math.round(p.value)}%</b></li>)}
       </ul>
       <SourceNote sources={['world-bank']}>Share of GDP. The three don't always add up to 100% because taxes on products are counted separately.</SourceNote>
+      <p className="mix-maps">See how {c.name} compares on the world maps:</p>
+      <ul className="chip-links">
+        {parts.map((p) => <li key={p.key}><Link to={`/data/${p.slug}?c=${c.cca3.toLowerCase()}`}>{p.short}</Link></li>)}
+        {m.exports && <li><Link to={`/data/exports?c=${c.cca3.toLowerCase()}`}>Exports</Link></li>}
+      </ul>
     </figure>
   );
 }
@@ -126,7 +131,7 @@ function CountryChips({ codes }: { codes: string[] }) {
   return <div className="chip-row">{cs.map((n) => <Link key={n.cca3} to={countryPath(n)} className="chip">{n.name}</Link>)}</div>;
 }
 
-const RANK_SLUGS = ['population', 'area', 'life-expectancy', 'gdp-per-person', 'internet', 'forest', 'co2'];
+const RANK_SLUGS = ['population', 'area', 'life-expectancy', 'gdp-per-person', 'exports', 'internet', 'forest', 'co2'];
 
 /** Where the country sits on the Data maps, each linking to that map with the country picked. */
 function RankLinks({ c }: { c: Country }) {
@@ -376,7 +381,7 @@ function Profile({ c, content }: { c: Country; content: CountryContent | undefin
             <LineChart title="GDP per person (current US$)" data={series.series.gdpPerCapita} format={fmtUsd} axisFormat={fmtUsdAxis} />
           )}
         </div>
-        {c.economyMix && <EconomyMix c={c} />}
+        {economyMix(c) && <EconomyMix c={c} />}
       </Panel>
     ),
     culture: content?.culture && (
