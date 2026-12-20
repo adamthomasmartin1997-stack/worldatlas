@@ -1,4 +1,4 @@
-import { useEffect, useMemo, useRef } from 'react';
+import { useMemo } from 'react';
 import { Link, useNavigate, useParams, useSearchParams } from 'react-router-dom';
 import { ArrowRight, Play } from 'lucide-react';
 import { WorldMap } from '../components/WorldMap';
@@ -8,51 +8,13 @@ import { useData } from '../components/useData';
 import { REGIONS, SOVEREIGN, countryPath, fmt, getCountry, type Country } from '../data/countries';
 import { bucketOf, ordinal, quintileCuts, rankCountries } from '../data/measures';
 import {
-  HIGHEST_POINT, THEMES, belowSeaLevel, doubleLandlocked, getTheme, landlockedByRegion, landlockedCountries, naturalWonders, themePath,
+  HIGHEST_POINT, THEME_SECTIONS, belowSeaLevel, doubleLandlocked, getTheme, landlockedByRegion, landlockedCountries, naturalWonders,
   type HeritageFile, type Theme,
 } from '../data/geography';
 import { Legend } from './DataTopic';
+import { KeepGoing, ThemeNav, usePicked } from '../components/ThemeParts';
+import { FlagColours, Languages } from './ExploreCulture';
 import { NotFound } from './NotFound';
-
-/** The Geography themes as a row of chips, the current one marked (same pattern as the era and measure chips). */
-export function ThemeNav({ current }: { current?: string }) {
-  const list = useRef<HTMLOListElement>(null);
-  useEffect(() => {
-    const ol = list.current, on = ol?.querySelector<HTMLElement>('[aria-current]');
-    if (ol && on) ol.scrollLeft = on.offsetLeft - ol.offsetLeft - (ol.clientWidth - on.offsetWidth) / 2;
-  }, [current]);
-  return (
-    <nav className="era-nav" aria-label="Geography themes">
-      <ol ref={list}>
-        {THEMES.map((t) => (
-          <li key={t.slug}>
-            <Link to={themePath(t)} className={`chip${t.slug === current ? ' on' : ''}`} aria-current={t.slug === current ? 'page' : undefined}>{t.name}</Link>
-          </li>
-        ))}
-      </ol>
-    </nav>
-  );
-}
-
-function KeepGoing({ current, extra }: { current: string; extra: { to: string; label: string }[] }) {
-  return (
-    <section className="container section" style={{ paddingTop: 0, paddingBottom: 'var(--space-16)' }} aria-labelledby="next-h">
-      <h2 id="next-h">Keep going</h2>
-      <ul className="chip-links">
-        {THEMES.filter((t) => t.slug !== current).map((t) => <li key={t.slug}><Link to={themePath(t)}>{t.name}</Link></li>)}
-        {extra.map((x) => <li key={x.to}><Link to={x.to}>{x.label}</Link></li>)}
-      </ul>
-    </section>
-  );
-}
-
-/** ?c= picks a country on every theme page, so a link or a back button brings the same answer back. */
-function usePicked() {
-  const [params, setParams] = useSearchParams();
-  const picked = getCountry(params.get('c') ?? undefined);
-  const pick = (code: string) => setParams({ c: code.toLowerCase() }, { replace: true, preventScrollReset: true });
-  return { picked: picked?.sovereign ? picked : undefined, pick };
-}
 
 const metres = (v: number) => `${fmt.format(v)} m`;
 
@@ -377,19 +339,20 @@ function NaturalWonders() {
   );
 }
 
-const PAGES: Record<string, () => JSX.Element> = { mountains: Mountains, landlocked: Landlocked, 'natural-wonders': NaturalWonders };
+const PAGES: Record<string, () => JSX.Element> = { mountains: Mountains, landlocked: Landlocked, 'natural-wonders': NaturalWonders, languages: Languages, 'flag-colours': FlagColours };
 
 export function ExploreTheme() {
   const { theme } = useParams();
   const t: Theme | undefined = getTheme(theme);
   if (!t) return <NotFound />;
   const Page = PAGES[t.slug];
+  const section = THEME_SECTIONS.find((x) => x.name === t.section)!;
   return (
     <>
-      <PageHeader title={t.name} crumbs={[{ to: '/explore', label: 'Explore' }, { to: '/explore#geography', label: 'Geography' }, { label: t.name }]}>
+      <PageHeader title={t.name} crumbs={[{ to: '/explore', label: 'Explore' }, { to: `/explore#${section.id}`, label: section.name }, { label: t.name }]}>
         <p>{t.blurb}</p>
       </PageHeader>
-      <div className="container"><ThemeNav current={t.slug} /></div>
+      <div className="container"><ThemeNav current={t} /></div>
       <Page key={t.slug} />
     </>
   );

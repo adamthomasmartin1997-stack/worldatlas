@@ -54,29 +54,12 @@ const fame = load('data/sources/wikidata-fame.json')?.countries ?? {};
 
 /** Flags (flag-icons, MIT): copied per country, plus the colour families each flag uses, for similar-flag quiz options. */
 const FLAG_DIR = dirname(require.resolve('flag-icons/package.json')) + '/flags/4x3';
-function colourFamily(hex) {
-  let h = hex.replace('#', '').toLowerCase();
-  if (h.length === 3) h = [...h].map((x) => x + x).join('');
-  const [r, g, b] = [0, 2, 4].map((i) => parseInt(h.slice(i, i + 2), 16) / 255);
-  const max = Math.max(r, g, b), min = Math.min(r, g, b), l = (max + min) / 2, d = max - min;
-  if (d < 0.12) return l > 0.75 ? 'white' : l < 0.25 ? 'black' : 'grey';
-  let hue = max === r ? ((g - b) / d) % 6 : max === g ? (b - r) / d + 2 : (r - g) / d + 4;
-  hue = (hue * 60 + 360) % 360;
-  if (hue < 15 || hue >= 330) return 'red';
-  if (hue < 40) return 'orange';
-  if (hue < 70) return 'yellow';
-  if (hue < 170) return 'green';
-  if (hue < 260) return 'blue';
-  return 'purple';
-}
+// The colour families each flag covers at least 2% of, by area, largest first: measured by
+// scripts/flag-colours.mjs (npm run data:flag-colours), which draws every flag and counts pixels.
+const FLAG_COLOURS = load('data/flag-colours.json')?.flags ?? {};
 function flagColours(cca2) {
-  const file = `${FLAG_DIR}/${cca2.toLowerCase()}.svg`;
-  if (!existsSync(file)) return null;
-  const svg = readFileSync(file, 'utf8');
-  const counts = {};
-  for (const m of svg.matchAll(/fill(?:=|:)\s*"?(#[0-9a-fA-F]{3,6})\b/g)) counts[colourFamily(m[1])] = (counts[colourFamily(m[1])] ?? 0) + 1;
-  if (/<path(?![^>]*fill)[^>]*>/.test(svg) && !svg.includes('fill="none"')) counts.black = (counts.black ?? 0) + 1; // default fill is black
-  return Object.entries(counts).sort((a, b) => b[1] - a[1]).map(([k]) => k).filter((k) => k !== 'grey').slice(0, 4);
+  if (!existsSync(`${FLAG_DIR}/${cca2.toLowerCase()}.svg`)) return null;
+  return FLAG_COLOURS[cca2.toUpperCase()] ?? null;
 }
 const orgs = load('data/memberships.json').organisations;
 const cap = (s) => (s ? s[0].toUpperCase() + s.slice(1) : s);
@@ -190,7 +173,7 @@ const out = countries
     government: government(c),
     economyMix: economyMix(c.cca3),
     indicators: indicators(c.cca3),
-    flag: flagColours(c.cca2) ? { colours: flagColours(c.cca2) } : null,
+    flag: existsSync(`${FLAG_DIR}/${c.cca2.toLowerCase()}.svg`) ? { colours: flagColours(c.cca2) ?? [] } : null,
     fame: fame[c.cca3] ?? null,
     hasSeries: Boolean(wb[c.cca3]),
   }))

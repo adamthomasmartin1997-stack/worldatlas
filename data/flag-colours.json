@@ -1,0 +1,1399 @@
+{
+ "note": "Colour families covering at least 2% of each flag, largest first, keyed by ISO alpha-2. Made by scripts/flag-colours.mjs from flag-icons (MIT).",
+ "flags": {
+  "AD": [
+   "red",
+   "blue",
+   "yellow",
+   "orange"
+  ],
+  "AE": [
+   "red",
+   "green",
+   "white",
+   "black"
+  ],
+  "AF": [
+   "black",
+   "green",
+   "red"
+  ],
+  "AG": [
+   "red",
+   "black",
+   "blue",
+   "yellow",
+   "white"
+  ],
+  "AI": [
+   "blue",
+   "red",
+   "white"
+  ],
+  "AL": [
+   "red",
+   "black"
+  ],
+  "AM": [
+   "red",
+   "blue",
+   "yellow"
+  ],
+  "AO": [
+   "red",
+   "black",
+   "yellow"
+  ],
+  "AQ": [
+   "blue",
+   "white"
+  ],
+  "AR": [
+   "blue",
+   "white",
+   "orange"
+  ],
+  "ARAB": [
+   "green",
+   "white"
+  ],
+  "AS": [
+   "blue",
+   "white",
+   "red",
+   "orange"
+  ],
+  "ASEAN": [
+   "blue",
+   "red",
+   "yellow"
+  ],
+  "AT": [
+   "red",
+   "white"
+  ],
+  "AU": [
+   "blue",
+   "white",
+   "red"
+  ],
+  "AW": [
+   "blue",
+   "yellow",
+   "red"
+  ],
+  "AX": [
+   "blue",
+   "yellow",
+   "red"
+  ],
+  "AZ": [
+   "blue",
+   "green",
+   "red",
+   "white"
+  ],
+  "BA": [
+   "blue",
+   "yellow",
+   "white"
+  ],
+  "BB": [
+   "blue",
+   "yellow",
+   "black"
+  ],
+  "BD": [
+   "green",
+   "red"
+  ],
+  "BE": [
+   "black",
+   "yellow",
+   "red"
+  ],
+  "BF": [
+   "green",
+   "red",
+   "yellow"
+  ],
+  "BG": [
+   "white",
+   "green",
+   "red"
+  ],
+  "BH": [
+   "red",
+   "white"
+  ],
+  "BI": [
+   "white",
+   "red",
+   "green"
+  ],
+  "BJ": [
+   "green",
+   "yellow",
+   "red"
+  ],
+  "BL": [
+   "blue",
+   "red",
+   "white"
+  ],
+  "BM": [
+   "red",
+   "white",
+   "blue"
+  ],
+  "BN": [
+   "yellow",
+   "white",
+   "black",
+   "red"
+  ],
+  "BO": [
+   "green",
+   "red",
+   "yellow"
+  ],
+  "BQ": [
+   "red",
+   "white",
+   "blue"
+  ],
+  "BR": [
+   "green",
+   "yellow",
+   "blue"
+  ],
+  "BS": [
+   "blue",
+   "black",
+   "yellow"
+  ],
+  "BT": [
+   "yellow",
+   "orange",
+   "white"
+  ],
+  "BV": [
+   "red",
+   "blue",
+   "white"
+  ],
+  "BW": [
+   "blue",
+   "black",
+   "white"
+  ],
+  "BY": [
+   "red",
+   "green",
+   "white"
+  ],
+  "BZ": [
+   "blue",
+   "white",
+   "red",
+   "green",
+   "orange"
+  ],
+  "CA": [
+   "red",
+   "white"
+  ],
+  "CC": [
+   "green",
+   "yellow"
+  ],
+  "CD": [
+   "blue",
+   "red",
+   "yellow"
+  ],
+  "CEFTA": [
+   "blue",
+   "yellow"
+  ],
+  "CF": [
+   "yellow",
+   "white",
+   "green",
+   "blue",
+   "red"
+  ],
+  "CG": [
+   "yellow",
+   "green",
+   "red"
+  ],
+  "CH": [
+   "red",
+   "white"
+  ],
+  "CI": [
+   "white",
+   "orange",
+   "green"
+  ],
+  "CK": [
+   "blue",
+   "red",
+   "white"
+  ],
+  "CL": [
+   "red",
+   "white",
+   "blue"
+  ],
+  "CM": [
+   "yellow",
+   "green",
+   "red"
+  ],
+  "CN": [
+   "red",
+   "yellow"
+  ],
+  "CO": [
+   "yellow",
+   "blue",
+   "red"
+  ],
+  "CP": [
+   "blue",
+   "red",
+   "white"
+  ],
+  "CR": [
+   "blue",
+   "white",
+   "red"
+  ],
+  "CU": [
+   "blue",
+   "red",
+   "white"
+  ],
+  "CV": [
+   "blue",
+   "white",
+   "red",
+   "yellow"
+  ],
+  "CW": [
+   "blue",
+   "yellow"
+  ],
+  "CX": [
+   "blue",
+   "green",
+   "yellow"
+  ],
+  "CY": [
+   "white",
+   "orange"
+  ],
+  "CZ": [
+   "red",
+   "white",
+   "blue"
+  ],
+  "DE": [
+   "black",
+   "red",
+   "yellow"
+  ],
+  "DG": [
+   "blue",
+   "white",
+   "red",
+   "green"
+  ],
+  "DJ": [
+   "blue",
+   "green",
+   "white"
+  ],
+  "DK": [
+   "red",
+   "white"
+  ],
+  "DM": [
+   "green",
+   "red",
+   "yellow",
+   "white",
+   "black"
+  ],
+  "DO": [
+   "red",
+   "blue",
+   "white"
+  ],
+  "DZ": [
+   "white",
+   "green",
+   "red"
+  ],
+  "EAC": [
+   "blue",
+   "yellow",
+   "white",
+   "green",
+   "red",
+   "black"
+  ],
+  "EC": [
+   "yellow",
+   "red",
+   "blue",
+   "orange",
+   "green"
+  ],
+  "EE": [
+   "blue",
+   "black",
+   "white"
+  ],
+  "EG": [
+   "red",
+   "black",
+   "white",
+   "yellow"
+  ],
+  "EH": [
+   "red",
+   "green",
+   "black",
+   "white"
+  ],
+  "ER": [
+   "red",
+   "green",
+   "blue",
+   "yellow"
+  ],
+  "ES-CT": [
+   "yellow",
+   "red"
+  ],
+  "ES-GA": [
+   "white",
+   "blue"
+  ],
+  "ES-PV": [
+   "red",
+   "green",
+   "white"
+  ],
+  "ES": [
+   "red",
+   "yellow"
+  ],
+  "ET": [
+   "green",
+   "red",
+   "yellow",
+   "blue"
+  ],
+  "EU": [
+   "blue",
+   "yellow"
+  ],
+  "FI": [
+   "white",
+   "blue"
+  ],
+  "FJ": [
+   "blue",
+   "red",
+   "white"
+  ],
+  "FK": [
+   "blue",
+   "white",
+   "red",
+   "orange"
+  ],
+  "FM": [
+   "blue",
+   "white"
+  ],
+  "FO": [
+   "white",
+   "red",
+   "blue"
+  ],
+  "FR": [
+   "red",
+   "blue",
+   "white"
+  ],
+  "GA": [
+   "green",
+   "yellow",
+   "blue"
+  ],
+  "GB-ENG": [
+   "white",
+   "red"
+  ],
+  "GB-NIR": [
+   "white",
+   "red"
+  ],
+  "GB-SCT": [
+   "blue",
+   "white"
+  ],
+  "GB-WLS": [
+   "green",
+   "white",
+   "red"
+  ],
+  "GB": [
+   "red",
+   "white",
+   "blue"
+  ],
+  "GD": [
+   "red",
+   "yellow",
+   "green",
+   "orange"
+  ],
+  "GE": [
+   "white",
+   "red"
+  ],
+  "GF": [
+   "blue",
+   "red",
+   "white"
+  ],
+  "GG": [
+   "white",
+   "red",
+   "yellow"
+  ],
+  "GH": [
+   "red",
+   "green",
+   "yellow",
+   "black"
+  ],
+  "GI": [
+   "red",
+   "white",
+   "black"
+  ],
+  "GL": [
+   "red",
+   "white"
+  ],
+  "GM": [
+   "blue",
+   "green",
+   "red",
+   "white"
+  ],
+  "GN": [
+   "green",
+   "red",
+   "yellow"
+  ],
+  "GP": [
+   "blue",
+   "red",
+   "white"
+  ],
+  "GQ": [
+   "green",
+   "red",
+   "white",
+   "blue"
+  ],
+  "GR": [
+   "blue",
+   "white"
+  ],
+  "GS": [
+   "blue",
+   "red",
+   "white",
+   "black",
+   "yellow",
+   "orange"
+  ],
+  "GT": [
+   "blue",
+   "white",
+   "green"
+  ],
+  "GU": [
+   "blue",
+   "red",
+   "white",
+   "green"
+  ],
+  "GW": [
+   "yellow",
+   "green",
+   "red",
+   "black"
+  ],
+  "GY": [
+   "green",
+   "yellow",
+   "red",
+   "white",
+   "black"
+  ],
+  "HK": [
+   "red",
+   "white"
+  ],
+  "HM": [
+   "blue",
+   "white",
+   "red"
+  ],
+  "HN": [
+   "blue",
+   "white"
+  ],
+  "HR": [
+   "red",
+   "blue",
+   "white"
+  ],
+  "HT": [
+   "blue",
+   "red",
+   "white"
+  ],
+  "HU": [
+   "red",
+   "white",
+   "green"
+  ],
+  "IC": [
+   "white",
+   "blue",
+   "yellow"
+  ],
+  "ID": [
+   "red",
+   "white"
+  ],
+  "IE": [
+   "green",
+   "orange",
+   "white"
+  ],
+  "IL": [
+   "white",
+   "blue"
+  ],
+  "IM": [
+   "red",
+   "white"
+  ],
+  "IN": [
+   "orange",
+   "green",
+   "white",
+   "blue"
+  ],
+  "IO": [
+   "blue",
+   "white",
+   "red",
+   "green"
+  ],
+  "IQ": [
+   "red",
+   "black",
+   "white",
+   "green"
+  ],
+  "IR": [
+   "red",
+   "green",
+   "white"
+  ],
+  "IS": [
+   "blue",
+   "red",
+   "white"
+  ],
+  "IT": [
+   "green",
+   "red",
+   "white"
+  ],
+  "JE": [
+   "white",
+   "red",
+   "yellow"
+  ],
+  "JM": [
+   "yellow",
+   "green",
+   "black"
+  ],
+  "JO": [
+   "red",
+   "green",
+   "black",
+   "white"
+  ],
+  "JP": [
+   "white",
+   "red"
+  ],
+  "KE": [
+   "red",
+   "black",
+   "green",
+   "white"
+  ],
+  "KG": [
+   "red",
+   "yellow",
+   "orange"
+  ],
+  "KH": [
+   "blue",
+   "red",
+   "white"
+  ],
+  "KI": [
+   "red",
+   "blue",
+   "white",
+   "yellow"
+  ],
+  "KM": [
+   "green",
+   "yellow",
+   "blue",
+   "white",
+   "red"
+  ],
+  "KN": [
+   "black",
+   "red",
+   "green",
+   "yellow",
+   "white"
+  ],
+  "KP": [
+   "red",
+   "blue",
+   "white"
+  ],
+  "KR": [
+   "white",
+   "black",
+   "red",
+   "blue"
+  ],
+  "KW": [
+   "green",
+   "red",
+   "black",
+   "white"
+  ],
+  "KY": [
+   "blue",
+   "red",
+   "white",
+   "yellow",
+   "green"
+  ],
+  "KZ": [
+   "blue",
+   "yellow",
+   "green"
+  ],
+  "LA": [
+   "red",
+   "blue",
+   "white"
+  ],
+  "LB": [
+   "red",
+   "white",
+   "green"
+  ],
+  "LC": [
+   "blue",
+   "yellow",
+   "black",
+   "white"
+  ],
+  "LI": [
+   "red",
+   "blue",
+   "yellow"
+  ],
+  "LK": [
+   "red",
+   "yellow",
+   "orange",
+   "green"
+  ],
+  "LR": [
+   "red",
+   "white",
+   "blue"
+  ],
+  "LS": [
+   "white",
+   "blue",
+   "green",
+   "black"
+  ],
+  "LT": [
+   "yellow",
+   "green",
+   "red"
+  ],
+  "LU": [
+   "red",
+   "white",
+   "blue"
+  ],
+  "LV": [
+   "red",
+   "white"
+  ],
+  "LY": [
+   "black",
+   "red",
+   "green"
+  ],
+  "MA": [
+   "red"
+  ],
+  "MC": [
+   "red",
+   "white"
+  ],
+  "MD": [
+   "red",
+   "blue",
+   "yellow",
+   "orange"
+  ],
+  "ME": [
+   "red",
+   "yellow",
+   "orange"
+  ],
+  "MF": [
+   "blue",
+   "red",
+   "white"
+  ],
+  "MG": [
+   "red",
+   "green",
+   "white"
+  ],
+  "MH": [
+   "blue",
+   "white",
+   "orange"
+  ],
+  "MK": [
+   "red",
+   "yellow",
+   "orange"
+  ],
+  "ML": [
+   "yellow",
+   "green",
+   "red"
+  ],
+  "MM": [
+   "yellow",
+   "red",
+   "green",
+   "white"
+  ],
+  "MN": [
+   "red",
+   "blue",
+   "yellow"
+  ],
+  "MO": [
+   "green",
+   "white"
+  ],
+  "MP": [
+   "blue",
+   "white"
+  ],
+  "MQ": [
+   "green",
+   "black",
+   "red"
+  ],
+  "MR": [
+   "green",
+   "red",
+   "yellow"
+  ],
+  "MS": [
+   "blue",
+   "red",
+   "white",
+   "orange"
+  ],
+  "MT": [
+   "red",
+   "white"
+  ],
+  "MU": [
+   "red",
+   "blue",
+   "yellow",
+   "green"
+  ],
+  "MV": [
+   "red",
+   "green"
+  ],
+  "MW": [
+   "red",
+   "green",
+   "black"
+  ],
+  "MX": [
+   "green",
+   "red",
+   "white"
+  ],
+  "MY": [
+   "red",
+   "white",
+   "blue",
+   "yellow"
+  ],
+  "MZ": [
+   "yellow",
+   "green",
+   "red",
+   "black",
+   "white"
+  ],
+  "NA": [
+   "red",
+   "green",
+   "blue",
+   "white",
+   "yellow"
+  ],
+  "NC": [
+   "green",
+   "blue",
+   "yellow",
+   "red",
+   "black"
+  ],
+  "NE": [
+   "orange",
+   "green",
+   "white"
+  ],
+  "NF": [
+   "green",
+   "white"
+  ],
+  "NG": [
+   "green",
+   "white"
+  ],
+  "NI": [
+   "blue",
+   "white"
+  ],
+  "NL": [
+   "red",
+   "white",
+   "blue"
+  ],
+  "NO": [
+   "red",
+   "blue",
+   "white"
+  ],
+  "NP": [
+   "red",
+   "blue",
+   "white"
+  ],
+  "NR": [
+   "blue",
+   "yellow",
+   "white"
+  ],
+  "NU": [
+   "yellow",
+   "red",
+   "white",
+   "blue"
+  ],
+  "NZ": [
+   "blue",
+   "red",
+   "white"
+  ],
+  "OM": [
+   "red",
+   "green",
+   "white"
+  ],
+  "PA": [
+   "white",
+   "blue",
+   "red"
+  ],
+  "PC": [
+   "blue"
+  ],
+  "PE": [
+   "red",
+   "white"
+  ],
+  "PF": [
+   "red",
+   "white",
+   "orange",
+   "blue"
+  ],
+  "PG": [
+   "black",
+   "red",
+   "yellow"
+  ],
+  "PH": [
+   "blue",
+   "red",
+   "white",
+   "yellow"
+  ],
+  "PK": [
+   "green",
+   "white"
+  ],
+  "PL": [
+   "white",
+   "red"
+  ],
+  "PM": [
+   "blue",
+   "red",
+   "white"
+  ],
+  "PN": [
+   "blue",
+   "red",
+   "white",
+   "green",
+   "yellow"
+  ],
+  "PR": [
+   "red",
+   "blue",
+   "white"
+  ],
+  "PS": [
+   "green",
+   "black",
+   "red",
+   "white"
+  ],
+  "PT": [
+   "red",
+   "green",
+   "yellow"
+  ],
+  "PW": [
+   "blue",
+   "yellow"
+  ],
+  "PY": [
+   "red",
+   "blue",
+   "white"
+  ],
+  "QA": [
+   "red",
+   "white"
+  ],
+  "RE": [
+   "blue",
+   "red",
+   "white"
+  ],
+  "RO": [
+   "blue",
+   "yellow",
+   "red"
+  ],
+  "RS": [
+   "white",
+   "red",
+   "blue",
+   "yellow"
+  ],
+  "RU": [
+   "white",
+   "blue",
+   "red"
+  ],
+  "RW": [
+   "blue",
+   "yellow",
+   "green"
+  ],
+  "SA": [
+   "green",
+   "white"
+  ],
+  "SB": [
+   "blue",
+   "green",
+   "yellow",
+   "white"
+  ],
+  "SC": [
+   "red",
+   "green",
+   "blue",
+   "yellow",
+   "white"
+  ],
+  "SD": [
+   "red",
+   "black",
+   "green",
+   "white"
+  ],
+  "SE": [
+   "blue",
+   "yellow"
+  ],
+  "SG": [
+   "white",
+   "red"
+  ],
+  "SH-AC": [
+   "blue",
+   "red",
+   "white",
+   "green"
+  ],
+  "SH-HL": [
+   "blue",
+   "red",
+   "white",
+   "yellow"
+  ],
+  "SH-TA": [
+   "blue",
+   "red",
+   "white",
+   "yellow"
+  ],
+  "SH": [
+   "red",
+   "white",
+   "blue"
+  ],
+  "SI": [
+   "blue",
+   "red",
+   "white"
+  ],
+  "SJ": [
+   "red",
+   "blue",
+   "white"
+  ],
+  "SK": [
+   "red",
+   "white",
+   "blue"
+  ],
+  "SL": [
+   "green",
+   "blue",
+   "white"
+  ],
+  "SM": [
+   "white",
+   "blue",
+   "green",
+   "yellow"
+  ],
+  "SN": [
+   "green",
+   "red",
+   "yellow"
+  ],
+  "SO": [
+   "blue",
+   "white"
+  ],
+  "SR": [
+   "green",
+   "red",
+   "white",
+   "yellow"
+  ],
+  "SS": [
+   "blue",
+   "green",
+   "black",
+   "red",
+   "white",
+   "yellow"
+  ],
+  "ST": [
+   "green",
+   "yellow",
+   "red",
+   "black"
+  ],
+  "SV": [
+   "blue",
+   "white"
+  ],
+  "SX": [
+   "red",
+   "blue",
+   "white",
+   "yellow"
+  ],
+  "SY": [
+   "green",
+   "black",
+   "white",
+   "red"
+  ],
+  "SZ": [
+   "blue",
+   "red",
+   "yellow",
+   "black",
+   "white"
+  ],
+  "TC": [
+   "blue",
+   "red",
+   "white",
+   "yellow"
+  ],
+  "TD": [
+   "blue",
+   "yellow",
+   "red"
+  ],
+  "TF": [
+   "blue",
+   "white",
+   "red"
+  ],
+  "TG": [
+   "green",
+   "yellow",
+   "red"
+  ],
+  "TH": [
+   "red",
+   "white",
+   "blue"
+  ],
+  "TJ": [
+   "white",
+   "red",
+   "green",
+   "yellow"
+  ],
+  "TK": [
+   "blue",
+   "yellow"
+  ],
+  "TL": [
+   "red",
+   "black",
+   "yellow",
+   "white"
+  ],
+  "TM": [
+   "green",
+   "red",
+   "orange",
+   "yellow"
+  ],
+  "TN": [
+   "red",
+   "white"
+  ],
+  "TO": [
+   "red",
+   "white"
+  ],
+  "TR": [
+   "red",
+   "white"
+  ],
+  "TT": [
+   "red",
+   "black",
+   "white"
+  ],
+  "TV": [
+   "blue",
+   "red",
+   "white",
+   "yellow"
+  ],
+  "TW": [
+   "red",
+   "blue",
+   "white"
+  ],
+  "TZ": [
+   "black",
+   "green",
+   "blue",
+   "yellow"
+  ],
+  "UA": [
+   "blue",
+   "yellow"
+  ],
+  "UG": [
+   "yellow",
+   "red",
+   "black",
+   "white"
+  ],
+  "UM": [
+   "red",
+   "white",
+   "blue"
+  ],
+  "UN": [
+   "blue",
+   "white"
+  ],
+  "US": [
+   "red",
+   "white",
+   "blue"
+  ],
+  "UY": [
+   "white",
+   "blue",
+   "yellow"
+  ],
+  "UZ": [
+   "white",
+   "green",
+   "blue",
+   "red"
+  ],
+  "VA": [
+   "yellow",
+   "white"
+  ],
+  "VC": [
+   "yellow",
+   "green",
+   "blue"
+  ],
+  "VE": [
+   "yellow",
+   "red",
+   "blue"
+  ],
+  "VG": [
+   "blue",
+   "red",
+   "white",
+   "green",
+   "yellow"
+  ],
+  "VI": [
+   "white",
+   "yellow",
+   "blue",
+   "red"
+  ],
+  "VN": [
+   "red",
+   "yellow"
+  ],
+  "VU": [
+   "red",
+   "green",
+   "black",
+   "yellow"
+  ],
+  "WF": [
+   "blue",
+   "red",
+   "white"
+  ],
+  "WS": [
+   "red",
+   "blue"
+  ],
+  "XK": [
+   "blue",
+   "yellow"
+  ],
+  "XX": [
+   "white"
+  ],
+  "YE": [
+   "red",
+   "white",
+   "black"
+  ],
+  "YT": [
+   "blue",
+   "red",
+   "white"
+  ],
+  "ZA": [
+   "green",
+   "red",
+   "blue",
+   "white",
+   "black",
+   "yellow"
+  ],
+  "ZM": [
+   "green",
+   "orange",
+   "black",
+   "red"
+  ],
+  "ZW": [
+   "green",
+   "yellow",
+   "red",
+   "white",
+   "black"
+  ]
+ }
+}

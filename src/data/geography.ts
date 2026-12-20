@@ -1,15 +1,22 @@
-// The Geography themes in Explore. Everything here is read from countries.json and
+// The Geography and Culture themes in Explore (Culture's data helpers are in culture.ts). Everything here is read from countries.json and
 // heritage.json (Wikidata, mledoze/countries); the only working-out is which landlocked
 // countries are "double landlocked" (every neighbour is landlocked too), which says so on its page.
 import { REGIONS, SOVEREIGN, fmt, type Country } from './countries';
 import type { Measure } from './measures';
 
-export interface Theme { slug: string; name: string; blurb: string }
+export type ThemeSection = 'Geography' | 'Culture';
+export const THEME_SECTIONS: { name: ThemeSection; id: string; blurb: string }[] = [
+  { name: 'Geography', id: 'geography', blurb: 'Mountains, coastlines and natural wonders, country by country.' },
+  { name: 'Culture', id: 'culture', blurb: 'The languages people speak and the flags they fly.' },
+];
+export interface Theme { slug: string; name: string; blurb: string; section: ThemeSection }
 
 export const THEMES: Theme[] = [
-  { slug: 'mountains', name: 'Highest and lowest points', blurb: 'The top of every country, and the places that sit below sea level.' },
-  { slug: 'landlocked', name: 'Landlocked countries', blurb: 'The countries with no coast at all, and the two that are surrounded by them.' },
-  { slug: 'natural-wonders', name: 'Natural wonders', blurb: 'World Heritage Sites picked for their nature: reefs, volcanoes, forests and canyons.' },
+  { slug: 'mountains', name: 'Highest and lowest points', blurb: 'The top of every country, and the places that sit below sea level.', section: 'Geography' },
+  { slug: 'landlocked', name: 'Landlocked countries', blurb: 'The countries with no coast at all, and the two that are surrounded by them.', section: 'Geography' },
+  { slug: 'natural-wonders', name: 'Natural wonders', blurb: 'World Heritage Sites picked for their nature: reefs, volcanoes, forests and canyons.', section: 'Geography' },
+  { slug: 'languages', name: 'Languages', blurb: 'Which languages are official where, and the countries with the most of them.', section: 'Culture' },
+  { slug: 'flag-colours', name: 'Flag colours', blurb: 'Which colours the world puts on its flags, and which flags use the most.', section: 'Culture' },
 ];
 
 export const getTheme = (slug: string | undefined) => THEMES.find((t) => t.slug === slug);

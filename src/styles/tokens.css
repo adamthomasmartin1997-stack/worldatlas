@@ -40,6 +40,15 @@
   --seq-none: #e4e2d8; /* no data */
   --seq-sea: #e8f1f8;
 
+  /* Flag colours page: one swatch per colour family, close to real flag colours. */
+  --flag-red: #d52b1e;
+  --flag-white: #ffffff;
+  --flag-blue: #1f4fa3;
+  --flag-yellow: #f5c518;
+  --flag-green: #13854a;
+  --flag-black: #1b1b1b;
+  --flag-orange: #f08a24;
+
   /* Map */
   --map-sea: var(--ocean);
   --map-border: var(--ink);
