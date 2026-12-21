@@ -1,6 +1,7 @@
 /**
  * Government facts per country from Wikidata (CC0): form of government, the offices of the head of
- * state and head of government, the national anthem and the motto. (Memberships of international organisations
+ * state and head of government, and the national anthem. (Mottos come from wikidata-mottos.mjs, which filters out
+ * slogans and mislabelled translations. Memberships of international organisations
  * come from the curated data/memberships.json instead: Wikidata's lists were incomplete.)
  *
  *   node scripts/importers/wikidata-government.mjs
@@ -34,11 +35,6 @@ for (let i = 0; i < qids.length; i += 25) {
       const e = entry(qid(r.c));
       if (!e[key] && !/^Q\d+$/.test(r.xL.value)) e[key] = r.xL.value;
     }
-  }
-  for (const r of await sparql(`SELECT ?c ?m WHERE { ${hint} VALUES ?c { ${values} } ?c wdt:P1451 ?m . }`)) {
-    const e = entry(qid(r.c));
-    const lang = r.m['xml:lang'];
-    if (!e.motto || lang === 'en') e.motto = { text: r.m.value, lang };
   }
   console.log(`countries ${Math.min(i + 25, qids.length)}/${qids.length}`);
 }

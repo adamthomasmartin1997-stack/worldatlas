@@ -1,0 +1,12 @@
+{
+ "_readme": "Hand-checked fixes for national mottos, applied by scripts/importers/wikidata-mottos.mjs. 'allowLanguage': languages a motto is genuinely in although they aren't official there (the UK's and the Netherlands' mottos are in French). 'remove': countries whose Wikidata 'motto' is something else (an anthem's name, a saying). 'set': the motto to use instead, with its English meaning, where Wikidata's value is wrong or mislabelled.",
+ "allowLanguage": { "GBR": ["fr"], "NLD": ["fr"] },
+ "remove": ["BHR", "EGY", "CXR"],
+ "set": {
+  "TZA": { "text": "Uhuru na Umoja", "lang": "sw", "en": "Freedom and Unity" },
+  "ECU": { "text": "Dios, patria y libertad", "lang": "es", "en": "God, homeland and liberty" },
+  "USA": { "text": "In God We Trust", "lang": "en" },
+  "ZAF": { "text": "ǃke e: ǀxarra ǁke", "lang": "xam", "en": "Diverse people unite" },
+  "MYS": { "text": "Bersekutu Bertambah Mutu", "lang": "ms", "en": "Unity Is Strength" }
+ }
+}

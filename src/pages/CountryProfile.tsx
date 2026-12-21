@@ -59,7 +59,13 @@ function governmentRows(c: Country): Row[] {
     if (g.headOfGovernment) rows.push({ label: 'Head of government', value: g.headOfGovernment });
   }
   if (g.anthem) rows.push({ label: 'National anthem', value: g.anthem });
-  if (g.motto) rows.push({ label: 'Motto', value: <span lang={g.motto.lang}>{g.motto.text}</span> });
+  if (g.motto) {
+    const m = g.motto;
+    rows.push({
+      label: 'Motto',
+      value: <><span lang={m.lang}>{m.text}</span>{m.en && m.en !== m.text && <span className="muted"> ({m.en})</span>}{m.translated && <span className="muted"> (in English)</span>}</>,
+    });
+  }
   return rows;
 }
 

@@ -1,0 +1,5 @@
+{
+ "_readme": "Hand-checked fixes for government facts from Wikidata, applied by scripts/build-data.mjs. Cyprus: Wikidata had a vandalised value; its president is head of state and of government. Antigua and Barbuda: Wikidata gave the Governor-General, who represents the head of state; the head of state is the monarch.",
+ "headOfState": { "CYP": "President of Cyprus", "ATG": "Monarch of Antigua and Barbuda" },
+ "headOfGovernment": { "CYP": "President of Cyprus" }
+}

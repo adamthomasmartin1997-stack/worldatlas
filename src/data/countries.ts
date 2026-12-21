@@ -44,7 +44,8 @@ export interface Country {
     headOfState: string | null;
     headOfGovernment: string | null;
     anthem: string | null;
-    motto: { text: string; lang: string } | null;
+    /** In its original language, with an English meaning when Wikidata has one; `translated` when only English is known. */
+    motto: { text: string; lang: string; en?: string; translated?: boolean } | null;
     memberships: string[];
   } | null;
   /** Share of GDP by sector, latest year with all three (World Bank). */

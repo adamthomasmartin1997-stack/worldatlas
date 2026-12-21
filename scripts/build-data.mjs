@@ -49,6 +49,8 @@ const latest = (s) => (s?.length ? s[s.length - 1] : null);
 const citySource = load('data/sources/wikidata-cities.json');
 const geo = load('data/sources/wikidata-geography.json')?.countries ?? {};
 const gov = load('data/sources/wikidata-government.json')?.countries ?? {};
+const mottos = load('data/sources/wikidata-mottos.json')?.countries ?? {};
+const govFixes = load('data/government-corrections.json') ?? {};
 const fame = load('data/sources/wikidata-fame.json')?.countries ?? {};
 // Landmark photos (data/photos, data/sources/landmarks.json) are kept for a future gallery but not built into the site yet.
 
@@ -72,10 +74,10 @@ function government(c) {
     .filter(([, o]) => (o.members === 'un-members' ? c.unMember && !['VAT', 'PSE'].includes(c.cca3) : o.members.includes(c.cca3)))
     .map(([key]) => key);
   const out = {
-    headOfState: cap(g.headOfStateOffice) ?? null,
-    headOfGovernment: cap(g.headOfGovernmentOffice) ?? null,
+    headOfState: govFixes.headOfState?.[c.cca3] ?? cap(g.headOfStateOffice) ?? null,
+    headOfGovernment: govFixes.headOfGovernment?.[c.cca3] ?? cap(g.headOfGovernmentOffice) ?? null,
     anthem: cap(g.anthem) ?? null,
-    motto: g.motto ?? null,
+    motto: mottos[c.cca3] ?? null,
     memberships,
   };
   return out.headOfState || memberships.length ? out : null;

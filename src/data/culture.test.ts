@@ -23,4 +23,18 @@ describe('culture themes', () => {
     expect(counts[0].colour).toBe('red');
     expect(mostColourfulFlags()[0].flag!.colours.length).toBeGreaterThanOrEqual(5);
   });
+
+  it('keep real mottos and leave out tourism slogans and mislabelled translations', () => {
+    const motto = (code: string) => getCountry(code)!.government?.motto;
+    expect(motto('TZA')?.text).toBe('Uhuru na Umoja');
+    expect(motto('COL')).toMatchObject({ text: 'Libertad y Orden', lang: 'es', en: 'Freedom and Order' });
+    expect(motto('AUT')).toBeNull(); // only a tourism slogan on Wikidata
+    expect(motto('NZL')).toBeNull();
+    for (const c of SOVEREIGN) {
+      const m = c.government?.motto;
+      if (m) expect(m.lang).not.toBe('cy'); // Welsh translations were filed as other countries' mottos
+    }
+    expect(getCountry('CYP')!.government?.headOfState).toBe('President of Cyprus');
+  });
 });
+

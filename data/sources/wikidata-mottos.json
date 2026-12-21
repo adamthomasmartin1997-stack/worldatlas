@@ -1,0 +1,642 @@
+{
+ "source": "wikidata",
+ "licence": "CC0-1.0",
+ "url": "https://query.wikidata.org/sparql",
+ "retrieved": "2026-12-21T14:30:45.662Z",
+ "countries": {
+  "CAN": {
+   "text": "A mari usque ad mare",
+   "lang": "la"
+  },
+  "ZAF": {
+   "text": "ǃke e: ǀxarra ǁke",
+   "lang": "xam",
+   "en": "Diverse people unite"
+  },
+  "DZA": {
+   "text": "بالشّعب وللشّعب",
+   "lang": "ar"
+  },
+  "CHL": {
+   "text": "Por la razón o la fuerza",
+   "lang": "es",
+   "en": "By Right or Might"
+  },
+  "ESP": {
+   "text": "Plus Ultra",
+   "lang": "la"
+  },
+  "SGP": {
+   "text": "Majulah Singapura",
+   "lang": "ms",
+   "en": "Onward, Singapore"
+  },
+  "SAU": {
+   "text": "لَا إِلٰهَ إِلَّا ٱلله مُحَمَّدٌ رَسُولُ ٱلله",
+   "lang": "ar",
+   "en": "There is no god but Allah; Muhammad is the messenger of God"
+  },
+  "BRN": {
+   "text": "الدائمون المحسنون بالهدى",
+   "lang": "ms-arab",
+   "en": "Always in service with God's guidance"
+  },
+  "THA": {
+   "text": "ชาติ ศาสนา พระมหากษัตริย์",
+   "lang": "th"
+  },
+  "TZA": {
+   "text": "Uhuru na Umoja",
+   "lang": "sw",
+   "en": "Freedom and Unity"
+  },
+  "USA": {
+   "text": "In God We Trust",
+   "lang": "en"
+  },
+  "BEL": {
+   "text": "L’union fait la force",
+   "lang": "fr",
+   "en": "Strength lies in unity"
+  },
+  "LIE": {
+   "text": "Für Gott, Fürst und Vaterland",
+   "lang": "de",
+   "en": "For God, Prince, and Fatherland"
+  },
+  "LTU": {
+   "text": "Vienybė težydi",
+   "lang": "lt"
+  },
+  "GRC": {
+   "text": "Ελευθερία ή Θάνατος",
+   "lang": "el"
+  },
+  "PER": {
+   "text": "Firme y feliz por la unión",
+   "lang": "es",
+   "en": "Firm and Happy for the Union"
+  },
+  "KHM": {
+   "text": "ជាតិ សាសនា ព្រះមហាក្សត្រ",
+   "lang": "km"
+  },
+  "TUR": {
+   "text": "Yurtta sulh, cihanda sulh",
+   "lang": "tr"
+  },
+  "IND": {
+   "text": "सत्यमेव जयते",
+   "lang": "sa"
+  },
+  "TUV": {
+   "text": "Tuvalu for the Almighty",
+   "lang": "en"
+  },
+  "MHL": {
+   "text": "Jepilpilin ke ejukaan",
+   "lang": "mh",
+   "en": "Accomplishment through joint effort"
+  },
+  "KIR": {
+   "text": "Te Mauri, te Raoi ao te Tabomoa",
+   "lang": "gil"
+  },
+  "AGO": {
+   "text": "Virtus Unita Fortior",
+   "lang": "la"
+  },
+  "CAF": {
+   "text": "Unité, Dignité, Travail",
+   "lang": "fr",
+   "en": "Unity, Dignity, Work"
+  },
+  "TUN": {
+   "text": "حرية، نظام، عدالة",
+   "lang": "ar"
+  },
+  "ZMB": {
+   "text": "One Zambia, One Nation",
+   "lang": "en"
+  },
+  "ZWE": {
+   "text": "Unity, Freedom, Work",
+   "lang": "en"
+  },
+  "NOR": {
+   "text": "Alt for Norge",
+   "lang": "no"
+  },
+  "CHE": {
+   "text": "Unus pro omnibus, omnes pro uno",
+   "lang": "la",
+   "en": "One for all, all for one"
+  },
+  "NRU": {
+   "text": "God's will first",
+   "lang": "en"
+  },
+  "FSM": {
+   "text": "Peace, Unity, Liberty",
+   "lang": "en"
+  },
+  "FJI": {
+   "text": "Rerevaka na Kalou ka Doka na Tui",
+   "lang": "fj",
+   "en": "Fear God and honour the Queen"
+  },
+  "SUR": {
+   "text": "Justitia – Pietas – Fides",
+   "lang": "la",
+   "en": "Justice – Piety – Trust"
+  },
+  "PRY": {
+   "text": "Paz y justicia",
+   "lang": "es",
+   "en": "Peace and justice"
+  },
+  "GUY": {
+   "text": "One People, One Nation, One Destiny",
+   "lang": "en"
+  },
+  "ECU": {
+   "text": "Dios, patria y libertad",
+   "lang": "es",
+   "en": "God, homeland and liberty"
+  },
+  "VNM": {
+   "text": "Độc lập – Tự do – Hạnh phúc",
+   "lang": "vi",
+   "en": "Independence – Freedom – Happiness"
+  },
+  "KOR": {
+   "text": "홍익인간(弘益人間): 널리 인간을 이롭게 하라",
+   "lang": "ko"
+  },
+  "MLI": {
+   "text": "Mɔgɔ kelen, laɲini kelen, dannaya kelen",
+   "lang": "bm",
+   "en": "One people, one goal, one faith"
+  },
+  "TGO": {
+   "text": "Travail, Liberté, Patrie",
+   "lang": "fr",
+   "en": "Work, Liberty, Homeland"
+  },
+  "BFA": {
+   "text": "Unity–Progress–Justice",
+   "lang": "en",
+   "translated": true
+  },
+  "BDI": {
+   "text": "Unité, Travail, Progrès",
+   "lang": "fr"
+  },
+  "CIV": {
+   "text": "Union – Discipline – Travail",
+   "lang": "fr",
+   "en": "Unity – Discipline – Work"
+  },
+  "CMR": {
+   "text": "Paix – Travail – Patrie",
+   "lang": "fr",
+   "en": "Peace – Work – Fatherland"
+  },
+  "CPV": {
+   "text": "Paz, Trabalho, Pátria",
+   "lang": "pt"
+  },
+  "GHA": {
+   "text": "Freedom and Justice",
+   "lang": "en"
+  },
+  "FRA": {
+   "text": "Liberté, égalité, fraternité",
+   "lang": "fr"
+  },
+  "GBR": {
+   "text": "Dieu et mon droit",
+   "lang": "fr"
+  },
+  "TLS": {
+   "text": "Unidade, Acção, Progresso",
+   "lang": "pt",
+   "en": "Unity, Action, Progress"
+  },
+  "TCD": {
+   "text": "الاتحاد، العمل، التقدم",
+   "lang": "ar",
+   "en": "Unity, Work, Progress"
+  },
+  "TON": {
+   "text": "Ko e ʻOtua mo Tonga ko hoku tofiʻa",
+   "lang": "to",
+   "en": "God and Tonga are my Inheritance"
+  },
+  "SLB": {
+   "text": "To Lead is to Serve",
+   "lang": "en"
+  },
+  "VUT": {
+   "text": "Long God yumi stanap",
+   "lang": "bi",
+   "en": "In God we stand"
+  },
+  "COL": {
+   "text": "Libertad y Orden",
+   "lang": "es",
+   "en": "Freedom and Order"
+  },
+  "BOL": {
+   "text": "La Unión es la Fuerza",
+   "lang": "es",
+   "en": "Unity is Strength"
+  },
+  "TTO": {
+   "text": "Together We Aspire, Together We Achieve",
+   "lang": "en"
+  },
+  "SSD": {
+   "text": "Justice, Liberty, Prosperity",
+   "lang": "en"
+  },
+  "BEN": {
+   "text": "Fraternité, Justice, Travail",
+   "lang": "fr",
+   "en": "Fraternity, Justice, Labour"
+  },
+  "BWA": {
+   "text": "Rain",
+   "lang": "en"
+  },
+  "COM": {
+   "text": "وحدة، تضامن، تنمية",
+   "lang": "ar",
+   "en": "Unity – Solidarity – Development"
+  },
+  "COG": {
+   "text": "Unité, Travail, Progrès",
+   "lang": "fr",
+   "en": "Unity, Work, Progress"
+  },
+  "COD": {
+   "text": "Justice – Paix – Travail",
+   "lang": "fr",
+   "en": "Justice – Peace – Work"
+  },
+  "DJI": {
+   "text": "Unité, Égalité, Paix",
+   "lang": "fr",
+   "en": "Unity, Equality, Peace"
+  },
+  "GNQ": {
+   "text": "Unidad, Paz, Justicia",
+   "lang": "es",
+   "en": "Unity, Peace, Justice"
+  },
+  "GAB": {
+   "text": "Union, Travail, Justice",
+   "lang": "fr",
+   "en": "Union, Work, Justice"
+  },
+  "GMB": {
+   "text": "Progress, Peace, Prosperity",
+   "lang": "en"
+  },
+  "GIN": {
+   "text": "Travail, Justice, Solidarité",
+   "lang": "fr",
+   "en": "Work, Justice, Solidarity"
+  },
+  "GNB": {
+   "text": "Unidade, Luta, Progresso",
+   "lang": "pt",
+   "en": "Unity, Fight, Progress"
+  },
+  "NER": {
+   "text": "Fraternity, Work, Progress",
+   "lang": "en",
+   "translated": true
+  },
+  "NGA": {
+   "text": "Unity and Faith, Peace and Progress",
+   "lang": "en"
+  },
+  "UGA": {
+   "text": "kwa mungu na nchi yangu",
+   "lang": "sw",
+   "en": "For God and My Country"
+  },
+  "DEU": {
+   "text": "Einigkeit und Recht und Freiheit",
+   "lang": "de",
+   "en": "Unity and Justice and Freedom"
+  },
+  "AND": {
+   "text": "Virtus Unita Fortior",
+   "lang": "la"
+  },
+  "VCT": {
+   "text": "Pax et Justitia",
+   "lang": "la",
+   "en": "Peace and Justice"
+  },
+  "LCA": {
+   "text": "The Land, The People, The Light",
+   "lang": "en"
+  },
+  "KNA": {
+   "text": "Country Above Self",
+   "lang": "en"
+  },
+  "ATG": {
+   "text": "Each Endeavouring, All Achieving",
+   "lang": "en"
+  },
+  "HND": {
+   "text": "Libre, Soberana e Independiente",
+   "lang": "es",
+   "en": "Free, Sovereign and Independent"
+  },
+  "DMA": {
+   "text": "After God is the earth",
+   "lang": "en"
+  },
+  "LSO": {
+   "text": "Khotso, Pula, Nala",
+   "lang": "st",
+   "en": "Peace, Rain, Prosperity"
+  },
+  "LBR": {
+   "text": "The Love Of Liberty Brought Us Here",
+   "lang": "en"
+  },
+  "MRT": {
+   "text": "شرف إخاء عدل",
+   "lang": "ar",
+   "en": "Honor, Fraternity, Justice"
+  },
+  "RWA": {
+   "text": "Ubumwe, Umurimo, Gukunda Igihugu",
+   "lang": "rw",
+   "en": "Unity, Work, Patriotism"
+  },
+  "STP": {
+   "text": "Unidade, Disciplina, Trabalho",
+   "lang": "pt",
+   "en": "Unity, Discipline, Labour"
+  },
+  "SEN": {
+   "text": "Un Peuple, Un But, Une Foi",
+   "lang": "fr",
+   "en": "One People, One Goal, One Faith"
+  },
+  "SDN": {
+   "text": "النصر لنا",
+   "lang": "ar"
+  },
+  "SWZ": {
+   "text": "Siyinqaba",
+   "lang": "ss",
+   "en": "We are a fortress"
+  },
+  "TKL": {
+   "text": "Tokelau for the Almighty",
+   "lang": "en"
+  },
+  "IOT": {
+   "text": "In tutela nostra Limuria",
+   "lang": "la"
+  },
+  "SLV": {
+   "text": "Dios, Unión, Libertad",
+   "lang": "es",
+   "en": "God, Unity, Freedom"
+  },
+  "IRN": {
+   "text": "استقلال، آزادی، جمهوری اسلامی",
+   "lang": "fa"
+  },
+  "CRI": {
+   "text": "Vivan siempre el trabajo y la paz",
+   "lang": "es"
+  },
+  "PAN": {
+   "text": "Pro Mundi Beneficio",
+   "lang": "la"
+  },
+  "YEM": {
+   "text": "ٱللَّهُ، ٱلْوَطَنُ، ٱلثَوْرَةُ، ٱلْوَحْدَةُ",
+   "lang": "ar",
+   "en": "God, Country, Revolution, Unity"
+  },
+  "JOR": {
+   "text": "الله، الوطن، الملك",
+   "lang": "ar",
+   "en": "God, Country, King"
+  },
+  "MUS": {
+   "text": "L’étoile et la clé de l’océan Indien",
+   "lang": "fr",
+   "en": "Star and Key of the Indian Ocean"
+  },
+  "PRI": {
+   "text": "Juan es su nombre",
+   "lang": "es"
+  },
+  "GIB": {
+   "text": "Montis Insignia Calpe",
+   "lang": "la",
+   "en": "Badge of the Rock of Gibraltar"
+  },
+  "GEO": {
+   "text": "ძალა ერთობაშია",
+   "lang": "ka"
+  },
+  "SMR": {
+   "text": "Libertas",
+   "lang": "la",
+   "en": "Freedom"
+  },
+  "CUB": {
+   "text": "¡Patria o Muerte, Venceremos!",
+   "lang": "es",
+   "en": "Homeland or Death, we shall overcome!"
+  },
+  "GUF": {
+   "text": "Fert Aurum Industria",
+   "lang": "la"
+  },
+  "CYM": {
+   "text": "He hath founded it upon the seas",
+   "lang": "en"
+  },
+  "JAM": {
+   "text": "Out of Many, One People",
+   "lang": "en"
+  },
+  "GRD": {
+   "text": "Ever Conscious of God We Aspire, Build and Advance as One People",
+   "lang": "en"
+  },
+  "GTM": {
+   "text": "Libre Crezca Fecundo",
+   "lang": "es"
+  },
+  "DOM": {
+   "text": "Dios, Patria, Libertad",
+   "lang": "es",
+   "en": "God, Homeland, Freedom"
+  },
+  "MYS": {
+   "text": "Bersekutu Bertambah Mutu",
+   "lang": "ms",
+   "en": "Unity Is Strength"
+  },
+  "MDG": {
+   "text": "Amour, Patrie, Progrès",
+   "lang": "fr",
+   "en": "Love, Land of Our Ancestors, Progress"
+  },
+  "MAR": {
+   "text": "الله، الوطن، الملك",
+   "lang": "ar"
+  },
+  "VIR": {
+   "text": "United in Pride and Hope",
+   "lang": "en"
+  },
+  "MSR": {
+   "text": "A people of excellence, moulded by nature, nurtured by God",
+   "lang": "en"
+  },
+  "GUM": {
+   "text": "Tånó I' Man CHamoru",
+   "lang": "ch"
+  },
+  "CZE": {
+   "text": "Pravda vítězí.",
+   "lang": "cs"
+  },
+  "MCO": {
+   "text": "Deo Juvante",
+   "lang": "la"
+  },
+  "BLZ": {
+   "text": "Sub Umbra Floreo",
+   "lang": "la",
+   "en": "Under the shade I flourish"
+  },
+  "BHS": {
+   "text": "Forward, Upward, Onward, Together",
+   "lang": "en"
+  },
+  "LAO": {
+   "text": "ສັນຕິພາບ ເອກະລາດ ປະຊາທິປະໄຕ ເອກະພາບ ວັດທະນາຖາວອນ",
+   "lang": "lo",
+   "en": "Peace, independence, democracy, unity and prosperity"
+  },
+  "NPL": {
+   "text": "जननी जन्मभूमिश्च स्वर्गादपि गरीयसी",
+   "lang": "sa",
+   "en": "Mother and Motherland are Greater than Heaven"
+  },
+  "IMN": {
+   "text": "Quocunque Jeceris, Stabit",
+   "lang": "la",
+   "en": "Whithersoever you throw it, it will stand"
+  },
+  "MWI": {
+   "text": "Unity and Freedom",
+   "lang": "en"
+  },
+  "NAM": {
+   "text": "Unity, Liberty, Justice",
+   "lang": "en"
+  },
+  "ASM": {
+   "text": "Sāmoa, Muamua Le Atua",
+   "lang": "sm",
+   "en": "Samoa, Let God Be First"
+  },
+  "REU": {
+   "text": "Florebo quocumque ferar",
+   "lang": "la"
+  },
+  "TCA": {
+   "text": "Each Endeavouring, All Achieving",
+   "lang": "en"
+  },
+  "LVA": {
+   "text": "Tēvzemei un Brīvībai",
+   "lang": "lv"
+  },
+  "BMU": {
+   "text": "Quo Fata Ferunt",
+   "lang": "la",
+   "en": "Whither the Fates carry (us)"
+  },
+  "BRB": {
+   "text": "Pride and Industry",
+   "lang": "en"
+  },
+  "IDN": {
+   "text": "Bhinneka Tunggal Ika",
+   "lang": "sa"
+  },
+  "HTI": {
+   "text": "L'Union fait la force",
+   "lang": "fr"
+  },
+  "SYC": {
+   "text": "Finis Coronat Opus",
+   "lang": "la",
+   "en": "The End Crowns the Work"
+  },
+  "SLE": {
+   "text": "Unity, Freedom, Justice",
+   "lang": "en"
+  },
+  "SHN": {
+   "text": "Loyal and Unshakeable",
+   "lang": "en"
+  },
+  "AIA": {
+   "text": "Unity, Strength and Endurance",
+   "lang": "en"
+  },
+  "VGB": {
+   "text": "Vigilate",
+   "lang": "la",
+   "en": "Be Vigilant"
+  },
+  "SXM": {
+   "text": "Semper pro Grediens",
+   "lang": "la"
+  },
+  "NLD": {
+   "text": "Je maintiendrai",
+   "lang": "fr"
+  },
+  "PYF": {
+   "text": "Liberté, Égalité, Fraternité",
+   "lang": "fr"
+  },
+  "NFK": {
+   "text": "Inasmuch",
+   "lang": "en"
+  },
+  "SPM": {
+   "text": "A mare labor",
+   "lang": "fr"
+  },
+  "SGS": {
+   "text": "Leo Terram Propriam Protegat",
+   "lang": "la"
+  },
+  "CCK": {
+   "text": "Onward our island",
+   "lang": "en"
+  }
+ }
+}
