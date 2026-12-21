@@ -4,10 +4,11 @@
 import { REGIONS, SOVEREIGN, fmt, type Country } from './countries';
 import type { Measure } from './measures';
 
-export type ThemeSection = 'Geography' | 'Culture';
+export type ThemeSection = 'Geography' | 'Culture' | 'Politics';
 export const THEME_SECTIONS: { name: ThemeSection; id: string; blurb: string }[] = [
   { name: 'Geography', id: 'geography', blurb: 'Mountains, coastlines and natural wonders, country by country.' },
   { name: 'Culture', id: 'culture', blurb: 'The languages people speak and the flags they fly.' },
+  { name: 'Politics', id: 'politics', blurb: 'Who runs each country, and the clubs countries join.' },
 ];
 export interface Theme { slug: string; name: string; blurb: string; section: ThemeSection }
 
@@ -17,6 +18,8 @@ export const THEMES: Theme[] = [
   { slug: 'natural-wonders', name: 'Natural wonders', blurb: 'World Heritage Sites picked for their nature: reefs, volcanoes, forests and canyons.', section: 'Geography' },
   { slug: 'languages', name: 'Languages', blurb: 'Which languages are official where, and the countries with the most of them.', section: 'Culture' },
   { slug: 'flag-colours', name: 'Flag colours', blurb: 'Which colours the world puts on its flags, and which flags use the most.', section: 'Culture' },
+  { slug: 'organisations', name: 'World organisations', blurb: 'The UN, the EU, NATO and 11 more: who belongs to which, on a map.', section: 'Politics' },
+  { slug: 'monarchies', name: 'Kings, queens and presidents', blurb: 'The 43 countries that still have a monarch, and who is in charge everywhere else.', section: 'Politics' },
 ];
 
 export const getTheme = (slug: string | undefined) => THEMES.find((t) => t.slug === slug);

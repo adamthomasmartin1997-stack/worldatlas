@@ -16,6 +16,7 @@ import { TOPICS, hasQuiz, questionCount, questionsFor, type Topic } from '../lib
 import { flagUrl } from '../lib/difficulty';
 import { fmtCompact, fmtPeople, fmtUsd, fmtUsdAxis, fmtYears } from '../lib/format';
 import { NotFound } from './NotFound';
+import { orgSlug } from '../data/politics';
 import { economyMix, getMeasure, measurePath, ordinal, rankCountries } from '../data/measures';
 
 type Row = { label: string; value: ReactNode };
@@ -232,7 +233,7 @@ function Profile({ c, content }: { c: Country; content: CountryContent | undefin
   const memberships = (c.government?.memberships ?? []).map((k) => {
     const o = ORGANISATIONS[k];
     const own = content?.government?.memberships?.find((m) => m.title === o.name);
-    return { title: o.name, text: own?.text ?? o.text, url: o.url };
+    return { key: k, title: o.name, text: own?.text ?? o.text, url: o.url };
   });
 
   const [params] = useSearchParams();
@@ -360,6 +361,7 @@ function Profile({ c, content }: { c: Country; content: CountryContent | undefin
                 <div key={m.title} className="item-card">
                   <span className="item-title">{m.url ? <a href={m.url} target="_blank" rel="noreferrer">{m.title}</a> : m.title}</span>
                   <span className="muted">{m.text}</span>
+                  <Link className="text-link" to={`/explore/organisations?org=${orgSlug(m.key)}&c=${c.cca3.toLowerCase()}`}>See every member on a map <ArrowRight size={16} aria-hidden="true" /></Link>
                 </div>
               ))}</div>
             </div>

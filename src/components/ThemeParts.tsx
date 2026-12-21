@@ -1,6 +1,6 @@
 import { useEffect, useRef } from 'react';
 import { Link, useSearchParams } from 'react-router-dom';
-import { getCountry } from '../data/countries';
+import { REGIONS, countryPath, getCountry, type Country } from '../data/countries';
 import { THEMES, getTheme, themePath, type Theme } from '../data/geography';
 
 /** The themes of one Explore section as a row of chips, the current one marked (same pattern as the era and measure chips). */
@@ -42,4 +42,24 @@ export function usePicked() {
   const picked = getCountry(params.get('c') ?? undefined);
   const pick = (code: string) => setParams({ c: code.toLowerCase() }, { replace: true, preventScrollReset: true });
   return { picked: picked?.sovereign ? picked : undefined, pick };
+}
+
+/** Countries in a list, grouped by region, as chips linking to each country. */
+export function ByRegion({ countries }: { countries: Country[] }) {
+  return (
+    <>
+      {REGIONS.map((r) => {
+        const inRegion = countries.filter((c) => c.region === r);
+        if (!inRegion.length) return null;
+        return (
+          <div key={r} className="sub-group">
+            <h3>{r} <span className="muted">({inRegion.length})</span></h3>
+            <ul className="chip-links">
+              {inRegion.map((c) => <li key={c.cca3}><Link to={countryPath(c)}>{c.name}</Link></li>)}
+            </ul>
+          </div>
+        );
+      })}
+    </>
+  );
 }

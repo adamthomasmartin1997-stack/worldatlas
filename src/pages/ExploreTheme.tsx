@@ -14,6 +14,7 @@ import {
 import { Legend } from './DataTopic';
 import { KeepGoing, ThemeNav, usePicked } from '../components/ThemeParts';
 import { FlagColours, Languages } from './ExploreCulture';
+import { Monarchies, Organisations } from './ExplorePolitics';
 import { NotFound } from './NotFound';
 
 const metres = (v: number) => `${fmt.format(v)} m`;
@@ -339,7 +340,7 @@ function NaturalWonders() {
   );
 }
 
-const PAGES: Record<string, () => JSX.Element> = { mountains: Mountains, landlocked: Landlocked, 'natural-wonders': NaturalWonders, languages: Languages, 'flag-colours': FlagColours };
+const PAGES: Record<string, () => JSX.Element> = { mountains: Mountains, landlocked: Landlocked, 'natural-wonders': NaturalWonders, languages: Languages, 'flag-colours': FlagColours, organisations: Organisations, monarchies: Monarchies };
 
 export function ExploreTheme() {
   const { theme } = useParams();

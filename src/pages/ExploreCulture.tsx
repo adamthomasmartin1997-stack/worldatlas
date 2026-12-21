@@ -4,33 +4,13 @@ import { ArrowRight, Play } from 'lucide-react';
 import { WorldMap } from '../components/WorldMap';
 import { CountrySearch } from '../components/CountrySearch';
 import { SourceNote } from '../components/ui';
-import { KeepGoing } from '../components/ThemeParts';
-import { REGIONS, SOVEREIGN, countryPath, getCountry, type Country } from '../data/countries';
+import { ByRegion, KeepGoing } from '../components/ThemeParts';
+import { SOVEREIGN, countryPath, getCountry } from '../data/countries';
 import { FLAG_COLOURS, flagColourCounts, languagesByCountries, mostColourfulFlags, mostLanguages, type FlagColour } from '../data/culture';
 import { flagUrl } from '../lib/difficulty';
 
 const SOVEREIGN_SET = new Set(SOVEREIGN.map((c) => c.cca3));
 const list = (names: string[]) => (names.length < 2 ? names.join('') : `${names.slice(0, -1).join(', ')} and ${names[names.length - 1]}`);
-
-/** Countries in a list, grouped by region, as chips linking to each country. */
-function ByRegion({ countries }: { countries: Country[] }) {
-  return (
-    <>
-      {REGIONS.map((r) => {
-        const inRegion = countries.filter((c) => c.region === r);
-        if (!inRegion.length) return null;
-        return (
-          <div key={r} className="sub-group">
-            <h3>{r} <span className="muted">({inRegion.length})</span></h3>
-            <ul className="chip-links">
-              {inRegion.map((c) => <li key={c.cca3}><Link to={countryPath(c)}>{c.name}</Link></li>)}
-            </ul>
-          </div>
-        );
-      })}
-    </>
-  );
-}
 
 // ---- Languages --------------------------------------------------------------------------------
 
