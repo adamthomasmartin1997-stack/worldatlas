@@ -1,0 +1,9 @@
+{
+ "_readme": "Language names from mledoze/countries that are dialect labels or out of date, mapped to the language itself, so each country shows on the right language map. Applied by scripts/build-data.mjs. Moldova's constitution has named its language Romanian since 2023.",
+ "rename": {
+  "Swiss German": "German",
+  "Austro-Bavarian German": "German",
+  "Southern Sotho": "Sotho",
+  "Moldavian": "Romanian"
+ }
+}

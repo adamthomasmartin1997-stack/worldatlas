@@ -1,5 +1,21 @@
 {
- "_readme": "Hand-checked fixes for government facts from Wikidata, applied by scripts/build-data.mjs. Cyprus: Wikidata had a vandalised value; its president is head of state and of government. Antigua and Barbuda: Wikidata gave the Governor-General, who represents the head of state; the head of state is the monarch.",
- "headOfState": { "CYP": "President of Cyprus", "ATG": "Monarch of Antigua and Barbuda" },
- "headOfGovernment": { "CYP": "President of Cyprus" }
+ "_readme": "Hand-checked fixes for government facts from Wikidata, applied by scripts/build-data.mjs. Cyprus: Wikidata had a vandalised value; its president is head of state and of government. Antigua and Barbuda: Wikidata gave the Governor-General, who represents the head of state; the head of state is the monarch. Switzerland: the seven-member Federal Council is head of state and government together; the President of the Confederation only chairs it for a year. Myanmar: the State Counsellor post ended after the 2021 coup; under the 2008 constitution the president leads both state and government (check after each change of government). Syria: the 2025 constitutional declaration has no prime minister; the president leads the government. Sudan: the Transitional Military Council was replaced by the Transitional Sovereignty Council in 2019. Liechtenstein, Eswatini, Timor-Leste, San Marino: misspelt, renamed or incomplete titles.",
+ "headOfState": {
+  "CYP": "President of Cyprus",
+  "ATG": "Monarch of Antigua and Barbuda",
+  "CHE": "Swiss Federal Council",
+  "LIE": "Prince of Liechtenstein",
+  "SWZ": "King of Eswatini",
+  "SDN": "Chairman of the Transitional Sovereignty Council",
+  "SMR": "Captains Regent of San Marino",
+  "TLS": "President of Timor-Leste",
+  "MMR": "President of Myanmar"
+ },
+ "headOfGovernment": {
+  "CYP": "President of Cyprus",
+  "CHE": "Swiss Federal Council",
+  "MMR": "President of Myanmar",
+  "SYR": "President of Syria",
+  "TLS": "Prime Minister of Timor-Leste"
+ }
 }
