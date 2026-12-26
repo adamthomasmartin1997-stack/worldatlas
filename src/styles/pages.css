@@ -859,7 +859,7 @@ a.chip:hover { color: var(--ink); background: var(--sun); background: var(--tint
 /* Homepage: Explore themes */
 .home-themes { display: grid; gap: var(--space-4); grid-template-columns: 1fr; margin-top: var(--space-4); }
 @media (min-width: 640px) { .home-themes { grid-template-columns: repeat(2, 1fr); } }
-@media (min-width: 1025px) { .home-themes { grid-template-columns: repeat(4, 1fr); } }
+@media (min-width: 1025px) { .home-themes { grid-template-columns: repeat(3, 1fr); } }
 .home-theme { display: grid; align-content: start; gap: var(--space-2); }
 .home-theme h3 a { color: var(--ink); text-decoration: none; }
 .home-theme h3 a:hover { text-decoration: underline; }
@@ -899,3 +899,5 @@ a.chip:hover { color: var(--ink); background: var(--sun); background: var(--tint
 .review-findings li { padding-left: var(--space-3); border-left: 3px solid var(--ink-muted); }
 .review-findings p { margin: 0; }
 .review-why { display: grid; gap: var(--space-1); margin-top: var(--space-1) !important; color: var(--ink-muted); }
+
+.currency-list { list-style: none; margin: 0; padding: 0; display: grid; gap: var(--space-2); }

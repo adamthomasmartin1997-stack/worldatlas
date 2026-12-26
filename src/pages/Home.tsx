@@ -13,7 +13,7 @@ import { THEMES, THEME_SECTIONS, themePath } from '../data/geography';
 import { themeLink } from '../components/ExploreLinks';
 
 const SECTIONS = [
-  { to: '/explore', icon: Compass, title: 'Explore', text: 'Maps of mountains, languages, flags, kings and queens, and more.' },
+  { to: '/explore', icon: Compass, title: 'Explore', text: 'Maps of mountains, languages, flags, kings and queens, Nobel prizes and the World Cup.' },
   { to: '/countries', icon: Flag, title: 'Countries', text: 'A profile for every country and territory.' },
   { to: '/history', icon: Landmark, title: 'History', text: 'Nine eras, thousands of events, and what happened at the same time.' },
   { to: '/games', icon: Gamepad2, title: 'Games', text: 'Map, typing, quiz and timeline games, plus your weak spots.' },

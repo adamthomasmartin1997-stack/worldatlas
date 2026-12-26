@@ -52,6 +52,7 @@ const gov = load('data/sources/wikidata-government.json')?.countries ?? {};
 const mottos = load('data/sources/wikidata-mottos.json')?.countries ?? {};
 const govFixes = load('data/government-corrections.json') ?? {};
 const languageRename = load('data/language-corrections.json')?.rename ?? {};
+const currencyFixes = load('data/currency-corrections.json') ?? {};
 const fame = load('data/sources/wikidata-fame.json')?.countries ?? {};
 // Landmark photos (data/photos, data/sources/landmarks.json) are kept for a future gallery but not built into the site yet.
 
@@ -157,7 +158,7 @@ const out = countries
     subregion: c.subregion || null,
     capital: c.capital ?? [],
     languages: [...new Set(Object.values(c.languages ?? {}).map((l) => languageRename[l] ?? l))],
-    currencies: Object.entries(c.currencies ?? {}).map(([code, v]) => ({ code, name: v.name })),
+    currencies: currencyFixes.currencies?.[c.cca3] ?? Object.entries(c.currencies ?? {}).map(([code, v]) => ({ code, name: v.name })),
     area: area(c.cca3, c.area),
     highestPoint: wd[c.cca3]?.highestPoint ?? null,
     lowestPoint: lowestPoint(c),
@@ -165,7 +166,7 @@ const out = countries
     wikidata: wd[c.cca3]?.wikidata ?? null,
     latlng: c.latlng,
     landlocked: c.landlocked,
-    borders: c.borders,
+    borders: currencyFixes.borders?.[c.cca3] ?? c.borders,
     callingCode: c.idd?.root ? c.idd.root + (c.idd.suffixes?.length === 1 ? c.idd.suffixes[0] : '') : null,
     tld: c.tld ?? [],
     demonym: c.demonyms?.eng?.m ?? null,
@@ -192,6 +193,11 @@ for (const c of out) if (c.flag) writeFileSync(`public/data/flags/${c.cca3.toLow
 // Deep-dive extras, loaded on demand by the deep-dive pages:
 // - heritage.json: each country's best-known World Heritage Sites with coordinates (Wikidata, CC0)
 // - structure.json: population by age and sex, and jobs by sector (World Bank, CC BY 4.0)
+// - src/data/sport.json: men's World Cups and the Olympic Games, hosts and winners (Wikidata, CC0)
+{
+  const sport = load('data/sources/wikidata-sport.json');
+  if (sport) writeFileSync('src/data/sport.json', JSON.stringify(sport));
+}
 // - nobel.json: every Nobel Prize winner and the country they were born in, by today's borders (Wikidata, CC0)
 {
   const nobel = load('data/sources/wikidata-nobel.json');

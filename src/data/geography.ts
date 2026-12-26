@@ -4,12 +4,13 @@
 import { REGIONS, SOVEREIGN, fmt, type Country } from './countries';
 import type { Measure } from './measures';
 
-export type ThemeSection = 'Geography' | 'Culture' | 'Politics' | 'Science';
+export type ThemeSection = 'Geography' | 'Culture' | 'Politics' | 'Science' | 'Sport';
 export const THEME_SECTIONS: { name: ThemeSection; id: string; blurb: string }[] = [
   { name: 'Geography', id: 'geography', blurb: 'Mountains, coastlines and natural wonders, country by country.' },
   { name: 'Culture', id: 'culture', blurb: 'The languages people speak and the flags they fly.' },
   { name: 'Politics', id: 'politics', blurb: 'Who runs each country, and the clubs countries join.' },
   { name: 'Science', id: 'science', blurb: 'Where Nobel Prize winners come from, and who puts the most into research.' },
+  { name: 'Sport', id: 'sport', blurb: 'Who has won the World Cup, and where the Olympics have been.' },
 ];
 export interface Theme { slug: string; name: string; blurb: string; section: ThemeSection }
 
@@ -17,12 +18,16 @@ export const THEMES: Theme[] = [
   { slug: 'mountains', name: 'Highest and lowest points', blurb: 'The top of every country, and the places that sit below sea level.', section: 'Geography' },
   { slug: 'landlocked', name: 'Landlocked countries', blurb: 'The countries with no coast at all, and the two that are surrounded by them.', section: 'Geography' },
   { slug: 'natural-wonders', name: 'Natural wonders', blurb: 'World Heritage Sites picked for their nature: reefs, volcanoes, forests and canyons.', section: 'Geography' },
+  { slug: 'neighbours', name: 'Neighbours and islands', blurb: 'Which countries touch the most others, which touch just one, and which touch none.', section: 'Geography' },
   { slug: 'languages', name: 'Languages', blurb: 'Which languages are official where, and the countries with the most of them.', section: 'Culture' },
   { slug: 'flag-colours', name: 'Flag colours', blurb: 'Which colours the world puts on its flags, and which flags use the most.', section: 'Culture' },
   { slug: 'organisations', name: 'World organisations', blurb: 'The UN, the EU, NATO and 11 more: who belongs to which, on a map.', section: 'Politics' },
   { slug: 'monarchies', name: 'Kings, queens and presidents', blurb: 'The 43 countries that still have a monarch, and who is in charge everywhere else.', section: 'Politics' },
+  { slug: 'currencies', name: 'Currencies', blurb: 'The euro, the dollar and the CFA franc: the money countries share, on a map.', section: 'Politics' },
   { slug: 'nobel-prizes', name: 'Nobel prizes', blurb: 'Where every winner was born, prize by prize, and how few of them are women.', section: 'Science' },
   { slug: 'research', name: 'Research and scientists', blurb: 'How much each country spends on research, and how many researchers it has.', section: 'Science' },
+  { slug: 'world-cup', name: 'The World Cup', blurb: "Every men's World Cup: who won, who hosted, and who won at home.", section: 'Sport' },
+  { slug: 'olympics', name: 'The Olympic Games', blurb: 'Every Summer and Winter Games since 1896, and the countries that hosted them.', section: 'Sport' },
 ];
 
 export const getTheme = (slug: string | undefined) => THEMES.find((t) => t.slug === slug);
@@ -106,3 +111,16 @@ export function naturalWonders(file: HeritageFile, countries: Country[] = SOVERE
   for (const w of sites.values()) w.countries.sort((a, b) => a.name.localeCompare(b.name));
   return [...sites.values()].sort((a, b) => a.name.localeCompare(b.name));
 }
+
+// ---- Neighbours -------------------------------------------------------------------------------
+
+/** Countries with the most land neighbours, most first (sovereign neighbours and territories both count). */
+export function mostNeighbours(countries: Country[] = SOVEREIGN, n = 10): Country[] {
+  return [...countries].sort((a, b) => b.borders.length - a.borders.length || a.name.localeCompare(b.name)).slice(0, n);
+}
+/** Countries with no land border at all (islands and island groups, plus a few others), by name. */
+export const noLandBorders = (countries: Country[] = SOVEREIGN) => countries.filter((c) => c.borders.length === 0).sort((a, b) => a.name.localeCompare(b.name));
+/** Countries with exactly one land neighbour, by name. */
+export const oneNeighbour = (countries: Country[] = SOVEREIGN) => countries.filter((c) => c.borders.length === 1).sort((a, b) => a.name.localeCompare(b.name));
+/** Countries completely surrounded by one other country. */
+export const enclaves = (countries: Country[] = SOVEREIGN) => oneNeighbour(countries).filter((c) => c.landlocked);

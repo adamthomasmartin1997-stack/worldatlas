@@ -1,0 +1,10 @@
+{
+ "_readme": "Currency and border fixes for mledoze/countries, applied by scripts/build-data.mjs. Zimbabwe: the 2009 multi-currency list ended; since April 2024 it uses the ZiG (Zimbabwe Gold) alongside the US dollar. Bulgaria joined the euro on 1 January 2026. Cuba scrapped the convertible peso (CUC) in 2021. Micronesia uses the US dollar. Sri Lanka has no land border with India (India's own list agrees).",
+ "currencies": {
+  "ZWE": [{ "code": "ZWG", "name": "Zimbabwe Gold (ZiG)" }, { "code": "USD", "name": "United States dollar" }],
+  "BGR": [{ "code": "EUR", "name": "Euro" }],
+  "CUB": [{ "code": "CUP", "name": "Cuban peso" }],
+  "FSM": [{ "code": "USD", "name": "United States dollar" }]
+ },
+ "borders": { "LKA": [] }
+}

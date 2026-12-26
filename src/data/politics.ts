@@ -40,3 +40,26 @@ export const COMMONWEALTH_REALMS = ['GBR', 'ATG', 'AUS', 'BHS', 'BLZ', 'CAN', 'G
 export function monarchies(countries: Country[] = SOVEREIGN) {
   return countries.filter(isMonarchy).sort((a, b) => a.name.localeCompare(b.name));
 }
+
+// ---- Currencies -------------------------------------------------------------------------------
+
+export interface Currency { code: string; name: string; countries: Country[] }
+
+/** Every currency used by a sovereign country, most countries first. */
+export function currencies(countries: Country[] = SOVEREIGN): Currency[] {
+  const m = new Map<string, Currency>();
+  for (const c of countries) for (const x of c.currencies) {
+    const row = m.get(x.code) ?? { code: x.code, name: x.name, countries: [] };
+    row.countries.push(c);
+    m.set(x.code, row);
+  }
+  return [...m.values()].map((x) => ({ ...x, countries: x.countries.sort((a, b) => a.name.localeCompare(b.name)) }))
+    .sort((a, b) => b.countries.length - a.countries.length || a.name.localeCompare(b.name));
+}
+/** Currencies used in more than one country. */
+export const sharedCurrencies = (countries: Country[] = SOVEREIGN) => currencies(countries).filter((x) => x.countries.length > 1);
+/** Countries that use another country's currency (or a shared one) and have none of their own. */
+export const noOwnCurrency = (countries: Country[] = SOVEREIGN) => {
+  const shared = new Set(sharedCurrencies(countries).map((x) => x.code));
+  return countries.filter((c) => c.currencies.length > 0 && c.currencies.every((x) => shared.has(x.code))).sort((a, b) => a.name.localeCompare(b.name));
+};

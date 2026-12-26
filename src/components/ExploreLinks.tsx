@@ -2,10 +2,13 @@ import { Link } from 'react-router-dom';
 import { ArrowRight } from 'lucide-react';
 import { fmt, type Country } from '../data/countries';
 import { THEMES, THEME_SECTIONS, doubleLandlocked, themePath, type Theme } from '../data/geography';
-import { COMMONWEALTH_REALMS, isMonarchy, organisations } from '../data/politics';
+import { COMMONWEALTH_REALMS, currencies, isMonarchy, organisations } from '../data/politics';
+import { SPORT, worldCupWins } from '../data/sport';
 
 const DOUBLE = new Set(doubleLandlocked().map((c) => c.cca3));
 const ORG_COUNT = organisations().length;
+const CURRENCY_USERS = new Map(currencies().map((x) => [x.code, x.countries.length]));
+const WC_WINS = new Map(worldCupWins().map((w) => [w.country.cca3, w.years.length]));
 
 function list(items: string[]) {
   if (items.length <= 1) return items.join('');
@@ -46,6 +49,23 @@ export function themeLink(t: Theme, c: Country): { to: string; text: string } | 
         to: `${base}?c=${code}`,
         text: COMMONWEALTH_REALMS.includes(c.cca3) && c.cca3 !== 'GBR' ? 'Shares the British monarch' : isMonarchy(c) ? 'Has a monarch' : `Head of state: ${c.government.headOfState}`,
       };
+    case 'neighbours':
+      return { to: `${base}?c=${code}`, text: c.borders.length ? `${c.borders.length} land neighbour${c.borders.length > 1 ? 's' : ''}` : 'No land borders at all' };
+    case 'currencies': {
+      const x = c.currencies[0];
+      if (!x) return null;
+      const n = CURRENCY_USERS.get(x.code) ?? 1;
+      return { to: `${base}?cur=${x.code.toLowerCase()}&c=${code}`, text: `Uses the ${x.name === 'Euro' ? 'euro' : x.name}${n > 1 ? `, shared with ${n - 1} other${n > 2 ? 's' : ''}` : ''}` };
+    }
+    case 'world-cup': {
+      const w = WC_WINS.get(c.cca3) ?? 0;
+      const hosted = SPORT.worldCups.filter((x) => x.hosts.includes(c.cca3)).length;
+      return { to: `${base}?c=${code}`, text: w ? `Won the men's World Cup ${w === 1 ? 'once' : `${w} times`}` : hosted ? `Hosted the World Cup${hosted > 1 ? ` ${hosted} times` : ''}` : "The men's World Cup, country by country" };
+    }
+    case 'olympics': {
+      const n = SPORT.olympics.filter((g) => g.hosts.includes(c.cca3)).length;
+      return { to: `${base}?c=${code}`, text: n ? `Hosted the Olympics ${n === 1 ? 'once' : `${n} times`}` : 'Every Olympic host, on a map' };
+    }
     case 'nobel-prizes':
       return { to: `${base}?c=${code}`, text: `Nobel Prize winners born in ${c.name}` };
     case 'research': {

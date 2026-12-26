@@ -1,0 +1,599 @@
+{
+ "retrieved": "2026-12-26",
+ "worldCups": [
+  {
+   "year": 1930,
+   "hosts": [
+    "URY"
+   ],
+   "winner": "URY"
+  },
+  {
+   "year": 1934,
+   "hosts": [
+    "ITA"
+   ],
+   "winner": "ITA"
+  },
+  {
+   "year": 1938,
+   "hosts": [
+    "FRA"
+   ],
+   "winner": "ITA"
+  },
+  {
+   "year": 1950,
+   "hosts": [
+    "BRA"
+   ],
+   "winner": "URY"
+  },
+  {
+   "year": 1954,
+   "hosts": [
+    "CHE"
+   ],
+   "winner": "DEU"
+  },
+  {
+   "year": 1958,
+   "hosts": [
+    "SWE"
+   ],
+   "winner": "BRA"
+  },
+  {
+   "year": 1962,
+   "hosts": [
+    "CHL"
+   ],
+   "winner": "BRA"
+  },
+  {
+   "year": 1966,
+   "hosts": [
+    "GBR"
+   ],
+   "winner": "GBR",
+   "team": "England"
+  },
+  {
+   "year": 1970,
+   "hosts": [
+    "MEX"
+   ],
+   "winner": "BRA"
+  },
+  {
+   "year": 1974,
+   "hosts": [
+    "DEU"
+   ],
+   "winner": "DEU"
+  },
+  {
+   "year": 1978,
+   "hosts": [
+    "ARG"
+   ],
+   "winner": "ARG"
+  },
+  {
+   "year": 1982,
+   "hosts": [
+    "ESP"
+   ],
+   "winner": "ITA"
+  },
+  {
+   "year": 1986,
+   "hosts": [
+    "MEX"
+   ],
+   "winner": "ARG"
+  },
+  {
+   "year": 1990,
+   "hosts": [
+    "ITA"
+   ],
+   "winner": "DEU"
+  },
+  {
+   "year": 1994,
+   "hosts": [
+    "USA"
+   ],
+   "winner": "BRA"
+  },
+  {
+   "year": 1998,
+   "hosts": [
+    "FRA"
+   ],
+   "winner": "FRA"
+  },
+  {
+   "year": 2002,
+   "hosts": [
+    "JPN",
+    "KOR"
+   ],
+   "winner": "BRA"
+  },
+  {
+   "year": 2006,
+   "hosts": [
+    "DEU"
+   ],
+   "winner": "ITA"
+  },
+  {
+   "year": 2010,
+   "hosts": [
+    "ZAF"
+   ],
+   "winner": "ESP"
+  },
+  {
+   "year": 2014,
+   "hosts": [
+    "BRA"
+   ],
+   "winner": "DEU"
+  },
+  {
+   "year": 2018,
+   "hosts": [
+    "RUS"
+   ],
+   "winner": "FRA"
+  },
+  {
+   "year": 2022,
+   "hosts": [
+    "QAT"
+   ],
+   "winner": "ARG"
+  },
+  {
+   "year": 2026,
+   "hosts": [
+    "CAN",
+    "MEX",
+    "USA"
+   ],
+   "winner": "ESP"
+  },
+  {
+   "year": 2030,
+   "hosts": [
+    "ESP",
+    "MAR",
+    "PRT"
+   ]
+  },
+  {
+   "year": 2034,
+   "hosts": [
+    "SAU"
+   ]
+  }
+ ],
+ "olympics": [
+  {
+   "year": 1896,
+   "season": "summer",
+   "hosts": [
+    "GRC"
+   ]
+  },
+  {
+   "year": 1900,
+   "season": "summer",
+   "hosts": [
+    "FRA"
+   ]
+  },
+  {
+   "year": 1904,
+   "season": "summer",
+   "hosts": [
+    "USA"
+   ]
+  },
+  {
+   "year": 1908,
+   "season": "summer",
+   "hosts": [
+    "GBR"
+   ]
+  },
+  {
+   "year": 1912,
+   "season": "summer",
+   "hosts": [
+    "SWE"
+   ]
+  },
+  {
+   "year": 1920,
+   "season": "summer",
+   "hosts": [
+    "BEL"
+   ]
+  },
+  {
+   "year": 1924,
+   "season": "summer",
+   "hosts": [
+    "FRA"
+   ]
+  },
+  {
+   "year": 1924,
+   "season": "winter",
+   "hosts": [
+    "FRA"
+   ]
+  },
+  {
+   "year": 1928,
+   "season": "summer",
+   "hosts": [
+    "NLD"
+   ]
+  },
+  {
+   "year": 1928,
+   "season": "winter",
+   "hosts": [
+    "CHE"
+   ]
+  },
+  {
+   "year": 1932,
+   "season": "summer",
+   "hosts": [
+    "USA"
+   ]
+  },
+  {
+   "year": 1932,
+   "season": "winter",
+   "hosts": [
+    "USA"
+   ]
+  },
+  {
+   "year": 1936,
+   "season": "summer",
+   "hosts": [
+    "DEU"
+   ]
+  },
+  {
+   "year": 1936,
+   "season": "winter",
+   "hosts": [
+    "DEU"
+   ]
+  },
+  {
+   "year": 1948,
+   "season": "summer",
+   "hosts": [
+    "GBR"
+   ]
+  },
+  {
+   "year": 1948,
+   "season": "winter",
+   "hosts": [
+    "CHE"
+   ]
+  },
+  {
+   "year": 1952,
+   "season": "summer",
+   "hosts": [
+    "FIN"
+   ]
+  },
+  {
+   "year": 1952,
+   "season": "winter",
+   "hosts": [
+    "NOR"
+   ]
+  },
+  {
+   "year": 1956,
+   "season": "summer",
+   "hosts": [
+    "AUS"
+   ]
+  },
+  {
+   "year": 1956,
+   "season": "winter",
+   "hosts": [
+    "ITA"
+   ]
+  },
+  {
+   "year": 1960,
+   "season": "summer",
+   "hosts": [
+    "ITA"
+   ]
+  },
+  {
+   "year": 1960,
+   "season": "winter",
+   "hosts": [
+    "USA"
+   ]
+  },
+  {
+   "year": 1964,
+   "season": "summer",
+   "hosts": [
+    "JPN"
+   ]
+  },
+  {
+   "year": 1964,
+   "season": "winter",
+   "hosts": [
+    "AUT"
+   ]
+  },
+  {
+   "year": 1968,
+   "season": "summer",
+   "hosts": [
+    "MEX"
+   ]
+  },
+  {
+   "year": 1968,
+   "season": "winter",
+   "hosts": [
+    "FRA"
+   ]
+  },
+  {
+   "year": 1972,
+   "season": "summer",
+   "hosts": [
+    "DEU"
+   ]
+  },
+  {
+   "year": 1972,
+   "season": "winter",
+   "hosts": [
+    "JPN"
+   ]
+  },
+  {
+   "year": 1976,
+   "season": "summer",
+   "hosts": [
+    "CAN"
+   ]
+  },
+  {
+   "year": 1976,
+   "season": "winter",
+   "hosts": [
+    "AUT"
+   ]
+  },
+  {
+   "year": 1980,
+   "season": "summer",
+   "hosts": [
+    "RUS"
+   ]
+  },
+  {
+   "year": 1980,
+   "season": "winter",
+   "hosts": [
+    "USA"
+   ]
+  },
+  {
+   "year": 1984,
+   "season": "summer",
+   "hosts": [
+    "USA"
+   ]
+  },
+  {
+   "year": 1984,
+   "season": "winter",
+   "hosts": [
+    "BIH"
+   ]
+  },
+  {
+   "year": 1988,
+   "season": "summer",
+   "hosts": [
+    "KOR"
+   ]
+  },
+  {
+   "year": 1988,
+   "season": "winter",
+   "hosts": [
+    "CAN"
+   ]
+  },
+  {
+   "year": 1992,
+   "season": "summer",
+   "hosts": [
+    "ESP"
+   ]
+  },
+  {
+   "year": 1992,
+   "season": "winter",
+   "hosts": [
+    "FRA"
+   ]
+  },
+  {
+   "year": 1994,
+   "season": "winter",
+   "hosts": [
+    "NOR"
+   ]
+  },
+  {
+   "year": 1996,
+   "season": "summer",
+   "hosts": [
+    "USA"
+   ]
+  },
+  {
+   "year": 1998,
+   "season": "winter",
+   "hosts": [
+    "JPN"
+   ]
+  },
+  {
+   "year": 2000,
+   "season": "summer",
+   "hosts": [
+    "AUS"
+   ]
+  },
+  {
+   "year": 2002,
+   "season": "winter",
+   "hosts": [
+    "USA"
+   ]
+  },
+  {
+   "year": 2004,
+   "season": "summer",
+   "hosts": [
+    "GRC"
+   ]
+  },
+  {
+   "year": 2006,
+   "season": "winter",
+   "hosts": [
+    "ITA"
+   ]
+  },
+  {
+   "year": 2008,
+   "season": "summer",
+   "hosts": [
+    "CHN"
+   ]
+  },
+  {
+   "year": 2010,
+   "season": "winter",
+   "hosts": [
+    "CAN"
+   ]
+  },
+  {
+   "year": 2012,
+   "season": "summer",
+   "hosts": [
+    "GBR"
+   ]
+  },
+  {
+   "year": 2014,
+   "season": "winter",
+   "hosts": [
+    "RUS"
+   ]
+  },
+  {
+   "year": 2016,
+   "season": "summer",
+   "hosts": [
+    "BRA"
+   ]
+  },
+  {
+   "year": 2018,
+   "season": "winter",
+   "hosts": [
+    "KOR"
+   ]
+  },
+  {
+   "year": 2020,
+   "season": "summer",
+   "hosts": [
+    "JPN"
+   ]
+  },
+  {
+   "year": 2022,
+   "season": "winter",
+   "hosts": [
+    "CHN"
+   ]
+  },
+  {
+   "year": 2024,
+   "season": "summer",
+   "hosts": [
+    "FRA"
+   ]
+  },
+  {
+   "year": 2026,
+   "season": "winter",
+   "hosts": [
+    "ITA"
+   ]
+  },
+  {
+   "year": 2028,
+   "season": "summer",
+   "hosts": [
+    "USA"
+   ]
+  },
+  {
+   "year": 2030,
+   "season": "winter",
+   "hosts": [
+    "FRA"
+   ]
+  },
+  {
+   "year": 2032,
+   "season": "summer",
+   "hosts": [
+    "AUS"
+   ]
+  },
+  {
+   "year": 2034,
+   "season": "winter",
+   "hosts": [
+    "USA"
+   ]
+  }
+ ]
+}
