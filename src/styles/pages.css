@@ -847,3 +847,21 @@ a.chip:hover { color: var(--ink); background: var(--sun); background: var(--tint
 .flag-grid a { display: grid; gap: var(--space-2); justify-items: start; padding: var(--space-2); min-height: var(--touch); color: var(--ink); text-decoration: none; font-size: var(--text-sm); font-weight: 700; border-radius: var(--radius-control); }
 .flag-grid a:hover { background: var(--tint-sun); }
 .flag-grid img { width: 100%; max-width: 96px; height: auto; aspect-ratio: 4 / 3; object-fit: cover; border: 2px solid var(--ink); border-radius: 4px; background: var(--surface); }
+
+/* Country page: the country on each Explore theme */
+.theme-links { display: grid; gap: var(--space-4); grid-template-columns: 1fr; }
+@media (min-width: 640px) { .theme-links { grid-template-columns: repeat(3, 1fr); } }
+.theme-links ul { list-style: none; margin: 0; padding: 0; display: grid; gap: var(--space-2); }
+.theme-links li a { display: grid; gap: var(--space-1); min-height: var(--touch); padding: var(--space-2) var(--space-3); border: var(--outline); border-radius: var(--radius-control); background: var(--surface); color: var(--ink); text-decoration: none; transition: background var(--ease); }
+.theme-links li a:hover { background: var(--tint-sun); color: var(--ink); }
+.theme-links-name { display: inline-flex; align-items: center; gap: var(--space-2); font-weight: 700; }
+
+/* Homepage: Explore themes */
+.home-themes { display: grid; gap: var(--space-4); grid-template-columns: 1fr; margin-top: var(--space-4); }
+@media (min-width: 900px) { .home-themes { grid-template-columns: repeat(3, 1fr); } }
+.home-theme { display: grid; align-content: start; gap: var(--space-2); }
+.home-theme h3 a { color: var(--ink); text-decoration: none; }
+.home-theme h3 a:hover { text-decoration: underline; }
+.home-theme ul { list-style: none; margin: var(--space-2) 0 0; padding: 0; display: grid; gap: var(--space-3); }
+.home-theme li { display: grid; gap: 2px; }
+.home-theme li a { display: inline-flex; align-items: center; gap: var(--space-2); min-height: var(--touch); font-weight: 700; color: var(--ink); }

@@ -9,9 +9,11 @@ import { CountrySearch } from '../components/CountrySearch';
 import { Card } from '../components/ui';
 import { COUNTRIES, countryPath, getCountry, todaysCountry, type Country } from '../data/countries';
 import { sovereignIn } from '../lib/regions';
+import { THEMES, THEME_SECTIONS, themePath } from '../data/geography';
+import { themeLink } from '../components/ExploreLinks';
 
 const SECTIONS = [
-  { to: '/explore', icon: Compass, title: 'Explore', text: 'Browse the world map region by region.' },
+  { to: '/explore', icon: Compass, title: 'Explore', text: 'Maps of mountains, languages, flags, kings and queens, and more.' },
   { to: '/countries', icon: Flag, title: 'Countries', text: 'A profile for every country and territory.' },
   { to: '/history', icon: Landmark, title: 'History', text: 'Nine eras, thousands of events, and what happened at the same time.' },
   { to: '/games', icon: Gamepad2, title: 'Games', text: 'Map, typing, quiz and timeline games, plus your weak spots.' },
@@ -130,6 +132,30 @@ export function Home() {
             </ol>
             <p><Link className="text-link" to="/history/meanwhile?year=1453">Or pick any year and see the whole world at once <ArrowRight size={16} aria-hidden="true" /></Link></p>
           </div>
+        </div>
+      </section>
+
+      <section className="container section" aria-labelledby="themes-h">
+        <h2 id="themes-h">Explore the world by theme</h2>
+        <p className="muted prose">Every theme is a map you can tap, with a list beside it. Under each one: where today's country, {today.name}, fits.</p>
+        <div className="home-themes">
+          {THEME_SECTIONS.map((sec) => (
+            <div key={sec.id} className="card home-theme">
+              <h3 className="card-title"><Link to={`/explore#${sec.id}`}>{sec.name}</Link></h3>
+              <p className="muted">{sec.blurb}</p>
+              <ul>
+                {THEMES.filter((t) => t.section === sec.name).map((t) => {
+                  const l = today.sovereign ? themeLink(t, today) : null;
+                  return (
+                    <li key={t.slug}>
+                      <Link to={l?.to ?? themePath(t)}>{t.name} <ArrowRight size={16} aria-hidden="true" /></Link>
+                      {l && <span className="muted">{l.text}</span>}
+                    </li>
+                  );
+                })}
+              </ul>
+            </div>
+          ))}
         </div>
       </section>
 

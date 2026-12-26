@@ -3,6 +3,7 @@ import { Link, useParams, useSearchParams } from 'react-router-dom';
 import { ArrowRight, BookOpen, Play } from 'lucide-react';
 import { CountryMap } from '../components/CountryMap';
 import { WorldCompare } from '../components/WorldCompare';
+import { CountryThemeLinks } from '../components/ExploreLinks';
 import { FolderTabs, type FolderTab } from '../components/FolderTabs';
 import { LineChart } from '../components/LineChart';
 import { useSeries } from '../components/useSeries';
@@ -490,6 +491,7 @@ function Profile({ c, content }: { c: Country; content: CountryContent | undefin
       </section>
 
       <RankLinks c={c} />
+      <CountryThemeLinks c={c} />
 
       <section className="container section" aria-labelledby="games-h">
         <h2 id="games-h">Think you know {c.name}?</h2>
