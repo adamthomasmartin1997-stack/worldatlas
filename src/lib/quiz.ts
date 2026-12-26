@@ -30,9 +30,17 @@ export const TOPICS = {
 } as const;
 export type Topic = keyof typeof TOPICS;
 
-type QuizFile = Partial<Record<Exclude<Topic, 'geography'>, Question[]>>;
+/** A hand-written quiz file. status is 'draft' until a person has checked every question. */
+export type QuizFile = Partial<Record<Exclude<Topic, 'geography'>, Question[]>> & { status?: 'draft' | 'reviewed' };
 const files = import.meta.glob<QuizFile>('../content/quizzes/*.json', { eager: true, import: 'default' });
+export const WRITTEN_QUIZZES = files;
 const written = new Map(Object.entries(files).map(([path, data]) => [path.match(/(\w+)\.json$/)![1], data]));
+
+/** 'draft' or 'reviewed' for a country with a hand-written quiz file, otherwise undefined. */
+export const writtenStatus = (c: Country) => {
+  const f = written.get(c.cca3.toLowerCase());
+  return f ? (f.status ?? 'reviewed') : undefined;
+};
 
 /** Shuffle options while keeping track of the right answer. */
 export function shuffleOptions(question: Question, rand = Math.random): Question {

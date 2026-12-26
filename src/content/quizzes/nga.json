@@ -1,0 +1,18 @@
+{
+  "status": "draft",
+  "history": [
+    {"q": "Nigeria became independent from Britain in which year?", "options": ["1960", "1914", "1957", "1970"], "answer": 0, "explain": "Independence Day is 1 October. Ghana was independent in 1957.", "link": "/countries/gbr"},
+    {"q": "In 1991 Nigeria moved its capital to Abuja from which city?", "options": ["Lagos", "Kano", "Ibadan", "Port Harcourt"], "answer": 0, "explain": "Lagos is still the largest city."},
+    {"q": "The Benin Bronzes come from the Kingdom of Benin, in what is now which country?", "options": ["Nigeria", "Benin", "Ghana", "Togo"], "answer": 0, "explain": "British troops took thousands of them in 1897; some are now being returned.", "link": "/countries/ben"}
+  ],
+  "culture": [
+    {"q": "What is Nigeria's huge film industry called?", "options": ["Nollywood", "Bollywood", "Hollywood", "Lollywood"], "answer": 0, "explain": "It makes more films each year than almost any other country."},
+    {"q": "Which Nigerian author wrote Things Fall Apart?", "options": ["Chinua Achebe", "Wole Soyinka", "Chimamanda Ngozi Adichie", "Ben Okri"], "answer": 0, "explain": "Published in 1958, it is one of the most read African novels."},
+    {"q": "In 1986 Wole Soyinka became the first African to win which Nobel Prize?", "options": ["Literature", "Peace", "Medicine", "Physics"], "answer": 0, "explain": "He is a playwright, poet and novelist.", "link": "/explore/nobel-prizes?c=nga"}
+  ],
+  "sport": [
+    {"q": "Nigeria won the men's Olympic football gold medal at which Games?", "options": ["Atlanta 1996", "Sydney 2000", "Seoul 1988", "Beijing 2008"], "answer": 0, "explain": "It beat Brazil and Argentina on the way."},
+    {"q": "Nigeria's men's national football team is nicknamed what?", "options": ["The Super Eagles", "The Black Stars", "The Indomitable Lions", "The Pharaohs"], "answer": 0, "explain": "The Black Stars are Ghana, the Indomitable Lions Cameroon and the Pharaohs Egypt."},
+    {"q": "In 2022 Tobi Amusan set the world record in which event?", "options": ["100 metres hurdles", "100 metres", "Long jump", "400 metres"], "answer": 0, "explain": "She ran 12.12 seconds at the World Championships in Eugene, USA."}
+  ]
+}

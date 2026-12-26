@@ -1,0 +1,18 @@
+{
+  "status": "draft",
+  "history": [
+    {"q": "The Dutch East India Company, founded in 1602, traded mainly with which region?", "options": ["Southeast Asia", "South America", "West Africa", "The Arctic"], "answer": 0, "explain": "It controlled much of what is now Indonesia.", "link": "/countries/idn"},
+    {"q": "Before it was New York, the Dutch settlement there was called what?", "options": ["New Amsterdam", "New Holland", "New Rotterdam", "Fort Orange"], "answer": 0, "explain": "The English took it over in 1664 and renamed it.", "link": "/countries/usa"},
+    {"q": "Anne Frank and her family hid from the Nazis in which city?", "options": ["Amsterdam", "Rotterdam", "The Hague", "Utrecht"], "answer": 0, "explain": "The house is now a museum, and her diary is read around the world."}
+  ],
+  "culture": [
+    {"q": "Which Dutch painter made Sunflowers and The Starry Night?", "options": ["Vincent van Gogh", "Rembrandt", "Johannes Vermeer", "Piet Mondrian"], "answer": 0, "explain": "He sold very few paintings while alive."},
+    {"q": "About how much of the Netherlands lies below sea level?", "options": ["About a quarter", "Almost all of it", "None of it", "About a tenth"], "answer": 0, "explain": "Dykes, pumps and dunes keep the sea out."},
+    {"q": "Which colour do Dutch people wear on King's Day?", "options": ["Orange", "Red", "Blue", "White"], "answer": 0, "explain": "It comes from the royal family, the House of Orange-Nassau."}
+  ],
+  "sport": [
+    {"q": "How many men's World Cup finals have the Netherlands lost?", "options": ["3", "2", "1", "0"], "answer": 0, "explain": "1974, 1978 and 2010.", "link": "/explore/world-cup?c=nld"},
+    {"q": "Most of the Netherlands' Winter Olympic medals come from which sport?", "options": ["Speed skating", "Skiing", "Ice hockey", "Curling"], "answer": 0, "explain": "Many Dutch people skate on frozen canals in cold winters."},
+    {"q": "Johan Cruyff was the star of which style of football?", "options": ["Total Football", "Catenaccio", "Route one", "Kick and rush"], "answer": 0, "explain": "Any outfield player could swap into any position. Catenaccio is a defensive Italian system."}
+  ]
+}

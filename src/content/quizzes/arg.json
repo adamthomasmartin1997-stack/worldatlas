@@ -1,0 +1,18 @@
+{
+  "status": "draft",
+  "history": [
+    {"q": "Argentina declared independence from Spain in which year?", "options": ["1816", "1810", "1853", "1910"], "answer": 0, "explain": "The May Revolution of 1810 began the break; independence was declared on 9 July 1816.", "link": "/countries/esp"},
+    {"q": "In 1982 Argentina fought a war over the Falkland Islands (Malvinas) with which country?", "options": ["The United Kingdom", "Chile", "Spain", "Brazil"], "answer": 0, "explain": "The war lasted about ten weeks. Argentina still claims the islands.", "link": "/countries/gbr"},
+    {"q": "Eva Perón, known as Evita, was married to which Argentine president?", "options": ["Juan Perón", "Carlos Menem", "Raúl Alfonsín", "Néstor Kirchner"], "answer": 0, "explain": "She campaigned for women's right to vote, won in 1947."}
+  ],
+  "culture": [
+    {"q": "The tango grew up in the 1800s in Buenos Aires and which other city?", "options": ["Montevideo", "Santiago", "Lima", "Rio de Janeiro"], "answer": 0, "explain": "Montevideo is the capital of Uruguay, across the River Plate.", "link": "/countries/ury"},
+    {"q": "In Argentina, an asado is a gathering for what?", "options": ["A barbecue", "A football match", "A dance", "A religious festival"], "answer": 0, "explain": "Beef grilled over wood or charcoal is the centre of it."},
+    {"q": "Aconcagua, the highest mountain outside Asia, is in which mountain range?", "options": ["The Andes", "The Rockies", "The Alps", "The Sierra Madre"], "answer": 0, "explain": "It is 6,961 metres high.", "link": "/explore/mountains?c=arg"}
+  ],
+  "sport": [
+    {"q": "How many men's FIFA World Cups has Argentina won?", "options": ["3", "2", "4", "1"], "answer": 0, "explain": "1978, 1986 and 2022.", "link": "/explore/world-cup?c=arg"},
+    {"q": "Diego Maradona scored the 'Hand of God' goal in 1986 against which team?", "options": ["England", "West Germany", "Italy", "Brazil"], "answer": 0, "explain": "Minutes later he scored one of the greatest goals of all time in the same match.", "link": "/countries/gbr"},
+    {"q": "Lionel Messi won the men's World Cup in 2022. Which country hosted it?", "options": ["Qatar", "Russia", "Brazil", "United States"], "answer": 0, "explain": "Argentina beat France on penalties in the final.", "link": "/countries/qat"}
+  ]
+}

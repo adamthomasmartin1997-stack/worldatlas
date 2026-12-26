@@ -1,0 +1,18 @@
+{
+  "status": "draft",
+  "history": [
+    {"q": "The Second World War began when Germany invaded Poland on which date?", "options": ["1 September 1939", "1 September 1914", "22 June 1941", "7 December 1941"], "answer": 0, "explain": "Britain and France declared war on Germany two days later."},
+    {"q": "Solidarity, the trade union that challenged communist rule, was founded in 1980 in which port city?", "options": ["Gdańsk", "Szczecin", "Gdynia", "Kraków"], "answer": 0, "explain": "Its leader, Lech Wałęsa, became president in 1990."},
+    {"q": "Poland vanished from the map in 1795. In which year did it become independent again?", "options": ["1918", "1945", "1848", "1989"], "answer": 0, "explain": "Its land had been split between Russia, Prussia and Austria."}
+  ],
+  "culture": [
+    {"q": "Marie Curie, the first person to win two Nobel Prizes, was born in which city?", "options": ["Warsaw", "Paris", "Kraków", "Vienna"], "answer": 0, "explain": "She did her prize-winning work in France.", "link": "/explore/nobel-prizes?c=pol"},
+    {"q": "Which Polish composer is famous for his piano music?", "options": ["Frédéric Chopin", "Antonín Dvořák", "Franz Liszt", "Béla Bartók"], "answer": 0, "explain": "Warsaw holds an international Chopin piano competition every five years."},
+    {"q": "Nicolaus Copernicus, from Toruń, argued that the Earth goes around what?", "options": ["The Sun", "The Moon", "Mars", "The Pole Star"], "answer": 0, "explain": "His book was published in 1543, the year he died."}
+  ],
+  "sport": [
+    {"q": "Poland co-hosted the men's European Championship in 2012 with which country?", "options": ["Ukraine", "Germany", "Czechia", "Lithuania"], "answer": 0, "explain": "The final was played in Kyiv.", "link": "/countries/ukr"},
+    {"q": "Kamil Stoch won three Olympic gold medals in which winter sport?", "options": ["Ski jumping", "Biathlon", "Speed skating", "Bobsleigh"], "answer": 0, "explain": "He won two in 2014 and one in 2018."},
+    {"q": "Iga Świątek has won several Grand Slam singles titles in which sport?", "options": ["Tennis", "Badminton", "Squash", "Table tennis"], "answer": 0, "explain": "Most of them came at the French Open."}
+  ]
+}

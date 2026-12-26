@@ -1,0 +1,18 @@
+{
+  "status": "draft",
+  "history": [
+    {"q": "The Aztec capital Tenochtitlan stood where which modern city is now?", "options": ["Mexico City", "Guadalajara", "Monterrey", "Cancún"], "answer": 0, "explain": "It was built on an island in Lake Texcoco."},
+    {"q": "Mexico's Independence Day, 16 September, remembers a call to revolt against Spain in which year?", "options": ["1810", "1821", "1910", "1776"], "answer": 0, "explain": "Independence was won in 1821.", "link": "/countries/esp"},
+    {"q": "Which Maya city is famous for the stepped pyramid called El Castillo?", "options": ["Chichén Itzá", "Teotihuacan", "Tikal", "Machu Picchu"], "answer": 0, "explain": "Tikal is in Guatemala and Machu Picchu, an Inca site, is in Peru."}
+  ],
+  "culture": [
+    {"q": "Día de Muertos, the Day of the Dead, is celebrated mainly on which days?", "options": ["1 and 2 November", "31 October", "5 May", "16 September"], "answer": 0, "explain": "Families remember their dead with altars, flowers and food."},
+    {"q": "Which Mexican painter is famous for her self-portraits?", "options": ["Frida Kahlo", "Remedios Varo", "Leonora Carrington", "María Izquierdo"], "answer": 0, "explain": "She was married to the muralist Diego Rivera."},
+    {"q": "The Aztecs drank xocolatl, an early form of what?", "options": ["Hot chocolate", "Coffee", "Tea", "Tequila"], "answer": 0, "explain": "It was made from cacao beans and was often bitter and spicy."}
+  ],
+  "sport": [
+    {"q": "Mexico became the first country to host the men's World Cup three times in which year?", "options": ["2026", "1986", "1994", "2010"], "answer": 0, "explain": "It also hosted in 1970 and 1986.", "link": "/explore/world-cup?c=mex"},
+    {"q": "Mexico City hosted the Summer Olympics in which year?", "options": ["1968", "1972", "1984", "1956"], "answer": 0, "explain": "They were the first Games held in Latin America.", "link": "/explore/olympics?c=mex"},
+    {"q": "What is lucha libre?", "options": ["Professional wrestling", "Bullfighting", "Boxing", "Rodeo"], "answer": 0, "explain": "Many luchadores wear masks and never show their faces in public."}
+  ]
+}

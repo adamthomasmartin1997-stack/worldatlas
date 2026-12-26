@@ -1,0 +1,18 @@
+{
+  "status": "draft",
+  "history": [
+    {"q": "India became independent from Britain in which year?", "options": ["1947", "1950", "1857", "1931"], "answer": 0, "explain": "Independence came on 15 August 1947. India became a republic in 1950.", "link": "/countries/gbr"},
+    {"q": "Which Mughal emperor built the Taj Mahal?", "options": ["Shah Jahan", "Akbar", "Babur", "Aurangzeb"], "answer": 0, "explain": "He built it in Agra as a tomb for his wife Mumtaz Mahal."},
+    {"q": "Gandhi's Salt March of 1930 protested against a British tax on what?", "options": ["Salt", "Tea", "Cotton", "Land"], "answer": 0, "explain": "He walked about 390 km to the sea to make salt himself."}
+  ],
+  "culture": [
+    {"q": "What is the Hindi-language film industry in Mumbai often called?", "options": ["Bollywood", "Nollywood", "Tollywood", "Kollywood"], "answer": 0, "explain": "India makes more films each year than any other country. Nollywood is Nigeria's."},
+    {"q": "Which Hindu festival is known as the festival of lights?", "options": ["Diwali", "Holi", "Pongal", "Navratri"], "answer": 0, "explain": "Holi is the festival of colours."},
+    {"q": "What is India's national animal?", "options": ["The Bengal tiger", "The Indian elephant", "The Asiatic lion", "The peacock"], "answer": 0, "explain": "The peacock is the national bird."}
+  ],
+  "sport": [
+    {"q": "India has won eight Olympic gold medals in which team sport?", "options": ["Field hockey", "Cricket", "Football", "Kabaddi"], "answer": 0, "explain": "Six came in a row, from 1928 to 1956."},
+    {"q": "Where was the final played when India won its first men's Cricket World Cup in 1983?", "options": ["Lord's, London", "Eden Gardens, Kolkata", "Melbourne Cricket Ground", "Wankhede Stadium, Mumbai"], "answer": 0, "explain": "India beat the West Indies, who had won the first two tournaments.", "link": "/countries/gbr"},
+    {"q": "In 2021 Neeraj Chopra won India's first Olympic gold in athletics. In which event?", "options": ["Javelin", "100 metres", "Long jump", "Shot put"], "answer": 0, "explain": "He won at the Tokyo 2020 Games, held in 2021."}
+  ]
+}

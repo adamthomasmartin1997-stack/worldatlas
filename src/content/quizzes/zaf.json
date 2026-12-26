@@ -1,0 +1,18 @@
+{
+  "status": "draft",
+  "history": [
+    {"q": "Nelson Mandela became South Africa's first democratically elected president in which year?", "options": ["1994", "1990", "1986", "1999"], "answer": 0, "explain": "He was freed from prison in 1990."},
+    {"q": "Apartheid in South Africa was a system of what?", "options": ["Racial segregation", "Royal rule", "Military rule", "Religious law"], "answer": 0, "explain": "It was law from 1948 until the early 1990s."},
+    {"q": "Mandela spent 18 of his 27 years in prison on which island?", "options": ["Robben Island", "Ellis Island", "Alcatraz", "Devil's Island"], "answer": 0, "explain": "The prison is now a museum and World Heritage Site."}
+  ],
+  "culture": [
+    {"q": "How many official languages does South Africa have?", "options": ["12", "2", "5", "9"], "answer": 0, "explain": "South African Sign Language became the twelfth in 2023."},
+    {"q": "Table Mountain overlooks which city?", "options": ["Cape Town", "Johannesburg", "Durban", "Pretoria"], "answer": 0, "explain": "Its flat top is often covered by a 'tablecloth' of cloud."},
+    {"q": "South Africa has three capital cities: Pretoria, Cape Town and which other?", "options": ["Bloemfontein", "Johannesburg", "Durban", "Soweto"], "answer": 0, "explain": "Pretoria is the seat of government, Cape Town of parliament and Bloemfontein of the top appeal court."}
+  ],
+  "sport": [
+    {"q": "When South Africa won the 1995 Rugby World Cup at home, who handed the trophy to captain François Pienaar?", "options": ["Nelson Mandela", "Desmond Tutu", "F. W. de Klerk", "Thabo Mbeki"], "answer": 0, "explain": "Mandela wore a Springbok shirt, a symbol of a new, united country."},
+    {"q": "South Africa became the first African country to host the men's World Cup in which year?", "options": ["2010", "2006", "2014", "2002"], "answer": 0, "explain": "Spain won the tournament.", "link": "/explore/world-cup?c=zaf"},
+    {"q": "The Springboks are South Africa's national team in which sport?", "options": ["Rugby union", "Cricket", "Football", "Netball"], "answer": 0, "explain": "The football team is called Bafana Bafana."}
+  ]
+}

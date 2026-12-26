@@ -1,0 +1,18 @@
+{
+  "status": "draft",
+  "history": [
+    {"q": "Canada became a self-governing country, through Confederation, in which year?", "options": ["1867", "1776", "1931", "1982"], "answer": 0, "explain": "Canada Day, 1 July, marks Confederation in 1867."},
+    {"q": "Which explorer claimed land around the Gulf of St Lawrence for France in 1534?", "options": ["Jacques Cartier", "Samuel de Champlain", "John Cabot", "Henry Hudson"], "answer": 0, "explain": "Champlain founded Quebec City later, in 1608.", "link": "/countries/fra"},
+    {"q": "Canada's newest territory, Nunavut, was created in 1999 mainly as a homeland for which people?", "options": ["The Inuit", "The Cree", "The Métis", "The Haida"], "answer": 0, "explain": "Most people in Nunavut are Inuit, and Inuktitut is one of its official languages."}
+  ],
+  "culture": [
+    {"q": "What are Canada's two official languages?", "options": ["English and French", "English only", "English and Inuktitut", "French only"], "answer": 0, "explain": "French is the main language of Quebec."},
+    {"q": "Which leaf is on Canada's flag?", "options": ["A maple leaf", "An oak leaf", "A birch leaf", "A pine needle"], "answer": 0, "explain": "The flag was adopted in 1965."},
+    {"q": "In which province do most people speak French as their first language?", "options": ["Quebec", "Ontario", "Nova Scotia", "Manitoba"], "answer": 0, "explain": "New Brunswick is officially bilingual."}
+  ],
+  "sport": [
+    {"q": "Which trophy is won by the champions of the National Hockey League?", "options": ["The Stanley Cup", "The Grey Cup", "The Calder Cup", "The Davis Cup"], "answer": 0, "explain": "The Grey Cup is Canadian football's prize."},
+    {"q": "Canadian James Naismith invented which sport in 1891?", "options": ["Basketball", "Ice hockey", "Volleyball", "Lacrosse"], "answer": 0, "explain": "He invented it while teaching in Massachusetts, in the United States.", "link": "/countries/usa"},
+    {"q": "Vancouver hosted the Winter Olympics in which year?", "options": ["2010", "2006", "2002", "1988"], "answer": 0, "explain": "Calgary hosted in 1988, and Montreal the Summer Games in 1976.", "link": "/explore/olympics?c=can"}
+  ]
+}

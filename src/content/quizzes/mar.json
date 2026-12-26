@@ -1,0 +1,18 @@
+{
+  "status": "draft",
+  "history": [
+    {"q": "Morocco became independent from France in which year?", "options": ["1956", "1962", "1912", "1945"], "answer": 0, "explain": "Spain also gave up most of its zone that year. Algeria followed in 1962.", "link": "/countries/fra"},
+    {"q": "Morocco is separated from Spain by which strait?", "options": ["The Strait of Gibraltar", "The Bosporus", "The Strait of Messina", "The Dardanelles"], "answer": 0, "explain": "At its narrowest it is about 14 km wide.", "link": "/countries/esp"},
+    {"q": "Ibn Battuta, who travelled across Africa and Asia in the 1300s, was born in which Moroccan city?", "options": ["Tangier", "Marrakesh", "Fez", "Casablanca"], "answer": 0, "explain": "He travelled for nearly 30 years."}
+  ],
+  "culture": [
+    {"q": "Which Moroccan town is famous for its blue-painted streets?", "options": ["Chefchaouen", "Essaouira", "Agadir", "Meknes"], "answer": 0, "explain": "It lies in the Rif mountains."},
+    {"q": "A tagine is a stew named after what?", "options": ["The clay pot it is cooked in", "The spice in it", "The city it comes from", "The meat it uses"], "answer": 0, "explain": "The pot has a cone-shaped lid."},
+    {"q": "What are Morocco's two official languages?", "options": ["Arabic and Amazigh (Berber)", "Arabic and French", "French only", "Arabic and Spanish"], "answer": 0, "explain": "Amazigh became official in 2011. French is widely used in business."}
+  ],
+  "sport": [
+    {"q": "At the 2022 men's World Cup, Morocco became the first African team to reach which stage?", "options": ["The semi-finals", "The quarter-finals", "The final", "The last 16"], "answer": 0, "explain": "It lost to France, then to Croatia in the third-place match.", "link": "/explore/world-cup?c=mar"},
+    {"q": "Hicham El Guerrouj set a world record in 1998 that still stood decades later. In which event?", "options": ["1500 metres", "Marathon", "100 metres", "High jump"], "answer": 0, "explain": "He ran 3:26.00 in Rome."},
+    {"q": "In 1984 Nawal El Moutawakel became the first woman from an Arab country to win Olympic gold. In which event?", "options": ["400 metres hurdles", "Marathon", "Javelin", "1500 metres"], "answer": 0, "explain": "She won at the Los Angeles Games."}
+  ]
+}

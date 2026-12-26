@@ -1,0 +1,18 @@
+{
+  "status": "draft",
+  "history": [
+    {"q": "The ancient Olympic Games were held at which site?", "options": ["Olympia", "Mount Olympus", "Delphi", "Athens"], "answer": 0, "explain": "They were held there every four years for over 1,000 years. Mount Olympus was home of the gods."},
+    {"q": "Democracy first developed in which ancient Greek city-state?", "options": ["Athens", "Sparta", "Corinth", "Thebes"], "answer": 0, "explain": "Athenian citizens voted directly on laws from around 508 BC. Women and enslaved people could not vote."},
+    {"q": "In 1821 the Greeks began a war of independence against which empire?", "options": ["The Ottoman Empire", "The Roman Empire", "The Russian Empire", "The Austrian Empire"], "answer": 0, "explain": "Greece won independence in 1830.", "link": "/countries/tur"}
+  ],
+  "culture": [
+    {"q": "The Parthenon in Athens was a temple to which goddess?", "options": ["Athena", "Aphrodite", "Hera", "Artemis"], "answer": 0, "explain": "The city is named after her."},
+    {"q": "Which poem by Homer tells of Odysseus's long journey home from Troy?", "options": ["The Odyssey", "The Iliad", "The Aeneid", "Beowulf"], "answer": 0, "explain": "The Iliad tells of the Trojan War itself. The Aeneid is Roman."},
+    {"q": "The word 'alphabet' comes from the first two Greek letters: alpha and what?", "options": ["Beta", "Gamma", "Delta", "Omega"], "answer": 0, "explain": "Omega is the last letter."}
+  ],
+  "sport": [
+    {"q": "Athens hosted the first modern Olympic Games in which year?", "options": ["1896", "1900", "1908", "1924"], "answer": 0, "explain": "Athens hosted again in 2004.", "link": "/explore/olympics?c=grc"},
+    {"q": "Greece surprised the football world by winning which tournament in 2004?", "options": ["The European Championship", "The World Cup", "The Champions League", "The Confederations Cup"], "answer": 0, "explain": "Greece beat the hosts, Portugal, in the final.", "link": "/countries/prt"},
+    {"q": "The marathon is named after a legendary run from Marathon to which city?", "options": ["Athens", "Sparta", "Olympia", "Delphi"], "answer": 0, "explain": "Legend says a messenger ran to Athens with news of victory over the Persians in 490 BC."}
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "status": "draft",
+  "history": [
+    {"q": "Which English king agreed to Magna Carta in 1215?", "options": ["King John", "Henry VIII", "Richard I", "Edward I"], "answer": 0, "explain": "Magna Carta limited the king's power and is seen as an early step towards the rule of law."},
+    {"q": "In 1066 England was conquered by William, duke of which region?", "options": ["Normandy", "Brittany", "Burgundy", "Flanders"], "answer": 0, "explain": "William won the Battle of Hastings and became known as William the Conqueror.", "link": "/countries/fra"},
+    {"q": "Elizabeth II became queen in which year?", "options": ["1952", "1945", "1936", "1966"], "answer": 0, "explain": "She reigned for 70 years, until her death in 2022."}
+  ],
+  "culture": [
+    {"q": "William Shakespeare was born in which town?", "options": ["Stratford-upon-Avon", "London", "Oxford", "Canterbury"], "answer": 0, "explain": "He was born there in 1564."},
+    {"q": "Strictly speaking, Big Ben is the name of what?", "options": ["The great bell", "The whole tower", "The clock face", "The Houses of Parliament"], "answer": 0, "explain": "The tower itself was renamed Elizabeth Tower in 2012."},
+    {"q": "The United Kingdom is England, Scotland, Wales and which other part?", "options": ["Northern Ireland", "Cornwall", "The Isle of Man", "The Republic of Ireland"], "answer": 0, "explain": "The Isle of Man is a Crown dependency, not part of the UK.", "link": "/countries/irl"}
+  ],
+  "sport": [
+    {"q": "Wimbledon is a famous tournament in which sport?", "options": ["Tennis", "Golf", "Cricket", "Rowing"], "answer": 0, "explain": "It is the oldest tennis tournament in the world, first held in 1877."},
+    {"q": "In which year did England win the men's FIFA World Cup?", "options": ["1966", "1970", "1990", "1954"], "answer": 0, "explain": "England beat West Germany 4–2 in the final at Wembley.", "link": "/explore/world-cup?c=gbr"},
+    {"q": "Which British city has hosted the Summer Olympics three times?", "options": ["London", "Manchester", "Birmingham", "Glasgow"], "answer": 0, "explain": "London hosted in 1908, 1948 and 2012.", "link": "/explore/olympics?c=gbr"}
+  ]
+}

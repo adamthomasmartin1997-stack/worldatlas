@@ -1,0 +1,18 @@
+{
+  "status": "draft",
+  "history": [
+    {"q": "The First Fleet of British ships arrived at Sydney Cove in which year?", "options": ["1788", "1770", "1901", "1851"], "answer": 0, "explain": "It arrived on 26 January 1788. James Cook had mapped the east coast in 1770."},
+    {"q": "Australia's six colonies joined to form the Commonwealth of Australia in which year?", "options": ["1901", "1788", "1850", "1945"], "answer": 0, "explain": "Federation took effect on 1 January 1901."},
+    {"q": "Aboriginal Australians have lived in Australia for at least how long?", "options": ["50,000 years", "5,000 years", "1,000 years", "500 years"], "answer": 0, "explain": "Their cultures are among the oldest continuing cultures in the world."}
+  ],
+  "culture": [
+    {"q": "The Sydney Opera House was designed by an architect from which country?", "options": ["Denmark", "Australia", "United Kingdom", "Italy"], "answer": 0, "explain": "Jørn Utzon won the design competition in 1957.", "link": "/countries/dnk"},
+    {"q": "Uluru, a huge sandstone rock sacred to the Anangu people, is in which part of Australia?", "options": ["The Northern Territory", "Western Australia", "Queensland", "South Australia"], "answer": 0, "explain": "Climbing it has been banned since 2019."},
+    {"q": "Which animal appears on Australia's coat of arms with the emu?", "options": ["The kangaroo", "The koala", "The platypus", "The wombat"], "answer": 0, "explain": "Neither animal can easily walk backwards, which is often given as the reason."}
+  ],
+  "sport": [
+    {"q": "Which Australian city hosted the 1956 Summer Olympics?", "options": ["Melbourne", "Sydney", "Brisbane", "Perth"], "answer": 0, "explain": "Sydney hosted in 2000, and Brisbane will in 2032.", "link": "/explore/olympics?c=aus"},
+    {"q": "The Ashes is a series between Australia and England in which sport?", "options": ["Cricket", "Rugby union", "Tennis", "Netball"], "answer": 0, "explain": "It began in 1882.", "link": "/countries/gbr"},
+    {"q": "Cathy Freeman lit the Olympic cauldron in Sydney in 2000, then won gold in which event?", "options": ["400 metres", "100 metres", "800 metres", "Long jump"], "answer": 0, "explain": "She is a Kuku Yalanji and Birri Gubba woman."}
+  ]
+}

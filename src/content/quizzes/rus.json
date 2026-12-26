@@ -1,0 +1,18 @@
+{
+  "status": "draft",
+  "history": [
+    {"q": "The Russian Revolution, which brought the Bolsheviks to power, happened in which year?", "options": ["1917", "1905", "1922", "1941"], "answer": 0, "explain": "The Soviet Union was founded five years later, in 1922."},
+    {"q": "Who became the first person in space in 1961?", "options": ["Yuri Gagarin", "Neil Armstrong", "Valentina Tereshkova", "Alexei Leonov"], "answer": 0, "explain": "Tereshkova was the first woman in space, in 1963."},
+    {"q": "The Soviet Union broke up in which year?", "options": ["1991", "1989", "1985", "1993"], "answer": 0, "explain": "It split into 15 countries, the largest of them Russia."}
+  ],
+  "culture": [
+    {"q": "Who wrote the novel War and Peace?", "options": ["Leo Tolstoy", "Fyodor Dostoevsky", "Anton Chekhov", "Alexander Pushkin"], "answer": 0, "explain": "It follows Russian families during Napoleon's invasion of 1812."},
+    {"q": "Who composed the music for the ballet Swan Lake?", "options": ["Pyotr Ilyich Tchaikovsky", "Igor Stravinsky", "Sergei Rachmaninoff", "Nikolai Rimsky-Korsakov"], "answer": 0, "explain": "It was first performed in Moscow in 1877."},
+    {"q": "Russian is written in which alphabet?", "options": ["Cyrillic", "Latin", "Greek", "Arabic"], "answer": 0, "explain": "Cyrillic is also used for Ukrainian, Bulgarian and Serbian, among others."}
+  ],
+  "sport": [
+    {"q": "Which Russian city hosted the 2014 Winter Olympics?", "options": ["Sochi", "Moscow", "Saint Petersburg", "Kazan"], "answer": 0, "explain": "Moscow hosted the Summer Games in 1980, as part of the Soviet Union.", "link": "/explore/olympics?c=rus"},
+    {"q": "Which team won the 2018 men's World Cup, held in Russia?", "options": ["France", "Croatia", "Germany", "Brazil"], "answer": 0, "explain": "France beat Croatia 4–2 in the final in Moscow.", "link": "/countries/fra"},
+    {"q": "Garry Kasparov was world champion in which game from 1985 to 2000?", "options": ["Chess", "Go", "Draughts", "Poker"], "answer": 0, "explain": "He played for the Soviet Union and then Russia."}
+  ]
+}

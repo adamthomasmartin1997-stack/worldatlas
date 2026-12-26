@@ -1,0 +1,18 @@
+{
+  "status": "draft",
+  "history": [
+    {"q": "Kenya became independent from Britain in which year?", "options": ["1963", "1957", "1980", "1945"], "answer": 0, "explain": "Independence Day is 12 December.", "link": "/countries/gbr"},
+    {"q": "Who was Kenya's first president?", "options": ["Jomo Kenyatta", "Daniel arap Moi", "Mwai Kibaki", "Uhuru Kenyatta"], "answer": 0, "explain": "His son Uhuru Kenyatta was president from 2013 to 2022."},
+    {"q": "Wangari Maathai won the 2004 Nobel Peace Prize after her movement planted millions of what?", "options": ["Trees", "Crops", "Schools", "Wells"], "answer": 0, "explain": "Her Green Belt Movement planted more than 30 million trees.", "link": "/explore/nobel-prizes?c=ken"}
+  ],
+  "culture": [
+    {"q": "The word 'safari' comes from Swahili. What does it mean?", "options": ["Journey", "Lion", "Grassland", "Camera"], "answer": 0, "explain": "Swahili is one of Kenya's two official languages, with English."},
+    {"q": "Every year over a million wildebeest cross into the Maasai Mara from which country?", "options": ["Tanzania", "Uganda", "Ethiopia", "Somalia"], "answer": 0, "explain": "They come from the Serengeti, following the rains.", "link": "/countries/tza"},
+    {"q": "Which two languages are official in Kenya?", "options": ["English and Swahili", "English and French", "Swahili and Arabic", "Swahili only"], "answer": 0, "explain": "Dozens of other languages, such as Kikuyu and Luo, are spoken too."}
+  ],
+  "sport": [
+    {"q": "In 2019 Eliud Kipchoge became the first person to run a marathon distance in under how long?", "options": ["Two hours", "Two and a half hours", "Three hours", "One and a half hours"], "answer": 0, "explain": "It was a special event in Vienna, so it doesn't count as an official record."},
+    {"q": "Faith Kipyegon has won three Olympic gold medals in which event?", "options": ["1500 metres", "Marathon", "100 metres", "High jump"], "answer": 0, "explain": "She won in 2016, 2021 and 2024."},
+    {"q": "David Rudisha set the 800 metres world record at which Olympics?", "options": ["London 2012", "Beijing 2008", "Rio 2016", "Athens 2004"], "answer": 0, "explain": "He ran 1:40.91 without anyone pacing him."}
+  ]
+}

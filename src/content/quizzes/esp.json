@@ -1,0 +1,18 @@
+{
+  "status": "draft",
+  "history": [
+    {"q": "In 1492, which monarchs paid for Christopher Columbus's first voyage?", "options": ["Isabella I and Ferdinand II", "Philip II", "Charles V", "Alfonso XIII"], "answer": 0, "explain": "The 'Catholic Monarchs' also completed the conquest of Granada that year."},
+    {"q": "The Spanish Civil War began in which year?", "options": ["1936", "1914", "1898", "1975"], "answer": 0, "explain": "It ended in 1939. Francisco Franco then ruled until his death in 1975."},
+    {"q": "The Alhambra, a palace built by Muslim rulers, is in which city?", "options": ["Granada", "Seville", "Córdoba", "Toledo"], "answer": 0, "explain": "Granada was the last Muslim kingdom in Spain, until 1492."}
+  ],
+  "culture": [
+    {"q": "Which architect designed the Sagrada Família in Barcelona?", "options": ["Antoni Gaudí", "Santiago Calatrava", "Frank Gehry", "Rafael Moneo"], "answer": 0, "explain": "Building began in 1882 and is still going on."},
+    {"q": "Picasso's painting Guernica shows the bombing of a town during which war?", "options": ["The Spanish Civil War", "The First World War", "The Napoleonic Wars", "The Second World War"], "answer": 0, "explain": "German and Italian planes bombed Guernica in 1937."},
+    {"q": "Which language is co-official with Spanish in Catalonia?", "options": ["Catalan", "Basque", "Galician", "Portuguese"], "answer": 0, "explain": "Aranese, a form of Occitan, is official there too."}
+  ],
+  "sport": [
+    {"q": "Spain won its first men's FIFA World Cup in 2010. Which country hosted it?", "options": ["South Africa", "Brazil", "Germany", "Japan"], "answer": 0, "explain": "It was the first World Cup held in Africa.", "link": "/countries/zaf"},
+    {"q": "What are matches between Real Madrid and FC Barcelona called?", "options": ["El Clásico", "El Derbi", "La Liga Final", "El Superclásico"], "answer": 0, "explain": "El Superclásico is Argentina's Boca Juniors against River Plate."},
+    {"q": "Barcelona hosted the Summer Olympics in which year?", "options": ["1992", "1982", "1996", "1972"], "answer": 0, "explain": "Spain hosted the men's World Cup ten years earlier, in 1982.", "link": "/explore/olympics?c=esp"}
+  ]
+}

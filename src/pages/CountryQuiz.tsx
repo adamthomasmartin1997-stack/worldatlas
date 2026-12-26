@@ -5,7 +5,7 @@ import { parseDifficulty, type Difficulty } from '../lib/difficulty';
 import { PageHeader, ButtonLink } from '../components/ui';
 import { QuizRunner } from '../components/QuizRunner';
 import { countryPath, getCountry, type Country } from '../data/countries';
-import { TOPICS, questionCount, questionsFor, type Question, type Topic } from '../lib/quiz';
+import { TOPICS, questionCount, questionsFor, writtenStatus, type Question, type Topic } from '../lib/quiz';
 import { deepQuestions } from '../lib/deepQuiz';
 import { NotFound } from './NotFound';
 
@@ -43,6 +43,7 @@ export function CountryQuiz() {
     <div className="dark play-screen">
       <PageHeader dark crumbs={[{ to: '/countries', label: 'Countries' }, { to: countryPath(c), label: c.name }, { label: `${TOPICS[t].label} quiz` }]} title={`${c.name}: ${TOPICS[t].label}`}>
         {generated && <p className="muted">Questions built from our {TOPICS[t].label.toLowerCase()} page on {c.name}. Each answer explains itself.</p>}
+        {!generated && t !== 'geography' && writtenStatus(c) === 'draft' && <p className="muted">Questions written by Worldwise. Not yet checked against sources.</p>}
       </PageHeader>
       <div className="container play-body">
         {t === 'geography' && <DifficultyPicker value={level} onChange={(d) => setParams({ level: d })} />}

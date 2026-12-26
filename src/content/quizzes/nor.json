@@ -1,0 +1,18 @@
+{
+  "status": "draft",
+  "history": [
+    {"q": "Norway ended its union with Sweden in which year?", "options": ["1905", "1814", "1945", "1872"], "answer": 0, "explain": "It chose a Danish prince as its king, Haakon VII.", "link": "/countries/swe"},
+    {"q": "Norwegian Roald Amundsen led the first expedition to reach which place, in 1911?", "options": ["The South Pole", "The North Pole", "The top of Everest", "The source of the Nile"], "answer": 0, "explain": "He beat Robert Falcon Scott's British team by about five weeks."},
+    {"q": "Norway found oil in 1969 under which sea?", "options": ["The North Sea", "The Baltic Sea", "The Barents Sea", "The Norwegian Sea"], "answer": 0, "explain": "The money is saved in one of the world's largest investment funds."}
+  ],
+  "culture": [
+    {"q": "Which Norwegian painter made The Scream?", "options": ["Edvard Munch", "Vincent van Gogh", "Gustav Klimt", "Caspar David Friedrich"], "answer": 0, "explain": "He made several versions; one is in Oslo's National Museum."},
+    {"q": "A fjord is a long, narrow sea inlet carved out by what?", "options": ["Glaciers", "Rivers", "Earthquakes", "Volcanoes"], "answer": 0, "explain": "The sea flooded the deep valleys after the ice melted."},
+    {"q": "Which Nobel Prize is given out in Oslo rather than Stockholm?", "options": ["Peace", "Literature", "Physics", "Medicine"], "answer": 0, "explain": "Alfred Nobel's will gave the Peace Prize to a Norwegian committee.", "link": "/explore/nobel-prizes"}
+  ],
+  "sport": [
+    {"q": "Which country has won the most Winter Olympic medals of all time?", "options": ["Norway", "United States", "Germany", "Canada"], "answer": 0, "explain": "Cross-country skiing and biathlon have brought many of them.", "link": "/explore/olympics?season=winter&c=nor"},
+    {"q": "Magnus Carlsen was world champion in which game from 2013 to 2023?", "options": ["Chess", "Poker", "Go", "Scrabble"], "answer": 0, "explain": "He gave up the title without losing it."},
+    {"q": "Erling Haaland broke the Premier League scoring record in 2022–23 for which club?", "options": ["Manchester City", "Manchester United", "Liverpool", "Arsenal"], "answer": 0, "explain": "He scored 36 league goals."}
+  ]
+}

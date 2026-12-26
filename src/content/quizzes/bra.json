@@ -1,0 +1,18 @@
+{
+  "status": "draft",
+  "history": [
+    {"q": "Brazil became independent in 1822 from which country?", "options": ["Portugal", "Spain", "France", "Netherlands"], "answer": 0, "explain": "That is why Brazilians speak Portuguese.", "link": "/countries/prt"},
+    {"q": "In 1960 Brazil moved its capital from Rio de Janeiro to which new, planned city?", "options": ["Brasília", "São Paulo", "Salvador", "Belo Horizonte"], "answer": 0, "explain": "Brasília was built in about four years, in the middle of the country."},
+    {"q": "Brazil was the last country in the Americas to abolish slavery. In which year?", "options": ["1888", "1865", "1833", "1910"], "answer": 0, "explain": "The 'Golden Law' was signed on 13 May 1888."}
+  ],
+  "culture": [
+    {"q": "What is the statue overlooking Rio de Janeiro from Corcovado mountain called?", "options": ["Christ the Redeemer", "Our Lady of Aparecida", "The Lady of Rio", "Saint Sebastian"], "answer": 0, "explain": "It was finished in 1931 and stands 30 metres tall."},
+    {"q": "Which music and dance is at the heart of Rio's Carnival?", "options": ["Samba", "Tango", "Salsa", "Flamenco"], "answer": 0, "explain": "Samba schools compete in a huge parade. Tango comes from Argentina and Uruguay."},
+    {"q": "Most of which rainforest lies in Brazil?", "options": ["The Amazon", "The Congo", "The Daintree", "The Borneo lowland"], "answer": 0, "explain": "About 60% of the Amazon rainforest is in Brazil."}
+  ],
+  "sport": [
+    {"q": "How many men's FIFA World Cups has Brazil won?", "options": ["5", "4", "3", "6"], "answer": 0, "explain": "1958, 1962, 1970, 1994 and 2002, more than any other country.", "link": "/explore/world-cup?c=bra"},
+    {"q": "How many World Cups did Pelé win as a player?", "options": ["3", "2", "1", "4"], "answer": 0, "explain": "He won in 1958, 1962 and 1970."},
+    {"q": "Rio de Janeiro hosted the first Olympic Games in South America, in which year?", "options": ["2016", "2012", "2008", "2020"], "answer": 0, "explain": "They were the 2016 Summer Olympics.", "link": "/explore/olympics?c=bra"}
+  ]
+}

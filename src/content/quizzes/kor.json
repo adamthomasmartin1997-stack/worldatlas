@@ -1,0 +1,18 @@
+{
+  "status": "draft",
+  "history": [
+    {"q": "The Korean War began in which year?", "options": ["1950", "1945", "1939", "1965"], "answer": 0, "explain": "Fighting stopped with an armistice in 1953, but no peace treaty was ever signed.", "link": "/countries/prk"},
+    {"q": "Which king created the Korean alphabet, Hangul, in the 1440s?", "options": ["Sejong the Great", "Taejo", "Gwanggaeto", "Gojong"], "answer": 0, "explain": "Korea celebrates Hangul Day every 9 October."},
+    {"q": "In 1945 Korea was divided roughly along which line of latitude?", "options": ["The 38th parallel", "The equator", "The Tropic of Cancer", "The 49th parallel"], "answer": 0, "explain": "The north and south became separate countries in 1948.", "link": "/countries/prk"}
+  ],
+  "culture": [
+    {"q": "BTS and Blackpink are stars of which kind of music?", "options": ["K-pop", "J-pop", "Bollywood", "Reggaeton"], "answer": 0, "explain": "K-pop became a worldwide hit in the 2010s."},
+    {"q": "What is kimchi?", "options": ["Fermented vegetables", "Rice wine", "A noodle soup", "Grilled beef"], "answer": 0, "explain": "It is most often made with napa cabbage and chilli."},
+    {"q": "In 2020 the Korean film Parasite became the first film not in English to win which award?", "options": ["The Oscar for Best Picture", "The Nobel Prize", "The Ballon d'Or", "A Grammy"], "answer": 0, "explain": "It won four Oscars."}
+  ],
+  "sport": [
+    {"q": "Taekwondo, an Olympic sport since 2000, comes from which country?", "options": ["South Korea", "Japan", "China", "Thailand"], "answer": 0, "explain": "Its name means roughly 'the way of the foot and fist'."},
+    {"q": "Seoul hosted the Summer Olympics in which year?", "options": ["1988", "1984", "1992", "1980"], "answer": 0, "explain": "PyeongChang hosted the Winter Games in 2018.", "link": "/explore/olympics?c=kor"},
+    {"q": "Son Heung-min captained which English club to the 2025 Europa League title?", "options": ["Tottenham Hotspur", "Manchester United", "Arsenal", "Chelsea"], "answer": 0, "explain": "It was Tottenham's first trophy in 17 years."}
+  ]
+}

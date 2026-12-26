@@ -1,0 +1,18 @@
+{
+  "status": "draft",
+  "history": [
+    {"q": "The Treaty of Waitangi between the British Crown and Māori chiefs was signed in which year?", "options": ["1840", "1769", "1907", "1893"], "answer": 0, "explain": "The English and Māori versions say different things, which is still debated."},
+    {"q": "In 1893 New Zealand became the first self-governing country to give women what?", "options": ["The vote", "The right to own land", "Free school", "The right to work"], "answer": 0, "explain": "Kate Sheppard, who led the campaign, is on the 10-dollar note."},
+    {"q": "New Zealander Edmund Hillary and Tenzing Norgay first reached the top of Everest in which year?", "options": ["1953", "1924", "1961", "1975"], "answer": 0, "explain": "Tenzing Norgay was a Sherpa from Nepal.", "link": "/countries/npl"}
+  ],
+  "culture": [
+    {"q": "What is the Māori name for New Zealand?", "options": ["Aotearoa", "Rarotonga", "Te Ika", "Waitangi"], "answer": 0, "explain": "It is often translated as 'land of the long white cloud'."},
+    {"q": "What is a haka?", "options": ["A Māori ceremonial dance", "A kind of canoe", "A carved meeting house", "A greenstone necklace"], "answer": 0, "explain": "The All Blacks perform one before their matches."},
+    {"q": "Director Peter Jackson filmed which trilogy in New Zealand?", "options": ["The Lord of the Rings", "Star Wars", "The Matrix", "Back to the Future"], "answer": 0, "explain": "The landscapes stood in for Middle-earth."}
+  ],
+  "sport": [
+    {"q": "The All Blacks are New Zealand's national team in which sport?", "options": ["Rugby union", "Cricket", "Netball", "Football"], "answer": 0, "explain": "The netball team is the Silver Ferns."},
+    {"q": "New Zealand has won the America's Cup several times. In which sport?", "options": ["Sailing", "Rowing", "Golf", "Cycling"], "answer": 0, "explain": "It is the oldest international sports trophy, first raced for in 1851."},
+    {"q": "New Zealand won the Rugby World Cup at home in 1987 and in which other year?", "options": ["2011", "1995", "2003", "2019"], "answer": 0, "explain": "It also won in 2015, in England."}
+  ]
+}

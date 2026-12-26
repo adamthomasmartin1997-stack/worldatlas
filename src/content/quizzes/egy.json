@@ -1,0 +1,18 @@
+{
+  "status": "draft",
+  "history": [
+    {"q": "The Great Pyramid of Giza was built as a tomb for which pharaoh?", "options": ["Khufu", "Tutankhamun", "Ramesses II", "Cleopatra"], "answer": 0, "explain": "It was built about 4,500 years ago."},
+    {"q": "Howard Carter found Tutankhamun's tomb in 1922 in which valley?", "options": ["The Valley of the Kings", "The Valley of the Queens", "The Nile Delta", "The Sinai"], "answer": 0, "explain": "It was almost untouched, with over 5,000 objects inside."},
+    {"q": "The Suez Canal, opened in 1869, links the Mediterranean with which sea?", "options": ["The Red Sea", "The Black Sea", "The Caspian Sea", "The Arabian Sea"], "answer": 0, "explain": "Ships between Europe and Asia no longer had to sail round Africa."}
+  ],
+  "culture": [
+    {"q": "The Rosetta Stone, the key to reading hieroglyphs, is now in which museum?", "options": ["The British Museum, London", "The Louvre, Paris", "The Egyptian Museum, Cairo", "The Met, New York"], "answer": 0, "explain": "Egypt has asked for it to be returned.", "link": "/countries/gbr"},
+    {"q": "Which river flows through Egypt and was the centre of its ancient civilisation?", "options": ["The Nile", "The Euphrates", "The Jordan", "The Niger"], "answer": 0, "explain": "Almost all Egyptians live near the Nile or its delta."},
+    {"q": "What is the main language of Egypt?", "options": ["Arabic", "Coptic", "English", "French"], "answer": 0, "explain": "Coptic, descended from ancient Egyptian, survives in church services."}
+  ],
+  "sport": [
+    {"q": "Mohamed Salah won the Premier League in 2020 and 2025 with which club?", "options": ["Liverpool", "Chelsea", "Manchester City", "Arsenal"], "answer": 0, "explain": "He joined Liverpool in 2017."},
+    {"q": "Egypt has won the Africa Cup of Nations a record number of times. How many?", "options": ["7", "5", "4", "3"], "answer": 0, "explain": "Its wins include three in a row, in 2006, 2008 and 2010."},
+    {"q": "Egyptian players have led the world rankings for years in which racket sport?", "options": ["Squash", "Badminton", "Table tennis", "Padel"], "answer": 0, "explain": "Egypt has produced many men's and women's world champions."}
+  ]
+}

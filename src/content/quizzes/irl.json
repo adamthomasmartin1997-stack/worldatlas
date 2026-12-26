@@ -1,0 +1,18 @@
+{
+  "status": "draft",
+  "history": [
+    {"q": "The Great Famine of 1845–1849 was caused by disease in which crop?", "options": ["Potatoes", "Wheat", "Barley", "Oats"], "answer": 0, "explain": "About a million people died and another million emigrated."},
+    {"q": "The Easter Rising against British rule took place in Dublin in which year?", "options": ["1916", "1798", "1922", "1949"], "answer": 0, "explain": "Most of its leaders were executed, which turned many people towards independence."},
+    {"q": "Ireland joined the European Economic Community, now the EU, in which year?", "options": ["1973", "1958", "1995", "1986"], "answer": 0, "explain": "The UK and Denmark joined on the same day."}
+  ],
+  "culture": [
+    {"q": "Which musical instrument is Ireland's national emblem?", "options": ["The harp", "The fiddle", "The bagpipes", "The bodhrán drum"], "answer": 0, "explain": "It appears on Irish coins and the presidential seal."},
+    {"q": "St Patrick's Day is celebrated on which date?", "options": ["17 March", "1 May", "1 February", "31 October"], "answer": 0, "explain": "St Patrick is Ireland's patron saint."},
+    {"q": "Ireland's first official language is Irish. What is it called in Irish?", "options": ["Gaeilge", "Gàidhlig", "Cymraeg", "Brezhoneg"], "answer": 0, "explain": "Gàidhlig is Scottish Gaelic, Cymraeg is Welsh and Brezhoneg is Breton."}
+  ],
+  "sport": [
+    {"q": "Which fast Irish field sport uses a stick called a hurley and a ball called a sliotar?", "options": ["Hurling", "Gaelic football", "Lacrosse", "Shinty"], "answer": 0, "explain": "Shinty is a similar Scottish game."},
+    {"q": "Croke Park, Ireland's biggest stadium, is in which city?", "options": ["Dublin", "Cork", "Galway", "Limerick"], "answer": 0, "explain": "It is the home of the Gaelic Athletic Association."},
+    {"q": "Ireland's national rugby union team represents which area?", "options": ["The whole island, north and south", "Only the Republic of Ireland", "Only Northern Ireland", "Ireland and Scotland together"], "answer": 0, "explain": "Players from Northern Ireland, part of the UK, play for Ireland in rugby.", "link": "/countries/gbr"}
+  ]
+}

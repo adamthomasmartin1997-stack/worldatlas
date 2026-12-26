@@ -1,0 +1,18 @@
+{
+  "status": "draft",
+  "history": [
+    {"q": "The Great Wall of China was built mainly to defend against raiders from which direction?", "options": ["The north", "The south", "The east", "The west"], "answer": 0, "explain": "Walls were built and rebuilt over 2,000 years; most of what stands today is from the Ming dynasty."},
+    {"q": "The People's Republic of China was proclaimed in which year?", "options": ["1949", "1911", "1937", "1976"], "answer": 0, "explain": "Mao Zedong proclaimed it on 1 October 1949."},
+    {"q": "The Terracotta Army was made for the tomb of which ruler?", "options": ["Qin Shi Huang", "Kublai Khan", "Genghis Khan", "Puyi"], "answer": 0, "explain": "He was the first emperor of a united China. The army was found near Xi'an in 1974."}
+  ],
+  "culture": [
+    {"q": "Which is the most widely spoken Chinese language?", "options": ["Mandarin", "Cantonese", "Hakka", "Wu"], "answer": 0, "explain": "Standard Mandarin is the official language."},
+    {"q": "Chinese New Year falls on a different date each year because it follows which calendar?", "options": ["A lunisolar calendar, using the moon and sun", "The Gregorian calendar", "The Islamic calendar", "The Julian calendar"], "answer": 0, "explain": "It falls between 21 January and 20 February."},
+    {"q": "Wild giant pandas live mostly in the mountains of which Chinese province?", "options": ["Sichuan", "Guangdong", "Xinjiang", "Hainan"], "answer": 0, "explain": "A few also live in Shaanxi and Gansu."}
+  ],
+  "sport": [
+    {"q": "Beijing became the first city to host both the Summer and Winter Olympics. When were its Winter Games?", "options": ["2022", "2018", "2014", "2010"], "answer": 0, "explain": "Its Summer Games were in 2008.", "link": "/explore/olympics?c=chn"},
+    {"q": "What was the nickname of the main stadium at the 2008 Beijing Olympics?", "options": ["The Bird's Nest", "The Water Cube", "The Dragon's Den", "The Lotus"], "answer": 0, "explain": "The Water Cube was the swimming venue."},
+    {"q": "In 2011 Li Na became the first player from Asia to win a Grand Slam singles title. In which sport?", "options": ["Tennis", "Badminton", "Table tennis", "Squash"], "answer": 0, "explain": "She won the French Open, then the Australian Open in 2014."}
+  ]
+}

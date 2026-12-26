@@ -1,0 +1,18 @@
+{
+  "status": "draft",
+  "history": [
+    {"q": "Vasco da Gama was the first European to reach India by sea. In which year did he arrive?", "options": ["1498", "1492", "1519", "1453"], "answer": 0, "explain": "He sailed around the southern tip of Africa.", "link": "/countries/ind"},
+    {"q": "In which year did the Carnation Revolution end Portugal's dictatorship?", "options": ["1974", "1910", "1945", "1986"], "answer": 0, "explain": "Soldiers put carnations in their guns, and almost no shots were fired."},
+    {"q": "In 1755 an earthquake, tsunami and fires destroyed much of which city?", "options": ["Lisbon", "Porto", "Coimbra", "Faro"], "answer": 0, "explain": "The centre was rebuilt in a grid, one of the first planned for earthquakes."}
+  ],
+  "culture": [
+    {"q": "Fado is a traditional Portuguese style of what?", "options": ["Song", "Dance", "Pastry", "Pottery"], "answer": 0, "explain": "Fado songs are often sad, about longing and the sea."},
+    {"q": "A pastel de nata is what?", "options": ["A custard tart", "A fish stew", "A sausage", "A cheese"], "answer": 0, "explain": "The most famous come from Belém in Lisbon."},
+    {"q": "Which country has the most Portuguese speakers?", "options": ["Brazil", "Portugal", "Angola", "Mozambique"], "answer": 0, "explain": "Brazil has about 20 times as many people as Portugal.", "link": "/countries/bra"}
+  ],
+  "sport": [
+    {"q": "Cristiano Ronaldo was born on which Portuguese island?", "options": ["Madeira", "São Miguel", "Porto Santo", "Terceira"], "answer": 0, "explain": "Madeira's airport is named after him."},
+    {"q": "Portugal won its first major men's football trophy, Euro 2016, in which country?", "options": ["France", "Portugal", "Germany", "Spain"], "answer": 0, "explain": "It beat the hosts, France, in the final."},
+    {"q": "Portugal will co-host the 2030 men's World Cup with Spain and which country?", "options": ["Morocco", "Italy", "France", "Brazil"], "answer": 0, "explain": "Three opening matches will also be played in South America.", "link": "/explore/world-cup?c=prt"}
+  ]
+}

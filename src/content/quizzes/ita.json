@@ -1,0 +1,18 @@
+{
+  "status": "draft",
+  "history": [
+    {"q": "According to legend, Rome was founded by whom?", "options": ["Romulus", "Julius Caesar", "Augustus", "Nero"], "answer": 0, "explain": "The legend gives the date as 753 BC."},
+    {"q": "Which volcano buried the Roman town of Pompeii in AD 79?", "options": ["Vesuvius", "Etna", "Stromboli", "Vulcano"], "answer": 0, "explain": "The ash preserved the town, which was rediscovered in the 1700s."},
+    {"q": "The Kingdom of Italy was proclaimed in which year?", "options": ["1861", "1815", "1918", "1946"], "answer": 0, "explain": "Rome joined in 1870 and became the capital. Italy became a republic in 1946."}
+  ],
+  "culture": [
+    {"q": "Who painted the ceiling of the Sistine Chapel?", "options": ["Michelangelo", "Leonardo da Vinci", "Raphael", "Botticelli"], "answer": 0, "explain": "He painted it between 1508 and 1512. The chapel is in Vatican City.", "link": "/countries/vat"},
+    {"q": "Pizza Margherita is traditionally linked to which city?", "options": ["Naples", "Rome", "Milan", "Turin"], "answer": 0, "explain": "Naples is the home of pizza as we know it."},
+    {"q": "Which Italian city is built on more than 100 small islands in a lagoon?", "options": ["Venice", "Florence", "Genoa", "Milan"], "answer": 0, "explain": "Its streets are canals, crossed by hundreds of bridges."}
+  ],
+  "sport": [
+    {"q": "How many men's FIFA World Cups has Italy won?", "options": ["4", "2", "3", "5"], "answer": 0, "explain": "1934, 1938, 1982 and 2006.", "link": "/explore/world-cup?c=ita"},
+    {"q": "The Giro d'Italia is a famous race in which sport?", "options": ["Cycling", "Motor racing", "Sailing", "Running"], "answer": 0, "explain": "It has been raced every year since 1909, apart from the war years."},
+    {"q": "Which city co-hosted the 2026 Winter Olympics with Cortina d'Ampezzo?", "options": ["Milan", "Turin", "Rome", "Bologna"], "answer": 0, "explain": "Turin hosted the Winter Games in 2006.", "link": "/explore/olympics?c=ita"}
+  ]
+}

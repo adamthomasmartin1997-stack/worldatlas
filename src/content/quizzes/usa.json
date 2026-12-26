@@ -1,0 +1,18 @@
+{
+  "status": "draft",
+  "history": [
+    {"q": "The Declaration of Independence was adopted in which year?", "options": ["1776", "1789", "1812", "1865"], "answer": 0, "explain": "It was adopted on 4 July 1776, now Independence Day."},
+    {"q": "Who was the first President of the United States?", "options": ["George Washington", "Thomas Jefferson", "John Adams", "Abraham Lincoln"], "answer": 0, "explain": "Washington served from 1789 to 1797."},
+    {"q": "The United States bought Alaska in 1867 from which country?", "options": ["Russia", "Canada", "Spain", "France"], "answer": 0, "explain": "It paid 7.2 million dollars.", "link": "/countries/rus"}
+  ],
+  "culture": [
+    {"q": "Hollywood, the home of the American film industry, is part of which city?", "options": ["Los Angeles", "San Francisco", "New York", "Chicago"], "answer": 0, "explain": "Hollywood is a district of Los Angeles, California."},
+    {"q": "The Statue of Liberty was a gift from which country?", "options": ["France", "United Kingdom", "Italy", "Netherlands"], "answer": 0, "explain": "It was given in 1886 to mark the friendship between the two countries.", "link": "/countries/fra"},
+    {"q": "In the United States, Thanksgiving is celebrated in which month?", "options": ["November", "October", "December", "September"], "answer": 0, "explain": "It falls on the fourth Thursday of November."}
+  ],
+  "sport": [
+    {"q": "The Super Bowl is the championship game of which sport?", "options": ["American football", "Baseball", "Basketball", "Ice hockey"], "answer": 0, "explain": "It decides the winner of the NFL season."},
+    {"q": "In which year did the United States first host the men's FIFA World Cup?", "options": ["1994", "1986", "2002", "1974"], "answer": 0, "explain": "It is co-hosting again in 2026 with Canada and Mexico.", "link": "/explore/world-cup?c=usa"},
+    {"q": "Michael Phelps won a record 23 Olympic gold medals in which sport?", "options": ["Swimming", "Athletics", "Gymnastics", "Cycling"], "answer": 0, "explain": "He won them at five Games, from 2004 to 2016."}
+  ]
+}

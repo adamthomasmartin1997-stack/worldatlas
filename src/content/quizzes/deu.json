@@ -1,0 +1,18 @@
+{
+  "status": "draft",
+  "history": [
+    {"q": "The Berlin Wall fell in which year?", "options": ["1989", "1961", "1990", "1945"], "answer": 0, "explain": "It was built in 1961 and opened on 9 November 1989. Germany reunited in 1990."},
+    {"q": "Around 1450 in Mainz, Johannes Gutenberg developed what?", "options": ["A printing press with movable type", "The telescope", "The steam engine", "The magnetic compass"], "answer": 0, "explain": "It made books far cheaper and quicker to produce."},
+    {"q": "Martin Luther's 95 Theses of 1517 helped start which movement?", "options": ["The Reformation", "The Renaissance", "The Enlightenment", "The Crusades"], "answer": 0, "explain": "The Reformation split Western Christianity into Catholic and Protestant churches."}
+  ],
+  "culture": [
+    {"q": "Oktoberfest is held every year in which city?", "options": ["Munich", "Berlin", "Hamburg", "Cologne"], "answer": 0, "explain": "It has been held in Munich since 1810."},
+    {"q": "Which composer was born in Bonn in 1770?", "options": ["Ludwig van Beethoven", "Wolfgang Amadeus Mozart", "Johann Sebastian Bach", "Richard Wagner"], "answer": 0, "explain": "Beethoven kept composing after he went deaf."},
+    {"q": "The Brothers Grimm are famous for collecting what?", "options": ["Fairy tales", "Folk songs", "Recipes", "Maps"], "answer": 0, "explain": "Their collection includes Snow White, Hansel and Gretel and Cinderella."}
+  ],
+  "sport": [
+    {"q": "How many men's FIFA World Cups has Germany won?", "options": ["4", "3", "5", "2"], "answer": 0, "explain": "1954, 1974 and 1990 as West Germany, and 2014.", "link": "/explore/world-cup?c=deu"},
+    {"q": "Which German city hosted the 1972 Summer Olympics?", "options": ["Munich", "Berlin", "Hamburg", "Frankfurt"], "answer": 0, "explain": "Berlin had hosted in 1936.", "link": "/explore/olympics?c=deu"},
+    {"q": "Which German driver won seven Formula One world titles?", "options": ["Michael Schumacher", "Sebastian Vettel", "Nico Rosberg", "Niki Lauda"], "answer": 0, "explain": "Schumacher won in 1994, 1995 and every year from 2000 to 2004. Lauda was Austrian."}
+  ]
+}
