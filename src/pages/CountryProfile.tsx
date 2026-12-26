@@ -12,7 +12,7 @@ import { Breadcrumbs, ButtonLink, Card, SourceNote } from '../components/ui';
 import { COUNTRIES, ORGANISATIONS, countryPath, fmt, getCountry, type Country } from '../data/countries';
 import type { SourceId } from '../data/sources';
 import { DEEP_SECTIONS, deepTitle, hasDeepDive, isDeepSection, nameInSentence } from '../content/deep';
-import { useCountryContent, type CountryContent, type Fact as WrittenFact } from '../content/countries';
+import { useCountryContent, writtenNote, type CountryContent, type Fact as WrittenFact } from '../content/countries';
 import { TOPICS, hasQuiz, questionCount, questionsFor, type Topic } from '../lib/quiz';
 import { flagUrl } from '../lib/difficulty';
 import { fmtCompact, fmtPeople, fmtUsd, fmtUsdAxis, fmtYears } from '../lib/format';
@@ -187,7 +187,7 @@ function Panel({ text, generated, content, children, sources, note }: { text?: s
       {children}
       <div className="panel-sources">
         {sources && sources.length > 0 && <SourceNote sources={sources}>{note}</SourceNote>}
-        {text && content && <p className="source-note">{content.status === 'draft' ? 'Written by Worldwise from published facts. Not yet checked against sources.' : `Written by Worldwise. Sources: ${content.sources?.join('; ')}`}</p>}
+        {text && content && <p className="source-note">{writtenNote(content)}</p>}
       </div>
     </div>
   );

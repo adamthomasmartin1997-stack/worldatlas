@@ -6,6 +6,8 @@ export interface Item { title: string; text: string; related?: string[] }
 export interface Section { text?: string; facts?: Fact[]; related?: string[]; subsections?: { title: string; text: string }[] }
 export interface CountryContent {
   status: 'draft' | 'reviewed';
+  /** Set by scripts/mark-reviewed.mjs when a person has checked every fact. */
+  reviewed?: { on: string; by?: string };
   sources?: string[];
   overview?: string[];
   geography?: Section;
@@ -43,4 +45,11 @@ export function useCountryContent(cca3: string): { content: CountryContent | und
     return () => { live = false; };
   }, [cca3]);
   return state?.cca3 === cca3 ? { content: state.content, ready: true } : { content: undefined, ready: false };
+}
+
+/** The note under written text: a draft warning, or who checked it and against what. */
+export function writtenNote(c: { status: 'draft' | 'reviewed'; sources?: string[]; reviewed?: { on: string } }) {
+  if (c.status === 'draft') return 'Written by Worldwise from published facts. Not yet checked against sources.';
+  const checked = c.reviewed ? ` Checked by a person on ${c.reviewed.on}.` : ' Checked by a person.';
+  return `Written by Worldwise.${checked}${c.sources?.length ? ` Sources: ${c.sources.join('; ')}` : ''}`;
 }

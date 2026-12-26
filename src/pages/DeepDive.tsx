@@ -11,6 +11,7 @@ import { DEEP_SECTIONS, SECTION_LABEL, deepTitle, nameInSentence, hasDeepDive, i
 import { TOPICS, hasQuiz, type Topic } from '../lib/quiz';
 import { flagUrl } from '../lib/difficulty';
 import { NotFound } from './NotFound';
+import { writtenNote } from '../content/countries';
 
 /** A long read on one part of a country (History of France, …), opened from the profile's tabs. */
 export function DeepDive() {
@@ -132,7 +133,7 @@ function DeepPage({ c, section }: { c: Country; section: DeepSection }) {
             )}
 
             <p className="source-note">
-              {d.status === 'draft' ? 'Written by Worldwise from published facts. Not yet checked against sources.' : `Written by Worldwise. Sources: ${d.sources?.join('; ')}`}
+              {writtenNote(d)}
             </p>
           </article>
         </div>

@@ -1,3 +1,4 @@
+import { Link } from 'react-router-dom';
 import { PageHeader } from '../components/ui';
 import { SOURCES } from '../data/sources';
 import { DATA_GENERATED } from '../data/countries';
@@ -21,7 +22,7 @@ export function DataSources() {
         </div>
         <h2 style={{ marginTop: 'var(--space-8)' }}>Attribution</h2>
         <p>Country names, codes, capitals, regions, areas, borders, languages and currencies are derived from <a href="https://github.com/mledoze/countries">mledoze/countries</a>, made available under the Open Database License (ODbL 1.0). Map shapes are from Natural Earth (public domain).</p>
-        <p>Quiz questions and editorial text are original to this site.</p>
+        <p>Quiz questions and editorial text are original to this site. Written pages stay marked as drafts until a person has checked every fact: <Link to="/data/review">see how the drafts are being checked</Link>.</p>
       </section>
     </>
   );

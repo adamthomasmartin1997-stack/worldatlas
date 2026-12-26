@@ -20,6 +20,8 @@ export interface DeepChapter {
 
 export interface DeepDive {
   status: 'draft' | 'reviewed';
+  /** Set by scripts/mark-reviewed.mjs when a person has checked every fact. */
+  reviewed?: { on: string; by?: string };
   sources?: string[];
   /** One or two sentences that sum up the whole page. */
   intro: string;
