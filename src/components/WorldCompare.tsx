@@ -1,7 +1,7 @@
 import { WORLD, type Country, type IndicatorKey } from '../data/countries';
 import { SourceNote } from './ui';
 
-type Unit = 'pct' | 't' | 'mm';
+type Unit = 'pct' | 't' | 'mm' | 'gdp' | 'perM';
 /**
  * `reference` replaces the world average where the World Bank publishes none (rainfall):
  * the country is compared with a fixed, labelled line instead.
@@ -14,9 +14,12 @@ const META: Record<IndicatorKey, { label: string; unit: Unit; note: string; refe
   farmland: { label: 'Land used for farming', unit: 'pct', note: 'crops and grazing' },
   rainfall: { label: 'Average rainfall', unit: 'mm', note: 'a year', reference: { value: 250, label: 'desert line (less rain than this counts as desert)' } },
   co2: { label: 'CO₂ emissions per person', unit: 't', note: 'tonnes a year' },
+  research: { label: 'Spending on research', unit: 'gdp', note: 'share of GDP' },
+  researchers: { label: 'Researchers', unit: 'perM', note: 'per million people' },
 };
 
-const show = (v: number, unit: Unit) => (unit === 'pct' ? `${Math.round(v)}%` : unit === 'mm' ? `${Math.round(v).toLocaleString('en-GB')} mm` : `${v.toFixed(1)} t`);
+const show = (v: number, unit: Unit) =>
+  unit === 'pct' ? `${Math.round(v)}%` : unit === 'gdp' ? `${v.toFixed(1)}%` : unit === 'mm' ? `${Math.round(v).toLocaleString('en-GB')} mm` : unit === 'perM' ? Math.round(v).toLocaleString('en-GB') : `${v.toFixed(1)} t`;
 
 /** Horizontal bars comparing a country with the world average, one row per indicator. */
 export function WorldCompare({ c, keys, title }: { c: Country; keys: IndicatorKey[]; title: string }) {

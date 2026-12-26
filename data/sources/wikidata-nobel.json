@@ -1,0 +1,11094 @@
+{
+ "retrieved": "2026-12-26",
+ "people": [
+  {
+   "id": "Q76425",
+   "name": "Emil von Behring",
+   "born": "POL",
+   "prizes": [
+    {
+     "prize": "medicine",
+     "year": 1901
+    }
+   ]
+  },
+  {
+   "id": "Q180409",
+   "name": "Frédéric Passy",
+   "born": "FRA",
+   "prizes": [
+    {
+     "prize": "peace",
+     "year": 1901
+    }
+   ]
+  },
+  {
+   "id": "Q12091",
+   "name": "Henry Dunant",
+   "born": "CHE",
+   "prizes": [
+    {
+     "prize": "peace",
+     "year": 1901
+    }
+   ]
+  },
+  {
+   "id": "Q102822",
+   "name": "Jacobus Henricus van 't Hoff",
+   "born": "NLD",
+   "prizes": [
+    {
+     "prize": "chemistry",
+     "year": 1901
+    }
+   ]
+  },
+  {
+   "id": "Q42247",
+   "name": "Sully Prudhomme",
+   "born": "FRA",
+   "prizes": [
+    {
+     "prize": "literature",
+     "year": 1901
+    }
+   ]
+  },
+  {
+   "id": "Q35149",
+   "name": "Wilhelm Röntgen",
+   "born": "DEU",
+   "prizes": [
+    {
+     "prize": "physics",
+     "year": 1901
+    }
+   ]
+  },
+  {
+   "id": "Q179458",
+   "name": "Charles Albert Gobat",
+   "born": "CHE",
+   "prizes": [
+    {
+     "prize": "peace",
+     "year": 1902
+    }
+   ]
+  },
+  {
+   "id": "Q122368",
+   "name": "Élie Ducommun",
+   "born": "CHE",
+   "prizes": [
+    {
+     "prize": "peace",
+     "year": 1902
+    }
+   ]
+  },
+  {
+   "id": "Q70554",
+   "name": "Emil Fischer",
+   "born": "DEU",
+   "prizes": [
+    {
+     "prize": "chemistry",
+     "year": 1902
+    }
+   ]
+  },
+  {
+   "id": "Q41688",
+   "name": "Hendrik Lorentz",
+   "born": "NLD",
+   "prizes": [
+    {
+     "prize": "physics",
+     "year": 1902
+    }
+   ]
+  },
+  {
+   "id": "Q79000",
+   "name": "Pieter Zeeman",
+   "born": "NLD",
+   "prizes": [
+    {
+     "prize": "physics",
+     "year": 1902
+    }
+   ]
+  },
+  {
+   "id": "Q102034",
+   "name": "Ronald Ross",
+   "born": "IND",
+   "prizes": [
+    {
+     "prize": "medicine",
+     "year": 1902
+    }
+   ]
+  },
+  {
+   "id": "Q25351",
+   "name": "Theodor Mommsen",
+   "born": "DEU",
+   "prizes": [
+    {
+     "prize": "literature",
+     "year": 1902
+    }
+   ]
+  },
+  {
+   "id": "Q41269",
+   "name": "Antoine Henri Becquerel",
+   "born": "FRA",
+   "prizes": [
+    {
+     "prize": "physics",
+     "year": 1903
+    }
+   ]
+  },
+  {
+   "id": "Q46405",
+   "name": "Bjørnstjerne Bjørnson",
+   "born": "NOR",
+   "prizes": [
+    {
+     "prize": "literature",
+     "year": 1903
+    }
+   ]
+  },
+  {
+   "id": "Q7186",
+   "name": "Marie Curie",
+   "female": 1,
+   "born": "POL",
+   "prizes": [
+    {
+     "prize": "physics",
+     "year": 1903
+    },
+    {
+     "prize": "chemistry",
+     "year": 1911
+    }
+   ]
+  },
+  {
+   "id": "Q182964",
+   "name": "Niels Ryberg Finsen",
+   "born": "DNK",
+   "prizes": [
+    {
+     "prize": "medicine",
+     "year": 1903
+    }
+   ]
+  },
+  {
+   "id": "Q37463",
+   "name": "Pierre Curie",
+   "born": "FRA",
+   "prizes": [
+    {
+     "prize": "physics",
+     "year": 1903
+    }
+   ]
+  },
+  {
+   "id": "Q189841",
+   "name": "Randal Cremer",
+   "born": "GBR",
+   "prizes": [
+    {
+     "prize": "peace",
+     "year": 1903
+    }
+   ]
+  },
+  {
+   "id": "Q80956",
+   "name": "Svante August Arrhenius",
+   "born": "SWE",
+   "prizes": [
+    {
+     "prize": "chemistry",
+     "year": 1903
+    }
+   ]
+  },
+  {
+   "id": "Q42596",
+   "name": "Frédéric Mistral",
+   "born": "FRA",
+   "prizes": [
+    {
+     "prize": "literature",
+     "year": 1904
+    }
+   ]
+  },
+  {
+   "id": "Q42985",
+   "name": "Ivan Pavlov",
+   "born": "RUS",
+   "prizes": [
+    {
+     "prize": "medicine",
+     "year": 1904
+    }
+   ]
+  },
+  {
+   "id": "Q83297",
+   "name": "John William Strutt",
+   "born": "GBR",
+   "prizes": [
+    {
+     "prize": "physics",
+     "year": 1904
+    }
+   ]
+  },
+  {
+   "id": "Q127349",
+   "name": "José Echegaray",
+   "born": "ESP",
+   "prizes": [
+    {
+     "prize": "literature",
+     "year": 1904
+    }
+   ]
+  },
+  {
+   "id": "Q950726",
+   "name": "William Ramsay",
+   "born": "GBR",
+   "prizes": [
+    {
+     "prize": "chemistry",
+     "year": 1904
+    }
+   ]
+  },
+  {
+   "id": "Q57078",
+   "name": "Adolf von Baeyer",
+   "born": "DEU",
+   "prizes": [
+    {
+     "prize": "chemistry",
+     "year": 1905
+    }
+   ]
+  },
+  {
+   "id": "Q18456",
+   "name": "Bertha von Suttner",
+   "female": 1,
+   "born": "CZE",
+   "prizes": [
+    {
+     "prize": "peace",
+     "year": 1905
+    }
+   ]
+  },
+  {
+   "id": "Q41502",
+   "name": "Henryk Sienkiewicz",
+   "born": "POL",
+   "prizes": [
+    {
+     "prize": "literature",
+     "year": 1905
+    }
+   ]
+  },
+  {
+   "id": "Q57063",
+   "name": "Philipp Lenard",
+   "born": "SVK",
+   "prizes": [
+    {
+     "prize": "physics",
+     "year": 1905
+    }
+   ]
+  },
+  {
+   "id": "Q37193",
+   "name": "Robert Koch",
+   "born": "DEU",
+   "prizes": [
+    {
+     "prize": "medicine",
+     "year": 1905
+    }
+   ]
+  },
+  {
+   "id": "Q150630",
+   "name": "Camillo Golgi",
+   "born": "ITA",
+   "prizes": [
+    {
+     "prize": "medicine",
+     "year": 1906
+    }
+   ]
+  },
+  {
+   "id": "Q43440",
+   "name": "Giosuè Carducci",
+   "born": "ITA",
+   "prizes": [
+    {
+     "prize": "literature",
+     "year": 1906
+    }
+   ]
+  },
+  {
+   "id": "Q102804",
+   "name": "Henri Moissan",
+   "born": "FRA",
+   "prizes": [
+    {
+     "prize": "chemistry",
+     "year": 1906
+    }
+   ]
+  },
+  {
+   "id": "Q47285",
+   "name": "Joseph John Thomson",
+   "born": "GBR",
+   "prizes": [
+    {
+     "prize": "physics",
+     "year": 1906
+    }
+   ]
+  },
+  {
+   "id": "Q150526",
+   "name": "Santiago Ramón y Cajal",
+   "born": "ESP",
+   "prizes": [
+    {
+     "prize": "medicine",
+     "year": 1906
+    }
+   ]
+  },
+  {
+   "id": "Q33866",
+   "name": "Theodore Roosevelt",
+   "born": "USA",
+   "prizes": [
+    {
+     "prize": "peace",
+     "year": 1906
+    }
+   ]
+  },
+  {
+   "id": "Q127234",
+   "name": "Albert Abraham Michelson",
+   "born": "POL",
+   "prizes": [
+    {
+     "prize": "physics",
+     "year": 1907
+    }
+   ]
+  },
+  {
+   "id": "Q189006",
+   "name": "Charles Louis Alphonse Laveran",
+   "born": "FRA",
+   "prizes": [
+    {
+     "prize": "medicine",
+     "year": 1907
+    }
+   ]
+  },
+  {
+   "id": "Q43917",
+   "name": "Eduard Buchner",
+   "born": "DEU",
+   "prizes": [
+    {
+     "prize": "chemistry",
+     "year": 1907
+    }
+   ]
+  },
+  {
+   "id": "Q12086",
+   "name": "Ernesto Teodoro Moneta",
+   "born": "ITA",
+   "prizes": [
+    {
+     "prize": "peace",
+     "year": 1907
+    }
+   ]
+  },
+  {
+   "id": "Q230814",
+   "name": "Louis Renault",
+   "born": "FRA",
+   "prizes": [
+    {
+     "prize": "peace",
+     "year": 1907
+    }
+   ]
+  },
+  {
+   "id": "Q34743",
+   "name": "Rudyard Kipling",
+   "born": "IND",
+   "prizes": [
+    {
+     "prize": "literature",
+     "year": 1907
+    }
+   ]
+  },
+  {
+   "id": "Q172254",
+   "name": "Élie Metchnikoff",
+   "born": "UKR",
+   "prizes": [
+    {
+     "prize": "medicine",
+     "year": 1908
+    }
+   ]
+  },
+  {
+   "id": "Q9123",
+   "name": "Ernest Rutherford",
+   "born": "NZL",
+   "prizes": [
+    {
+     "prize": "chemistry",
+     "year": 1908
+    }
+   ]
+  },
+  {
+   "id": "Q191016",
+   "name": "Fredrik Bajer",
+   "born": "DNK",
+   "prizes": [
+    {
+     "prize": "peace",
+     "year": 1908
+    }
+   ]
+  },
+  {
+   "id": "Q133232",
+   "name": "Gabriel Lippmann",
+   "born": "LUX",
+   "prizes": [
+    {
+     "prize": "physics",
+     "year": 1908
+    }
+   ]
+  },
+  {
+   "id": "Q192618",
+   "name": "Klas Pontus Arnoldson",
+   "born": "SWE",
+   "prizes": [
+    {
+     "prize": "peace",
+     "year": 1908
+    }
+   ]
+  },
+  {
+   "id": "Q57089",
+   "name": "Paul Ehrlich",
+   "born": "POL",
+   "prizes": [
+    {
+     "prize": "medicine",
+     "year": 1908
+    }
+   ]
+  },
+  {
+   "id": "Q47695",
+   "name": "Rudolf Christoph Eucken",
+   "born": "DEU",
+   "prizes": [
+    {
+     "prize": "literature",
+     "year": 1908
+    }
+   ]
+  },
+  {
+   "id": "Q202049",
+   "name": "Auguste Beernaert",
+   "born": "BEL",
+   "prizes": [
+    {
+     "prize": "peace",
+     "year": 1909
+    }
+   ]
+  },
+  {
+   "id": "Q115478",
+   "name": "Emil Theodor Kocher",
+   "born": "CHE",
+   "prizes": [
+    {
+     "prize": "medicine",
+     "year": 1909
+    }
+   ]
+  },
+  {
+   "id": "Q36488",
+   "name": "Guglielmo Marconi",
+   "born": "ITA",
+   "prizes": [
+    {
+     "prize": "physics",
+     "year": 1909
+    }
+   ]
+  },
+  {
+   "id": "Q57077",
+   "name": "Karl Ferdinand Braun",
+   "born": "DEU",
+   "prizes": [
+    {
+     "prize": "physics",
+     "year": 1909
+    }
+   ]
+  },
+  {
+   "id": "Q238731",
+   "name": "Paul-Henri-Benjamin d'Estournelles de Constant",
+   "born": "FRA",
+   "prizes": [
+    {
+     "prize": "peace",
+     "year": 1909
+    }
+   ]
+  },
+  {
+   "id": "Q44519",
+   "name": "Selma Lagerlöf",
+   "female": 1,
+   "born": "SWE",
+   "prizes": [
+    {
+     "prize": "literature",
+     "year": 1909
+    }
+   ]
+  },
+  {
+   "id": "Q12658",
+   "name": "Wilhelm Ostwald",
+   "born": "LVA",
+   "prizes": [
+    {
+     "prize": "chemistry",
+     "year": 1909
+    }
+   ]
+  },
+  {
+   "id": "Q57128",
+   "name": "Albrecht Kossel",
+   "born": "DEU",
+   "prizes": [
+    {
+     "prize": "medicine",
+     "year": 1910
+    }
+   ]
+  },
+  {
+   "id": "Q131721",
+   "name": "Johannes Diderik van der Waals",
+   "born": "NLD",
+   "prizes": [
+    {
+     "prize": "physics",
+     "year": 1910
+    }
+   ]
+  },
+  {
+   "id": "Q57127",
+   "name": "Otto Wallach",
+   "born": "RUS",
+   "prizes": [
+    {
+     "prize": "chemistry",
+     "year": 1910
+    }
+   ]
+  },
+  {
+   "id": "Q76487",
+   "name": "Paul Heyse",
+   "born": "DEU",
+   "prizes": [
+    {
+     "prize": "literature",
+     "year": 1910
+    }
+   ]
+  },
+  {
+   "id": "Q78488",
+   "name": "Alfred Hermann Fried",
+   "born": "AUT",
+   "prizes": [
+    {
+     "prize": "peace",
+     "year": 1911
+    }
+   ]
+  },
+  {
+   "id": "Q192651",
+   "name": "Allvar Gullstrand",
+   "born": "SWE",
+   "prizes": [
+    {
+     "prize": "medicine",
+     "year": 1911
+    }
+   ]
+  },
+  {
+   "id": "Q49747",
+   "name": "Maurice Maeterlinck",
+   "born": "BEL",
+   "prizes": [
+    {
+     "prize": "literature",
+     "year": 1911
+    }
+   ]
+  },
+  {
+   "id": "Q216872",
+   "name": "Tobias Asser",
+   "born": "NLD",
+   "prizes": [
+    {
+     "prize": "peace",
+     "year": 1911
+    }
+   ]
+  },
+  {
+   "id": "Q57068",
+   "name": "Wilhelm Wien",
+   "born": "RUS",
+   "prizes": [
+    {
+     "prize": "physics",
+     "year": 1911
+    }
+   ]
+  },
+  {
+   "id": "Q185777",
+   "name": "Alexis Carrel",
+   "born": "FRA",
+   "prizes": [
+    {
+     "prize": "medicine",
+     "year": 1912
+    }
+   ]
+  },
+  {
+   "id": "Q220619",
+   "name": "Elihu Root",
+   "born": "USA",
+   "prizes": [
+    {
+     "prize": "peace",
+     "year": 1912
+    }
+   ]
+  },
+  {
+   "id": "Q43523",
+   "name": "Gerhart Hauptmann",
+   "born": "POL",
+   "prizes": [
+    {
+     "prize": "literature",
+     "year": 1912
+    }
+   ]
+  },
+  {
+   "id": "Q160518",
+   "name": "Nils Gustaf Dalén",
+   "born": "SWE",
+   "prizes": [
+    {
+     "prize": "physics",
+     "year": 1912
+    }
+   ]
+  },
+  {
+   "id": "Q104575",
+   "name": "Paul Sabatier",
+   "born": "FRA",
+   "prizes": [
+    {
+     "prize": "chemistry",
+     "year": 1912
+    }
+   ]
+  },
+  {
+   "id": "Q104582",
+   "name": "Victor Grignard",
+   "born": "FRA",
+   "prizes": [
+    {
+     "prize": "chemistry",
+     "year": 1912
+    }
+   ]
+  },
+  {
+   "id": "Q123014",
+   "name": "Alfred Werner",
+   "born": "FRA",
+   "prizes": [
+    {
+     "prize": "chemistry",
+     "year": 1913
+    }
+   ]
+  },
+  {
+   "id": "Q214851",
+   "name": "Charles Richet",
+   "born": "FRA",
+   "prizes": [
+    {
+     "prize": "medicine",
+     "year": 1913
+    }
+   ]
+  },
+  {
+   "id": "Q62891",
+   "name": "Heike Kamerlingh Onnes",
+   "born": "NLD",
+   "prizes": [
+    {
+     "prize": "physics",
+     "year": 1913
+    }
+   ]
+  },
+  {
+   "id": "Q190894",
+   "name": "Henri La Fontaine",
+   "born": "BEL",
+   "prizes": [
+    {
+     "prize": "peace",
+     "year": 1913
+    }
+   ]
+  },
+  {
+   "id": "Q7241",
+   "name": "Rabindranath Tagore",
+   "born": "IND",
+   "prizes": [
+    {
+     "prize": "literature",
+     "year": 1913
+    }
+   ]
+  },
+  {
+   "id": "Q57067",
+   "name": "Max von Laue",
+   "born": "DEU",
+   "prizes": [
+    {
+     "prize": "physics",
+     "year": 1914
+    }
+   ]
+  },
+  {
+   "id": "Q78478",
+   "name": "Robert Bárány",
+   "born": "AUT",
+   "prizes": [
+    {
+     "prize": "medicine",
+     "year": 1914
+    }
+   ]
+  },
+  {
+   "id": "Q189465",
+   "name": "Theodore William Richards",
+   "born": "USA",
+   "prizes": [
+    {
+     "prize": "chemistry",
+     "year": 1914
+    }
+   ]
+  },
+  {
+   "id": "Q77072",
+   "name": "Richard Willstätter",
+   "born": "DEU",
+   "prizes": [
+    {
+     "prize": "chemistry",
+     "year": 1915
+    }
+   ]
+  },
+  {
+   "id": "Q47162",
+   "name": "Romain Rolland",
+   "born": "FRA",
+   "prizes": [
+    {
+     "prize": "literature",
+     "year": 1915
+    }
+   ]
+  },
+  {
+   "id": "Q133747",
+   "name": "William Henry Bragg",
+   "born": "GBR",
+   "prizes": [
+    {
+     "prize": "physics",
+     "year": 1915
+    }
+   ]
+  },
+  {
+   "id": "Q131729",
+   "name": "William Lawrence Bragg",
+   "born": "AUS",
+   "prizes": [
+    {
+     "prize": "physics",
+     "year": 1915
+    }
+   ]
+  },
+  {
+   "id": "Q129173",
+   "name": "Verner von Heidenstam",
+   "born": "SWE",
+   "prizes": [
+    {
+     "prize": "literature",
+     "year": 1916
+    }
+   ]
+  },
+  {
+   "id": "Q160522",
+   "name": "Charles Glover Barkla",
+   "born": "GBR",
+   "prizes": [
+    {
+     "prize": "physics",
+     "year": 1917
+    }
+   ]
+  },
+  {
+   "id": "Q225554",
+   "name": "Henrik Pontoppidan",
+   "born": "DNK",
+   "prizes": [
+    {
+     "prize": "literature",
+     "year": 1917
+    }
+   ]
+  },
+  {
+   "id": "Q131487",
+   "name": "Karl Adolph Gjellerup",
+   "born": "DNK",
+   "prizes": [
+    {
+     "prize": "literature",
+     "year": 1917
+    }
+   ]
+  },
+  {
+   "id": "Q57075",
+   "name": "Fritz Haber",
+   "born": "POL",
+   "prizes": [
+    {
+     "prize": "chemistry",
+     "year": 1918
+    }
+   ]
+  },
+  {
+   "id": "Q9021",
+   "name": "Max Planck",
+   "born": "DEU",
+   "prizes": [
+    {
+     "prize": "physics",
+     "year": 1918
+    }
+   ]
+  },
+  {
+   "id": "Q226525",
+   "name": "Carl Spitteler",
+   "born": "CHE",
+   "prizes": [
+    {
+     "prize": "literature",
+     "year": 1919
+    }
+   ]
+  },
+  {
+   "id": "Q57092",
+   "name": "Johannes Stark",
+   "born": "DEU",
+   "prizes": [
+    {
+     "prize": "physics",
+     "year": 1919
+    }
+   ]
+  },
+  {
+   "id": "Q211787",
+   "name": "Jules Bordet",
+   "born": "BEL",
+   "prizes": [
+    {
+     "prize": "medicine",
+     "year": 1919
+    }
+   ]
+  },
+  {
+   "id": "Q34296",
+   "name": "Woodrow Wilson",
+   "born": "USA",
+   "prizes": [
+    {
+     "prize": "peace",
+     "year": 1919
+    }
+   ]
+  },
+  {
+   "id": "Q152187",
+   "name": "August Krogh",
+   "born": "DNK",
+   "prizes": [
+    {
+     "prize": "medicine",
+     "year": 1920
+    }
+   ]
+  },
+  {
+   "id": "Q123026",
+   "name": "Charles Édouard Guillaume",
+   "born": "CHE",
+   "prizes": [
+    {
+     "prize": "physics",
+     "year": 1920
+    }
+   ]
+  },
+  {
+   "id": "Q40826",
+   "name": "Knut Hamsun",
+   "born": "NOR",
+   "prizes": [
+    {
+     "prize": "literature",
+     "year": 1920
+    }
+   ]
+  },
+  {
+   "id": "Q217706",
+   "name": "Léon Bourgeois",
+   "born": "FRA",
+   "prizes": [
+    {
+     "prize": "peace",
+     "year": 1920
+    }
+   ]
+  },
+  {
+   "id": "Q57125",
+   "name": "Walther Hermann Nernst",
+   "born": "POL",
+   "prizes": [
+    {
+     "prize": "chemistry",
+     "year": 1920
+    }
+   ]
+  },
+  {
+   "id": "Q937",
+   "name": "Albert Einstein",
+   "born": "DEU",
+   "prizes": [
+    {
+     "prize": "physics",
+     "year": 1921
+    }
+   ]
+  },
+  {
+   "id": "Q42443",
+   "name": "Anatole France",
+   "born": "FRA",
+   "prizes": [
+    {
+     "prize": "literature",
+     "year": 1921
+    }
+   ]
+  },
+  {
+   "id": "Q206446",
+   "name": "Christian Lous Lange",
+   "born": "NOR",
+   "prizes": [
+    {
+     "prize": "peace",
+     "year": 1921
+    }
+   ]
+  },
+  {
+   "id": "Q102830",
+   "name": "Frederick Soddy",
+   "born": "GBR",
+   "prizes": [
+    {
+     "prize": "chemistry",
+     "year": 1921
+    }
+   ]
+  },
+  {
+   "id": "Q53620",
+   "name": "Hjalmar Branting",
+   "born": "SWE",
+   "prizes": [
+    {
+     "prize": "peace",
+     "year": 1921
+    }
+   ]
+  },
+  {
+   "id": "Q155375",
+   "name": "Archibald Hill",
+   "born": "GBR",
+   "prizes": [
+    {
+     "prize": "medicine",
+     "year": 1922
+    }
+   ]
+  },
+  {
+   "id": "Q102291",
+   "name": "Francis William Aston",
+   "born": "GBR",
+   "prizes": [
+    {
+     "prize": "chemistry",
+     "year": 1922
+    }
+   ]
+  },
+  {
+   "id": "Q72292",
+   "name": "Fridtjof Nansen",
+   "born": "NOR",
+   "prizes": [
+    {
+     "prize": "peace",
+     "year": 1922
+    }
+   ]
+  },
+  {
+   "id": "Q83184",
+   "name": "Jacinto Benavente",
+   "born": "ESP",
+   "prizes": [
+    {
+     "prize": "literature",
+     "year": 1922
+    }
+   ]
+  },
+  {
+   "id": "Q7085",
+   "name": "Niels Bohr",
+   "born": "DNK",
+   "prizes": [
+    {
+     "prize": "physics",
+     "year": 1922
+    }
+   ]
+  },
+  {
+   "id": "Q57132",
+   "name": "Otto Fritz Meyerhof",
+   "born": "DEU",
+   "prizes": [
+    {
+     "prize": "medicine",
+     "year": 1922
+    }
+   ]
+  },
+  {
+   "id": "Q180350",
+   "name": "Frederick Banting",
+   "born": "CAN",
+   "prizes": [
+    {
+     "prize": "medicine",
+     "year": 1923
+    }
+   ]
+  },
+  {
+   "id": "Q78482",
+   "name": "Fritz Pregl",
+   "born": "SVN",
+   "prizes": [
+    {
+     "prize": "chemistry",
+     "year": 1923
+    }
+   ]
+  },
+  {
+   "id": "Q232024",
+   "name": "John James Rickard Macleod",
+   "born": "GBR",
+   "prizes": [
+    {
+     "prize": "medicine",
+     "year": 1923
+    }
+   ]
+  },
+  {
+   "id": "Q130975",
+   "name": "Robert Andrews Millikan",
+   "born": "USA",
+   "prizes": [
+    {
+     "prize": "physics",
+     "year": 1923
+    }
+   ]
+  },
+  {
+   "id": "Q40213",
+   "name": "William Butler Yeats",
+   "born": "IRL",
+   "prizes": [
+    {
+     "prize": "literature",
+     "year": 1923
+    }
+   ]
+  },
+  {
+   "id": "Q170741",
+   "name": "Manne Siegbahn",
+   "born": "SWE",
+   "prizes": [
+    {
+     "prize": "physics",
+     "year": 1924
+    }
+   ]
+  },
+  {
+   "id": "Q189488",
+   "name": "Willem Einthoven",
+   "born": "IDN",
+   "prizes": [
+    {
+     "prize": "medicine",
+     "year": 1924
+    }
+   ]
+  },
+  {
+   "id": "Q121180",
+   "name": "Władysław Reymont",
+   "born": "POL",
+   "prizes": [
+    {
+     "prize": "literature",
+     "year": 1924
+    }
+   ]
+  },
+  {
+   "id": "Q188999",
+   "name": "Austen Chamberlain",
+   "born": "GBR",
+   "prizes": [
+    {
+     "prize": "peace",
+     "year": 1925
+    }
+   ]
+  },
+  {
+   "id": "Q184565",
+   "name": "Charles G. Dawes",
+   "born": "USA",
+   "prizes": [
+    {
+     "prize": "peace",
+     "year": 1925
+    }
+   ]
+  },
+  {
+   "id": "Q19185",
+   "name": "George Bernard Shaw",
+   "born": "IRL",
+   "prizes": [
+    {
+     "prize": "literature",
+     "year": 1925
+    }
+   ]
+  },
+  {
+   "id": "Q57070",
+   "name": "Gustav Ludwig Hertz",
+   "born": "DEU",
+   "prizes": [
+    {
+     "prize": "physics",
+     "year": 1925
+    }
+   ]
+  },
+  {
+   "id": "Q57066",
+   "name": "James Franck",
+   "born": "DEU",
+   "prizes": [
+    {
+     "prize": "physics",
+     "year": 1925
+    }
+   ]
+  },
+  {
+   "id": "Q78481",
+   "name": "Richard Adolf Zsigmondy",
+   "born": "AUT",
+   "prizes": [
+    {
+     "prize": "chemistry",
+     "year": 1925
+    }
+   ]
+  },
+  {
+   "id": "Q179888",
+   "name": "Aristide Briand",
+   "born": "FRA",
+   "prizes": [
+    {
+     "prize": "peace",
+     "year": 1926
+    }
+   ]
+  },
+  {
+   "id": "Q7728",
+   "name": "Grazia Deledda",
+   "female": 1,
+   "born": "ITA",
+   "prizes": [
+    {
+     "prize": "literature",
+     "year": 1926
+    }
+   ]
+  },
+  {
+   "id": "Q103955",
+   "name": "Gustav Stresemann",
+   "born": "DEU",
+   "prizes": [
+    {
+     "prize": "peace",
+     "year": 1926
+    }
+   ]
+  },
+  {
+   "id": "Q134085",
+   "name": "Jean-Baptiste Perrin",
+   "born": "FRA",
+   "prizes": [
+    {
+     "prize": "physics",
+     "year": 1926
+    }
+   ]
+  },
+  {
+   "id": "Q216324",
+   "name": "Johannes Fibiger",
+   "born": "DNK",
+   "prizes": [
+    {
+     "prize": "medicine",
+     "year": 1926
+    }
+   ]
+  },
+  {
+   "id": "Q186391",
+   "name": "Theodor Svedberg",
+   "born": "SWE",
+   "prizes": [
+    {
+     "prize": "chemistry",
+     "year": 1926
+    }
+   ]
+  },
+  {
+   "id": "Q127944",
+   "name": "Arthur Holly Compton",
+   "born": "USA",
+   "prizes": [
+    {
+     "prize": "physics",
+     "year": 1927
+    }
+   ]
+  },
+  {
+   "id": "Q162900",
+   "name": "Charles Thomson Rees Wilson",
+   "born": "GBR",
+   "prizes": [
+    {
+     "prize": "physics",
+     "year": 1927
+    }
+   ]
+  },
+  {
+   "id": "Q273607",
+   "name": "Ferdinand Buisson",
+   "born": "FRA",
+   "prizes": [
+    {
+     "prize": "peace",
+     "year": 1927
+    }
+   ]
+  },
+  {
+   "id": "Q76610",
+   "name": "Heinrich Otto Wieland",
+   "born": "DEU",
+   "prizes": [
+    {
+     "prize": "chemistry",
+     "year": 1927
+    }
+   ]
+  },
+  {
+   "id": "Q42156",
+   "name": "Henri Bergson",
+   "born": "FRA",
+   "prizes": [
+    {
+     "prize": "literature",
+     "year": 1927
+    }
+   ]
+  },
+  {
+   "id": "Q78479",
+   "name": "Julius Wagner-Jauregg",
+   "born": "AUT",
+   "prizes": [
+    {
+     "prize": "medicine",
+     "year": 1927
+    }
+   ]
+  },
+  {
+   "id": "Q76696",
+   "name": "Ludwig Quidde",
+   "born": "DEU",
+   "prizes": [
+    {
+     "prize": "peace",
+     "year": 1927
+    }
+   ]
+  },
+  {
+   "id": "Q77142",
+   "name": "Adolf Windaus",
+   "born": "DEU",
+   "prizes": [
+    {
+     "prize": "chemistry",
+     "year": 1928
+    }
+   ]
+  },
+  {
+   "id": "Q233965",
+   "name": "Charles Nicolle",
+   "born": "FRA",
+   "prizes": [
+    {
+     "prize": "medicine",
+     "year": 1928
+    }
+   ]
+  },
+  {
+   "id": "Q169330",
+   "name": "Owen Willans Richardson",
+   "born": "GBR",
+   "prizes": [
+    {
+     "prize": "physics",
+     "year": 1928
+    }
+   ]
+  },
+  {
+   "id": "Q80889",
+   "name": "Sigrid Undset",
+   "female": 1,
+   "born": "DNK",
+   "prizes": [
+    {
+     "prize": "literature",
+     "year": 1928
+    }
+   ]
+  },
+  {
+   "id": "Q189803",
+   "name": "Arthur Harden",
+   "born": "GBR",
+   "prizes": [
+    {
+     "prize": "chemistry",
+     "year": 1929
+    }
+   ]
+  },
+  {
+   "id": "Q107609",
+   "name": "Christiaan Eijkman",
+   "born": "NLD",
+   "prizes": [
+    {
+     "prize": "medicine",
+     "year": 1929
+    }
+   ]
+  },
+  {
+   "id": "Q193009",
+   "name": "Frank B. Kellogg",
+   "born": "USA",
+   "prizes": [
+    {
+     "prize": "peace",
+     "year": 1929
+    }
+   ]
+  },
+  {
+   "id": "Q233976",
+   "name": "Frederick Hopkins",
+   "born": "GBR",
+   "prizes": [
+    {
+     "prize": "medicine",
+     "year": 1929
+    }
+   ]
+  },
+  {
+   "id": "Q76613",
+   "name": "Hans von Euler-Chelpin",
+   "born": "DEU",
+   "prizes": [
+    {
+     "prize": "chemistry",
+     "year": 1929
+    }
+   ]
+  },
+  {
+   "id": "Q83331",
+   "name": "Louis de Broglie",
+   "born": "FRA",
+   "prizes": [
+    {
+     "prize": "physics",
+     "year": 1929
+    }
+   ]
+  },
+  {
+   "id": "Q37030",
+   "name": "Thomas Mann",
+   "born": "DEU",
+   "prizes": [
+    {
+     "prize": "literature",
+     "year": 1929
+    }
+   ]
+  },
+  {
+   "id": "Q60429",
+   "name": "Chandrasekhara Venkata Raman",
+   "born": "IND",
+   "prizes": [
+    {
+     "prize": "physics",
+     "year": 1930
+    }
+   ]
+  },
+  {
+   "id": "Q76604",
+   "name": "Hans Fischer",
+   "born": "DEU",
+   "prizes": [
+    {
+     "prize": "chemistry",
+     "year": 1930
+    }
+   ]
+  },
+  {
+   "id": "Q84405",
+   "name": "Karl Landsteiner",
+   "born": "AUT",
+   "prizes": [
+    {
+     "prize": "medicine",
+     "year": 1930
+    }
+   ]
+  },
+  {
+   "id": "Q159723",
+   "name": "Nathan Söderblom",
+   "born": "SWE",
+   "prizes": [
+    {
+     "prize": "peace",
+     "year": 1930
+    }
+   ]
+  },
+  {
+   "id": "Q123469",
+   "name": "Sinclair Lewis",
+   "born": "USA",
+   "prizes": [
+    {
+     "prize": "literature",
+     "year": 1930
+    }
+   ]
+  },
+  {
+   "id": "Q76606",
+   "name": "Carl Bosch",
+   "born": "DEU",
+   "prizes": [
+    {
+     "prize": "chemistry",
+     "year": 1931
+    }
+   ]
+  },
+  {
+   "id": "Q134641",
+   "name": "Erik Axel Karlfeldt",
+   "born": "SWE",
+   "prizes": [
+    {
+     "prize": "literature",
+     "year": 1931
+    }
+   ]
+  },
+  {
+   "id": "Q76614",
+   "name": "Friedrich Bergius",
+   "born": "POL",
+   "prizes": [
+    {
+     "prize": "chemistry",
+     "year": 1931
+    }
+   ]
+  },
+  {
+   "id": "Q180989",
+   "name": "Jane Addams",
+   "female": 1,
+   "born": "USA",
+   "prizes": [
+    {
+     "prize": "peace",
+     "year": 1931
+    }
+   ]
+  },
+  {
+   "id": "Q271517",
+   "name": "Nicholas Murray Butler",
+   "born": "USA",
+   "prizes": [
+    {
+     "prize": "peace",
+     "year": 1931
+    }
+   ]
+  },
+  {
+   "id": "Q76464",
+   "name": "Otto Heinrich Warburg",
+   "born": "DEU",
+   "prizes": [
+    {
+     "prize": "medicine",
+     "year": 1931
+    }
+   ]
+  },
+  {
+   "id": "Q213504",
+   "name": "Charles Scott Sherrington",
+   "born": "GBR",
+   "prizes": [
+    {
+     "prize": "medicine",
+     "year": 1932
+    }
+   ]
+  },
+  {
+   "id": "Q231292",
+   "name": "Edgar Douglas Adrian",
+   "born": "GBR",
+   "prizes": [
+    {
+     "prize": "medicine",
+     "year": 1932
+    }
+   ]
+  },
+  {
+   "id": "Q184286",
+   "name": "Irving Langmuir",
+   "born": "USA",
+   "prizes": [
+    {
+     "prize": "chemistry",
+     "year": 1932
+    }
+   ]
+  },
+  {
+   "id": "Q82248",
+   "name": "John Galsworthy",
+   "born": "GBR",
+   "prizes": [
+    {
+     "prize": "literature",
+     "year": 1932
+    }
+   ]
+  },
+  {
+   "id": "Q40904",
+   "name": "Werner Heisenberg",
+   "born": "DEU",
+   "prizes": [
+    {
+     "prize": "physics",
+     "year": 1932
+    }
+   ]
+  },
+  {
+   "id": "Q9130",
+   "name": "Erwin Schrödinger",
+   "born": "AUT",
+   "prizes": [
+    {
+     "prize": "physics",
+     "year": 1933
+    }
+   ]
+  },
+  {
+   "id": "Q46602",
+   "name": "Ivan Bunin",
+   "born": "RUS",
+   "prizes": [
+    {
+     "prize": "literature",
+     "year": 1933
+    }
+   ]
+  },
+  {
+   "id": "Q272224",
+   "name": "Norman Angell",
+   "born": "GBR",
+   "prizes": [
+    {
+     "prize": "peace",
+     "year": 1933
+    }
+   ]
+  },
+  {
+   "id": "Q47480",
+   "name": "Paul Dirac",
+   "born": "GBR",
+   "prizes": [
+    {
+     "prize": "physics",
+     "year": 1933
+    }
+   ]
+  },
+  {
+   "id": "Q177681",
+   "name": "Thomas Hunt Morgan",
+   "born": "USA",
+   "prizes": [
+    {
+     "prize": "medicine",
+     "year": 1933
+    }
+   ]
+  },
+  {
+   "id": "Q208665",
+   "name": "Arthur Henderson",
+   "born": "GBR",
+   "prizes": [
+    {
+     "prize": "peace",
+     "year": 1934
+    }
+   ]
+  },
+  {
+   "id": "Q245000",
+   "name": "George Minot",
+   "born": "USA",
+   "prizes": [
+    {
+     "prize": "medicine",
+     "year": 1934
+    }
+   ]
+  },
+  {
+   "id": "Q273238",
+   "name": "George Whipple",
+   "born": "USA",
+   "prizes": [
+    {
+     "prize": "medicine",
+     "year": 1934
+    }
+   ]
+  },
+  {
+   "id": "Q179777",
+   "name": "Harold Urey",
+   "born": "USA",
+   "prizes": [
+    {
+     "prize": "chemistry",
+     "year": 1934
+    }
+   ]
+  },
+  {
+   "id": "Q1403",
+   "name": "Luigi Pirandello",
+   "born": "ITA",
+   "prizes": [
+    {
+     "prize": "literature",
+     "year": 1934
+    }
+   ]
+  },
+  {
+   "id": "Q80323",
+   "name": "William P. Murphy",
+   "born": "USA",
+   "prizes": [
+    {
+     "prize": "medicine",
+     "year": 1934
+    }
+   ]
+  },
+  {
+   "id": "Q76358",
+   "name": "Carl von Ossietzky",
+   "born": "DEU",
+   "prizes": [
+    {
+     "prize": "peace",
+     "year": 1935
+    }
+   ]
+  },
+  {
+   "id": "Q150989",
+   "name": "Frédéric Joliot-Curie",
+   "born": "FRA",
+   "prizes": [
+    {
+     "prize": "chemistry",
+     "year": 1935
+    }
+   ]
+  },
+  {
+   "id": "Q57568",
+   "name": "Hans Spemann",
+   "born": "DEU",
+   "prizes": [
+    {
+     "prize": "medicine",
+     "year": 1935
+    }
+   ]
+  },
+  {
+   "id": "Q7504",
+   "name": "Irène Joliot-Curie",
+   "female": 1,
+   "born": "FRA",
+   "prizes": [
+    {
+     "prize": "chemistry",
+     "year": 1935
+    }
+   ]
+  },
+  {
+   "id": "Q80884",
+   "name": "James Chadwick",
+   "born": "GBR",
+   "prizes": [
+    {
+     "prize": "physics",
+     "year": 1935
+    }
+   ]
+  },
+  {
+   "id": "Q169366",
+   "name": "Carl David Anderson",
+   "born": "USA",
+   "prizes": [
+    {
+     "prize": "physics",
+     "year": 1936
+    }
+   ]
+  },
+  {
+   "id": "Q193672",
+   "name": "Carlos Saavedra Lamas",
+   "born": "ARG",
+   "prizes": [
+    {
+     "prize": "peace",
+     "year": 1936
+    }
+   ]
+  },
+  {
+   "id": "Q93157",
+   "name": "Eugene O'Neill",
+   "born": "USA",
+   "prizes": [
+    {
+     "prize": "literature",
+     "year": 1936
+    }
+   ]
+  },
+  {
+   "id": "Q72194",
+   "name": "Henry Hallett Dale",
+   "born": "GBR",
+   "prizes": [
+    {
+     "prize": "medicine",
+     "year": 1936
+    }
+   ]
+  },
+  {
+   "id": "Q77173",
+   "name": "Otto Loewi",
+   "born": "DEU",
+   "prizes": [
+    {
+     "prize": "medicine",
+     "year": 1936
+    }
+   ]
+  },
+  {
+   "id": "Q103835",
+   "name": "Peter Debye",
+   "born": "NLD",
+   "prizes": [
+    {
+     "prize": "chemistry",
+     "year": 1936
+    }
+   ]
+  },
+  {
+   "id": "Q78520",
+   "name": "Victor Francis Hess",
+   "born": "AUT",
+   "prizes": [
+    {
+     "prize": "physics",
+     "year": 1936
+    }
+   ]
+  },
+  {
+   "id": "Q180468",
+   "name": "Albert Szent-Györgyi",
+   "born": "HUN",
+   "prizes": [
+    {
+     "prize": "medicine",
+     "year": 1937
+    }
+   ]
+  },
+  {
+   "id": "Q133222",
+   "name": "Clinton Davisson",
+   "born": "USA",
+   "prizes": [
+    {
+     "prize": "physics",
+     "year": 1937
+    }
+   ]
+  },
+  {
+   "id": "Q133846",
+   "name": "George Paget Thomson",
+   "born": "GBR",
+   "prizes": [
+    {
+     "prize": "physics",
+     "year": 1937
+    }
+   ]
+  },
+  {
+   "id": "Q204600",
+   "name": "Norman Haworth",
+   "born": "GBR",
+   "prizes": [
+    {
+     "prize": "chemistry",
+     "year": 1937
+    }
+   ]
+  },
+  {
+   "id": "Q73093",
+   "name": "Paul Karrer",
+   "born": "RUS",
+   "prizes": [
+    {
+     "prize": "chemistry",
+     "year": 1937
+    }
+   ]
+  },
+  {
+   "id": "Q12702",
+   "name": "Robert Cecil",
+   "born": "GBR",
+   "prizes": [
+    {
+     "prize": "peace",
+     "year": 1937
+    }
+   ]
+  },
+  {
+   "id": "Q129155",
+   "name": "Roger Martin du Gard",
+   "born": "FRA",
+   "prizes": [
+    {
+     "prize": "literature",
+     "year": 1937
+    }
+   ]
+  },
+  {
+   "id": "Q156482",
+   "name": "Corneille Heymans",
+   "born": "BEL",
+   "prizes": [
+    {
+     "prize": "medicine",
+     "year": 1938
+    }
+   ]
+  },
+  {
+   "id": "Q8753",
+   "name": "Enrico Fermi",
+   "born": "ITA",
+   "prizes": [
+    {
+     "prize": "physics",
+     "year": 1938
+    }
+   ]
+  },
+  {
+   "id": "Q80900",
+   "name": "Pearl S. Buck",
+   "female": 1,
+   "born": "USA",
+   "prizes": [
+    {
+     "prize": "literature",
+     "year": 1938
+    }
+   ]
+  },
+  {
+   "id": "Q78483",
+   "name": "Richard Kuhn",
+   "born": "AUT",
+   "prizes": [
+    {
+     "prize": "chemistry",
+     "year": 1938
+    }
+   ]
+  },
+  {
+   "id": "Q5327",
+   "name": "Adolf Butenandt",
+   "born": "DEU",
+   "prizes": [
+    {
+     "prize": "chemistry",
+     "year": 1939
+    }
+   ]
+  },
+  {
+   "id": "Q169577",
+   "name": "Ernest Lawrence",
+   "born": "USA",
+   "prizes": [
+    {
+     "prize": "physics",
+     "year": 1939
+    }
+   ]
+  },
+  {
+   "id": "Q132723",
+   "name": "Frans Eemil Sillanpää",
+   "born": "FIN",
+   "prizes": [
+    {
+     "prize": "literature",
+     "year": 1939
+    }
+   ]
+  },
+  {
+   "id": "Q57192",
+   "name": "Gerhard Domagk",
+   "born": "POL",
+   "prizes": [
+    {
+     "prize": "medicine",
+     "year": 1939
+    }
+   ]
+  },
+  {
+   "id": "Q122996",
+   "name": "Leopold Ružička",
+   "born": "HRV",
+   "prizes": [
+    {
+     "prize": "chemistry",
+     "year": 1939
+    }
+   ]
+  },
+  {
+   "id": "Q230612",
+   "name": "Edward Adelbert Doisy",
+   "born": "USA",
+   "prizes": [
+    {
+     "prize": "medicine",
+     "year": 1943
+    }
+   ]
+  },
+  {
+   "id": "Q76951",
+   "name": "George de Hevesy",
+   "born": "HUN",
+   "prizes": [
+    {
+     "prize": "chemistry",
+     "year": 1943
+    }
+   ]
+  },
+  {
+   "id": "Q190501",
+   "name": "Henrik Dam",
+   "born": "DNK",
+   "prizes": [
+    {
+     "prize": "medicine",
+     "year": 1943
+    }
+   ]
+  },
+  {
+   "id": "Q57072",
+   "name": "Otto Stern",
+   "born": "POL",
+   "prizes": [
+    {
+     "prize": "physics",
+     "year": 1943
+    }
+   ]
+  },
+  {
+   "id": "Q273201",
+   "name": "Herbert Spencer Gasser",
+   "born": "USA",
+   "prizes": [
+    {
+     "prize": "medicine",
+     "year": 1944
+    }
+   ]
+  },
+  {
+   "id": "Q165969",
+   "name": "Isidor Isaac Rabi",
+   "born": "POL",
+   "prizes": [
+    {
+     "prize": "physics",
+     "year": 1944
+    }
+   ]
+  },
+  {
+   "id": "Q159552",
+   "name": "Johannes V. Jensen",
+   "born": "DNK",
+   "prizes": [
+    {
+     "prize": "literature",
+     "year": 1944
+    }
+   ]
+  },
+  {
+   "id": "Q243532",
+   "name": "Joseph Erlanger",
+   "born": "USA",
+   "prizes": [
+    {
+     "prize": "medicine",
+     "year": 1944
+    }
+   ]
+  },
+  {
+   "id": "Q57065",
+   "name": "Otto Hahn",
+   "born": "DEU",
+   "prizes": [
+    {
+     "prize": "chemistry",
+     "year": 1944
+    }
+   ]
+  },
+  {
+   "id": "Q37064",
+   "name": "Alexander Fleming",
+   "born": "GBR",
+   "prizes": [
+    {
+     "prize": "medicine",
+     "year": 1945
+    }
+   ]
+  },
+  {
+   "id": "Q157239",
+   "name": "Artturi Ilmari Virtanen",
+   "born": "FIN",
+   "prizes": [
+    {
+     "prize": "chemistry",
+     "year": 1945
+    }
+   ]
+  },
+  {
+   "id": "Q202979",
+   "name": "Cordell Hull",
+   "born": "USA",
+   "prizes": [
+    {
+     "prize": "peace",
+     "year": 1945
+    }
+   ]
+  },
+  {
+   "id": "Q58054",
+   "name": "Ernst Chain",
+   "born": "DEU",
+   "prizes": [
+    {
+     "prize": "medicine",
+     "year": 1945
+    }
+   ]
+  },
+  {
+   "id": "Q80871",
+   "name": "Gabriela Mistral",
+   "female": 1,
+   "born": "CHL",
+   "prizes": [
+    {
+     "prize": "literature",
+     "year": 1945
+    }
+   ]
+  },
+  {
+   "id": "Q137106",
+   "name": "Howard Florey",
+   "born": "AUS",
+   "prizes": [
+    {
+     "prize": "medicine",
+     "year": 1945
+    }
+   ]
+  },
+  {
+   "id": "Q65989",
+   "name": "Wolfgang Pauli",
+   "born": "AUT",
+   "prizes": [
+    {
+     "prize": "physics",
+     "year": 1945
+    }
+   ]
+  },
+  {
+   "id": "Q215139",
+   "name": "Emily Greene Balch",
+   "female": 1,
+   "born": "USA",
+   "prizes": [
+    {
+     "prize": "peace",
+     "year": 1946
+    }
+   ]
+  },
+  {
+   "id": "Q25973",
+   "name": "Hermann Hesse",
+   "born": "DEU",
+   "prizes": [
+    {
+     "prize": "literature",
+     "year": 1946
+    }
+   ]
+  },
+  {
+   "id": "Q83598",
+   "name": "Hermann Joseph Muller",
+   "born": "USA",
+   "prizes": [
+    {
+     "prize": "medicine",
+     "year": 1946
+    }
+   ]
+  },
+  {
+   "id": "Q106756",
+   "name": "James Batcheller Sumner",
+   "born": "USA",
+   "prizes": [
+    {
+     "prize": "chemistry",
+     "year": 1946
+    }
+   ]
+  },
+  {
+   "id": "Q106399",
+   "name": "John Howard Northrop",
+   "born": "USA",
+   "prizes": [
+    {
+     "prize": "chemistry",
+     "year": 1946
+    }
+   ]
+  },
+  {
+   "id": "Q159726",
+   "name": "John Mott",
+   "born": "USA",
+   "prizes": [
+    {
+     "prize": "peace",
+     "year": 1946
+    }
+   ]
+  },
+  {
+   "id": "Q172118",
+   "name": "Percy Williams Bridgman",
+   "born": "USA",
+   "prizes": [
+    {
+     "prize": "physics",
+     "year": 1946
+    }
+   ]
+  },
+  {
+   "id": "Q105937",
+   "name": "Wendell Meredith Stanley",
+   "born": "USA",
+   "prizes": [
+    {
+     "prize": "chemistry",
+     "year": 1946
+    }
+   ]
+  },
+  {
+   "id": "Q47484",
+   "name": "André Gide",
+   "born": "FRA",
+   "prizes": [
+    {
+     "prize": "literature",
+     "year": 1947
+    }
+   ]
+  },
+  {
+   "id": "Q237160",
+   "name": "Bernardo Houssay",
+   "born": "ARG",
+   "prizes": [
+    {
+     "prize": "medicine",
+     "year": 1947
+    }
+   ]
+  },
+  {
+   "id": "Q78501",
+   "name": "Carl Ferdinand Cori",
+   "born": "CZE",
+   "prizes": [
+    {
+     "prize": "medicine",
+     "year": 1947
+    }
+   ]
+  },
+  {
+   "id": "Q153194",
+   "name": "Edward Victor Appleton",
+   "born": "GBR",
+   "prizes": [
+    {
+     "prize": "physics",
+     "year": 1947
+    }
+   ]
+  },
+  {
+   "id": "Q204733",
+   "name": "Gerty Cori",
+   "female": 1,
+   "born": "CZE",
+   "prizes": [
+    {
+     "prize": "medicine",
+     "year": 1947
+    }
+   ]
+  },
+  {
+   "id": "Q49351",
+   "name": "Robert Robinson",
+   "born": "GBR",
+   "prizes": [
+    {
+     "prize": "chemistry",
+     "year": 1947
+    }
+   ]
+  },
+  {
+   "id": "Q233026",
+   "name": "Arne Tiselius",
+   "born": "SWE",
+   "prizes": [
+    {
+     "prize": "chemistry",
+     "year": 1948
+    }
+   ]
+  },
+  {
+   "id": "Q184499",
+   "name": "Patrick Blackett",
+   "born": "GBR",
+   "prizes": [
+    {
+     "prize": "physics",
+     "year": 1948
+    }
+   ]
+  },
+  {
+   "id": "Q115475",
+   "name": "Paul Hermann Müller",
+   "born": "CHE",
+   "prizes": [
+    {
+     "prize": "medicine",
+     "year": 1948
+    }
+   ]
+  },
+  {
+   "id": "Q37767",
+   "name": "T. S. Eliot",
+   "born": "USA",
+   "prizes": [
+    {
+     "prize": "literature",
+     "year": 1948
+    }
+   ]
+  },
+  {
+   "id": "Q273219",
+   "name": "António Egas Moniz",
+   "born": "PRT",
+   "prizes": [
+    {
+     "prize": "medicine",
+     "year": 1949
+    }
+   ]
+  },
+  {
+   "id": "Q155777",
+   "name": "Hideki Yukawa",
+   "born": "JPN",
+   "prizes": [
+    {
+     "prize": "physics",
+     "year": 1949
+    }
+   ]
+  },
+  {
+   "id": "Q315143",
+   "name": "John Boyd Orr",
+   "born": "GBR",
+   "prizes": [
+    {
+     "prize": "peace",
+     "year": 1949
+    }
+   ]
+  },
+  {
+   "id": "Q115470",
+   "name": "Walter Rudolf Hess",
+   "born": "CHE",
+   "prizes": [
+    {
+     "prize": "medicine",
+     "year": 1949
+    }
+   ]
+  },
+  {
+   "id": "Q38392",
+   "name": "William Faulkner",
+   "born": "USA",
+   "prizes": [
+    {
+     "prize": "literature",
+     "year": 1949
+    }
+   ]
+  },
+  {
+   "id": "Q110073",
+   "name": "William Giauque",
+   "born": "CAN",
+   "prizes": [
+    {
+     "prize": "chemistry",
+     "year": 1949
+    }
+   ]
+  },
+  {
+   "id": "Q33760",
+   "name": "Bertrand Russell",
+   "born": "GBR",
+   "prizes": [
+    {
+     "prize": "literature",
+     "year": 1950
+    }
+   ]
+  },
+  {
+   "id": "Q178103",
+   "name": "Cecil Frank Powell",
+   "born": "GBR",
+   "prizes": [
+    {
+     "prize": "physics",
+     "year": 1950
+    }
+   ]
+  },
+  {
+   "id": "Q110101",
+   "name": "Edward Calvin Kendall",
+   "born": "USA",
+   "prizes": [
+    {
+     "prize": "medicine",
+     "year": 1950
+    }
+   ]
+  },
+  {
+   "id": "Q76595",
+   "name": "Kurt Alder",
+   "born": "POL",
+   "prizes": [
+    {
+     "prize": "chemistry",
+     "year": 1950
+    }
+   ]
+  },
+  {
+   "id": "Q76616",
+   "name": "Otto Diels",
+   "born": "DEU",
+   "prizes": [
+    {
+     "prize": "chemistry",
+     "year": 1950
+    }
+   ]
+  },
+  {
+   "id": "Q235651",
+   "name": "Philip Showalter Hench",
+   "born": "USA",
+   "prizes": [
+    {
+     "prize": "medicine",
+     "year": 1950
+    }
+   ]
+  },
+  {
+   "id": "Q213500",
+   "name": "Ralph Bunche",
+   "born": "USA",
+   "prizes": [
+    {
+     "prize": "peace",
+     "year": 1950
+    }
+   ]
+  },
+  {
+   "id": "Q115490",
+   "name": "Tadeusz Reichstein",
+   "born": "POL",
+   "prizes": [
+    {
+     "prize": "medicine",
+     "year": 1950
+    }
+   ]
+  },
+  {
+   "id": "Q19009",
+   "name": "Edwin McMillan",
+   "born": "USA",
+   "prizes": [
+    {
+     "prize": "chemistry",
+     "year": 1951
+    }
+   ]
+  },
+  {
+   "id": "Q183631",
+   "name": "Ernest Walton",
+   "born": "IRL",
+   "prizes": [
+    {
+     "prize": "physics",
+     "year": 1951
+    }
+   ]
+  },
+  {
+   "id": "Q48973",
+   "name": "Glenn Theodore Seaborg",
+   "born": "USA",
+   "prizes": [
+    {
+     "prize": "chemistry",
+     "year": 1951
+    }
+   ]
+  },
+  {
+   "id": "Q62897",
+   "name": "John Cockcroft",
+   "born": "GBR",
+   "prizes": [
+    {
+     "prize": "physics",
+     "year": 1951
+    }
+   ]
+  },
+  {
+   "id": "Q155415",
+   "name": "Léon Jouhaux",
+   "born": "FRA",
+   "prizes": [
+    {
+     "prize": "peace",
+     "year": 1951
+    }
+   ]
+  },
+  {
+   "id": "Q46928",
+   "name": "Max Theiler",
+   "born": "ZAF",
+   "prizes": [
+    {
+     "prize": "medicine",
+     "year": 1951
+    }
+   ]
+  },
+  {
+   "id": "Q93137",
+   "name": "Pär Lagerkvist",
+   "born": "SWE",
+   "prizes": [
+    {
+     "prize": "literature",
+     "year": 1951
+    }
+   ]
+  },
+  {
+   "id": "Q49325",
+   "name": "Albert Schweitzer",
+   "born": "FRA",
+   "prizes": [
+    {
+     "prize": "peace",
+     "year": 1952
+    }
+   ]
+  },
+  {
+   "id": "Q48977",
+   "name": "Archer John Porter Martin",
+   "born": "GBR",
+   "prizes": [
+    {
+     "prize": "chemistry",
+     "year": 1952
+    }
+   ]
+  },
+  {
+   "id": "Q183270",
+   "name": "Edward Mills Purcell",
+   "born": "USA",
+   "prizes": [
+    {
+     "prize": "physics",
+     "year": 1952
+    }
+   ]
+  },
+  {
+   "id": "Q123022",
+   "name": "Felix Bloch",
+   "born": "CHE",
+   "prizes": [
+    {
+     "prize": "physics",
+     "year": 1952
+    }
+   ]
+  },
+  {
+   "id": "Q81685",
+   "name": "François Mauriac",
+   "born": "FRA",
+   "prizes": [
+    {
+     "prize": "literature",
+     "year": 1952
+    }
+   ]
+  },
+  {
+   "id": "Q48979",
+   "name": "Richard Laurence Millington Synge",
+   "born": "GBR",
+   "prizes": [
+    {
+     "prize": "chemistry",
+     "year": 1952
+    }
+   ]
+  },
+  {
+   "id": "Q232308",
+   "name": "Selman Abraham Waksman",
+   "born": "UKR",
+   "prizes": [
+    {
+     "prize": "medicine",
+     "year": 1952
+    }
+   ]
+  },
+  {
+   "id": "Q188293",
+   "name": "Frits Zernike",
+   "born": "NLD",
+   "prizes": [
+    {
+     "prize": "physics",
+     "year": 1953
+    }
+   ]
+  },
+  {
+   "id": "Q77104",
+   "name": "Fritz Albert Lipmann",
+   "born": "RUS",
+   "prizes": [
+    {
+     "prize": "medicine",
+     "year": 1953
+    }
+   ]
+  },
+  {
+   "id": "Q151414",
+   "name": "George Marshall",
+   "born": "USA",
+   "prizes": [
+    {
+     "prize": "peace",
+     "year": 1953
+    }
+   ]
+  },
+  {
+   "id": "Q57191",
+   "name": "Hans Krebs",
+   "born": "DEU",
+   "prizes": [
+    {
+     "prize": "medicine",
+     "year": 1953
+    }
+   ]
+  },
+  {
+   "id": "Q48956",
+   "name": "Hermann Staudinger",
+   "born": "DEU",
+   "prizes": [
+    {
+     "prize": "chemistry",
+     "year": 1953
+    }
+   ]
+  },
+  {
+   "id": "Q8016",
+   "name": "Winston Churchill",
+   "born": "GBR",
+   "prizes": [
+    {
+     "prize": "literature",
+     "year": 1953
+    }
+   ]
+  },
+  {
+   "id": "Q23434",
+   "name": "Ernest Hemingway",
+   "born": "USA",
+   "prizes": [
+    {
+     "prize": "literature",
+     "year": 1954
+    }
+   ]
+  },
+  {
+   "id": "Q309885",
+   "name": "Frederick Chapman Robbins",
+   "born": "USA",
+   "prizes": [
+    {
+     "prize": "medicine",
+     "year": 1954
+    }
+   ]
+  },
+  {
+   "id": "Q312961",
+   "name": "John Franklin Enders",
+   "born": "USA",
+   "prizes": [
+    {
+     "prize": "medicine",
+     "year": 1954
+    }
+   ]
+  },
+  {
+   "id": "Q48983",
+   "name": "Linus Pauling",
+   "born": "USA",
+   "prizes": [
+    {
+     "prize": "chemistry",
+     "year": 1954
+    },
+    {
+     "prize": "peace",
+     "year": 1962
+    }
+   ]
+  },
+  {
+   "id": "Q58978",
+   "name": "Max Born",
+   "born": "POL",
+   "prizes": [
+    {
+     "prize": "physics",
+     "year": 1954
+    }
+   ]
+  },
+  {
+   "id": "Q310131",
+   "name": "Thomas Huckle Weller",
+   "born": "USA",
+   "prizes": [
+    {
+     "prize": "medicine",
+     "year": 1954
+    }
+   ]
+  },
+  {
+   "id": "Q76474",
+   "name": "Walther Bothe",
+   "born": "DEU",
+   "prizes": [
+    {
+     "prize": "physics",
+     "year": 1954
+    }
+   ]
+  },
+  {
+   "id": "Q80321",
+   "name": "Halldór Laxness",
+   "born": "ISL",
+   "prizes": [
+    {
+     "prize": "literature",
+     "year": 1955
+    }
+   ]
+  },
+  {
+   "id": "Q156480",
+   "name": "Hugo Theorell",
+   "born": "SWE",
+   "prizes": [
+    {
+     "prize": "medicine",
+     "year": 1955
+    }
+   ]
+  },
+  {
+   "id": "Q184571",
+   "name": "Polykarp Kusch",
+   "born": "DEU",
+   "prizes": [
+    {
+     "prize": "physics",
+     "year": 1955
+    }
+   ]
+  },
+  {
+   "id": "Q33128",
+   "name": "Vincent du Vigneaud",
+   "born": "USA",
+   "prizes": [
+    {
+     "prize": "chemistry",
+     "year": 1955
+    }
+   ]
+  },
+  {
+   "id": "Q186497",
+   "name": "Willis Lamb",
+   "born": "USA",
+   "prizes": [
+    {
+     "prize": "physics",
+     "year": 1955
+    }
+   ]
+  },
+  {
+   "id": "Q271757",
+   "name": "André Frédéric Cournand",
+   "born": "FRA",
+   "prizes": [
+    {
+     "prize": "medicine",
+     "year": 1956
+    }
+   ]
+  },
+  {
+   "id": "Q48986",
+   "name": "Cyril Norman Hinshelwood",
+   "born": "GBR",
+   "prizes": [
+    {
+     "prize": "chemistry",
+     "year": 1956
+    }
+   ]
+  },
+  {
+   "id": "Q312963",
+   "name": "Dickinson W. Richards",
+   "born": "USA",
+   "prizes": [
+    {
+     "prize": "medicine",
+     "year": 1956
+    }
+   ]
+  },
+  {
+   "id": "Q949",
+   "name": "John Bardeen",
+   "born": "USA",
+   "prizes": [
+    {
+     "prize": "physics",
+     "year": 1956
+    },
+    {
+     "prize": "physics",
+     "year": 1972
+    }
+   ]
+  },
+  {
+   "id": "Q131318",
+   "name": "Juan Ramón Jiménez",
+   "born": "ESP",
+   "prizes": [
+    {
+     "prize": "literature",
+     "year": 1956
+    }
+   ]
+  },
+  {
+   "id": "Q48990",
+   "name": "Nikolay Semyonov",
+   "born": "RUS",
+   "prizes": [
+    {
+     "prize": "chemistry",
+     "year": 1956
+    }
+   ]
+  },
+  {
+   "id": "Q184577",
+   "name": "Walter Houser Brattain",
+   "born": "CHN",
+   "prizes": [
+    {
+     "prize": "physics",
+     "year": 1956
+    }
+   ]
+  },
+  {
+   "id": "Q77152",
+   "name": "Werner Forssmann",
+   "born": "DEU",
+   "prizes": [
+    {
+     "prize": "medicine",
+     "year": 1956
+    }
+   ]
+  },
+  {
+   "id": "Q163415",
+   "name": "William Shockley",
+   "born": "GBR",
+   "prizes": [
+    {
+     "prize": "physics",
+     "year": 1956
+    }
+   ]
+  },
+  {
+   "id": "Q34670",
+   "name": "Albert Camus",
+   "born": "DZA",
+   "prizes": [
+    {
+     "prize": "literature",
+     "year": 1957
+    }
+   ]
+  },
+  {
+   "id": "Q157242",
+   "name": "Alexander Todd",
+   "born": "GBR",
+   "prizes": [
+    {
+     "prize": "chemistry",
+     "year": 1957
+    }
+   ]
+  },
+  {
+   "id": "Q181369",
+   "name": "Chen-ning Yang",
+   "born": "CHN",
+   "prizes": [
+    {
+     "prize": "physics",
+     "year": 1957
+    }
+   ]
+  },
+  {
+   "id": "Q115448",
+   "name": "Daniel Bovet",
+   "born": "CHE",
+   "prizes": [
+    {
+     "prize": "medicine",
+     "year": 1957
+    }
+   ]
+  },
+  {
+   "id": "Q128604",
+   "name": "Lester B. Pearson",
+   "born": "CAN",
+   "prizes": [
+    {
+     "prize": "peace",
+     "year": 1957
+    }
+   ]
+  },
+  {
+   "id": "Q183679",
+   "name": "Tsung-Dao Lee",
+   "born": "CHN",
+   "prizes": [
+    {
+     "prize": "physics",
+     "year": 1957
+    }
+   ]
+  },
+  {
+   "id": "Q41223",
+   "name": "Boris Pasternak",
+   "born": "RUS",
+   "prizes": [
+    {
+     "prize": "literature",
+     "year": 1958
+    }
+   ]
+  },
+  {
+   "id": "Q158850",
+   "name": "Dominique Pire",
+   "born": "BEL",
+   "prizes": [
+    {
+     "prize": "peace",
+     "year": 1958
+    }
+   ]
+  },
+  {
+   "id": "Q237499",
+   "name": "Edward Lawrie Tatum",
+   "born": "USA",
+   "prizes": [
+    {
+     "prize": "medicine",
+     "year": 1958
+    }
+   ]
+  },
+  {
+   "id": "Q151564",
+   "name": "Frederick Sanger",
+   "born": "GBR",
+   "prizes": [
+    {
+     "prize": "chemistry",
+     "year": 1958
+    },
+    {
+     "prize": "chemistry",
+     "year": 1980
+    }
+   ]
+  },
+  {
+   "id": "Q238739",
+   "name": "George Wells Beadle",
+   "born": "USA",
+   "prizes": [
+    {
+     "prize": "medicine",
+     "year": 1958
+    }
+   ]
+  },
+  {
+   "id": "Q155759",
+   "name": "Igor Tamm",
+   "born": "RUS",
+   "prizes": [
+    {
+     "prize": "physics",
+     "year": 1958
+    }
+   ]
+  },
+  {
+   "id": "Q192703",
+   "name": "Ilya Frank",
+   "born": "RUS",
+   "prizes": [
+    {
+     "prize": "physics",
+     "year": 1958
+    }
+   ]
+  },
+  {
+   "id": "Q218823",
+   "name": "Joshua Lederberg",
+   "born": "USA",
+   "prizes": [
+    {
+     "prize": "medicine",
+     "year": 1958
+    }
+   ]
+  },
+  {
+   "id": "Q76970",
+   "name": "Pavel Cherenkov",
+   "born": "RUS",
+   "prizes": [
+    {
+     "prize": "physics",
+     "year": 1958
+    }
+   ]
+  },
+  {
+   "id": "Q295678",
+   "name": "Arthur Kornberg",
+   "born": "USA",
+   "prizes": [
+    {
+     "prize": "medicine",
+     "year": 1959
+    }
+   ]
+  },
+  {
+   "id": "Q173028",
+   "name": "Emilio G. Segrè",
+   "born": "ITA",
+   "prizes": [
+    {
+     "prize": "physics",
+     "year": 1959
+    }
+   ]
+  },
+  {
+   "id": "Q157701",
+   "name": "Jaroslav Heyrovský",
+   "born": "CZE",
+   "prizes": [
+    {
+     "prize": "chemistry",
+     "year": 1959
+    }
+   ]
+  },
+  {
+   "id": "Q183655",
+   "name": "Owen Chamberlain",
+   "born": "USA",
+   "prizes": [
+    {
+     "prize": "physics",
+     "year": 1959
+    }
+   ]
+  },
+  {
+   "id": "Q211856",
+   "name": "Philip Noel-Baker, Baron Noel-Baker",
+   "born": "GBR",
+   "prizes": [
+    {
+     "prize": "peace",
+     "year": 1959
+    }
+   ]
+  },
+  {
+   "id": "Q83038",
+   "name": "Salvatore Quasimodo",
+   "born": "ITA",
+   "prizes": [
+    {
+     "prize": "literature",
+     "year": 1959
+    }
+   ]
+  },
+  {
+   "id": "Q233957",
+   "name": "Severo Ochoa",
+   "born": "ESP",
+   "prizes": [
+    {
+     "prize": "medicine",
+     "year": 1959
+    }
+   ]
+  },
+  {
+   "id": "Q212955",
+   "name": "Albert John Mvumbi Luthuli",
+   "born": "ZWE",
+   "prizes": [
+    {
+     "prize": "peace",
+     "year": 1960
+    }
+   ]
+  },
+  {
+   "id": "Q80905",
+   "name": "Donald Arthur Glaser",
+   "born": "USA",
+   "prizes": [
+    {
+     "prize": "physics",
+     "year": 1960
+    }
+   ]
+  },
+  {
+   "id": "Q193550",
+   "name": "Frank Macfarlane Burnet",
+   "born": "AUS",
+   "prizes": [
+    {
+     "prize": "medicine",
+     "year": 1960
+    }
+   ]
+  },
+  {
+   "id": "Q214209",
+   "name": "Peter Medawar",
+   "born": "BRA",
+   "prizes": [
+    {
+     "prize": "medicine",
+     "year": 1960
+    }
+   ]
+  },
+  {
+   "id": "Q132684",
+   "name": "Saint-John Perse",
+   "born": "FRA",
+   "prizes": [
+    {
+     "prize": "literature",
+     "year": 1960
+    }
+   ]
+  },
+  {
+   "id": "Q190486",
+   "name": "Willard Libby",
+   "born": "USA",
+   "prizes": [
+    {
+     "prize": "chemistry",
+     "year": 1960
+    }
+   ]
+  },
+  {
+   "id": "Q1267",
+   "name": "Dag Hammarskjöld",
+   "born": "SWE",
+   "prizes": [
+    {
+     "prize": "peace",
+     "year": 1961
+    }
+   ]
+  },
+  {
+   "id": "Q238716",
+   "name": "Georg von Békésy",
+   "born": "HUN",
+   "prizes": [
+    {
+     "prize": "medicine",
+     "year": 1961
+    }
+   ]
+  },
+  {
+   "id": "Q47561",
+   "name": "Ivo Andrić",
+   "born": "BIH",
+   "prizes": [
+    {
+     "prize": "literature",
+     "year": 1961
+    }
+   ]
+  },
+  {
+   "id": "Q49347",
+   "name": "Melvin Calvin",
+   "born": "USA",
+   "prizes": [
+    {
+     "prize": "chemistry",
+     "year": 1961
+    }
+   ]
+  },
+  {
+   "id": "Q130113",
+   "name": "Robert Hofstadter",
+   "born": "USA",
+   "prizes": [
+    {
+     "prize": "physics",
+     "year": 1961
+    }
+   ]
+  },
+  {
+   "id": "Q44286",
+   "name": "Rudolf Ludwig Mössbauer",
+   "born": "DEU",
+   "prizes": [
+    {
+     "prize": "physics",
+     "year": 1961
+    }
+   ]
+  },
+  {
+   "id": "Q123280",
+   "name": "Francis Crick",
+   "born": "GBR",
+   "prizes": [
+    {
+     "prize": "medicine",
+     "year": 1962
+    }
+   ]
+  },
+  {
+   "id": "Q83333",
+   "name": "James Watson",
+   "born": "USA",
+   "prizes": [
+    {
+     "prize": "medicine",
+     "year": 1962
+    }
+   ]
+  },
+  {
+   "id": "Q232295",
+   "name": "John Kendrew",
+   "born": "GBR",
+   "prizes": [
+    {
+     "prize": "chemistry",
+     "year": 1962
+    }
+   ]
+  },
+  {
+   "id": "Q39212",
+   "name": "John Steinbeck",
+   "born": "USA",
+   "prizes": [
+    {
+     "prize": "literature",
+     "year": 1962
+    }
+   ]
+  },
+  {
+   "id": "Q133267",
+   "name": "Lev Landau",
+   "born": "AZE",
+   "prizes": [
+    {
+     "prize": "physics",
+     "year": 1962
+    }
+   ]
+  },
+  {
+   "id": "Q184659",
+   "name": "Maurice Wilkins",
+   "born": "NZL",
+   "prizes": [
+    {
+     "prize": "medicine",
+     "year": 1962
+    }
+   ]
+  },
+  {
+   "id": "Q78480",
+   "name": "Max Perutz",
+   "born": "AUT",
+   "prizes": [
+    {
+     "prize": "chemistry",
+     "year": 1962
+    }
+   ]
+  },
+  {
+   "id": "Q193650",
+   "name": "Alan Lloyd Hodgkin",
+   "born": "GBR",
+   "prizes": [
+    {
+     "prize": "medicine",
+     "year": 1963
+    }
+   ]
+  },
+  {
+   "id": "Q104607",
+   "name": "Andrew Huxley",
+   "born": "GBR",
+   "prizes": [
+    {
+     "prize": "medicine",
+     "year": 1963
+    }
+   ]
+  },
+  {
+   "id": "Q155790",
+   "name": "Eugene Paul Wigner",
+   "born": "HUN",
+   "prizes": [
+    {
+     "prize": "physics",
+     "year": 1963
+    }
+   ]
+  },
+  {
+   "id": "Q165823",
+   "name": "Giorgos Seferis",
+   "born": "TUR",
+   "prizes": [
+    {
+     "prize": "literature",
+     "year": 1963
+    }
+   ]
+  },
+  {
+   "id": "Q234145",
+   "name": "Giulio Natta",
+   "born": "ITA",
+   "prizes": [
+    {
+     "prize": "chemistry",
+     "year": 1963
+    }
+   ]
+  },
+  {
+   "id": "Q76797",
+   "name": "Johannes Hans Daniel Jensen",
+   "born": "DEU",
+   "prizes": [
+    {
+     "prize": "physics",
+     "year": 1963
+    }
+   ]
+  },
+  {
+   "id": "Q273223",
+   "name": "John Carew Eccles",
+   "born": "AUS",
+   "prizes": [
+    {
+     "prize": "medicine",
+     "year": 1963
+    }
+   ]
+  },
+  {
+   "id": "Q76624",
+   "name": "Karl Ziegler",
+   "born": "DEU",
+   "prizes": [
+    {
+     "prize": "chemistry",
+     "year": 1963
+    }
+   ]
+  },
+  {
+   "id": "Q57100",
+   "name": "Maria Göppert Mayer",
+   "female": 1,
+   "born": "POL",
+   "prizes": [
+    {
+     "prize": "physics",
+     "year": 1963
+    }
+   ]
+  },
+  {
+   "id": "Q83552",
+   "name": "Alexander Prokhorov",
+   "born": "AUS",
+   "prizes": [
+    {
+     "prize": "physics",
+     "year": 1964
+    }
+   ]
+  },
+  {
+   "id": "Q184566",
+   "name": "Charles Hard Townes",
+   "born": "USA",
+   "prizes": [
+    {
+     "prize": "physics",
+     "year": 1964
+    }
+   ]
+  },
+  {
+   "id": "Q7487",
+   "name": "Dorothy Hodgkin",
+   "female": 1,
+   "born": "EGY",
+   "prizes": [
+    {
+     "prize": "chemistry",
+     "year": 1964
+    }
+   ]
+  },
+  {
+   "id": "Q44597",
+   "name": "Feodor Lynen",
+   "born": "DEU",
+   "prizes": [
+    {
+     "prize": "medicine",
+     "year": 1964
+    }
+   ]
+  },
+  {
+   "id": "Q9364",
+   "name": "Jean-Paul Sartre",
+   "born": "FRA",
+   "prizes": [
+    {
+     "prize": "literature",
+     "year": 1964
+    }
+   ]
+  },
+  {
+   "id": "Q35698",
+   "name": "Konrad Emil Bloch",
+   "born": "POL",
+   "prizes": [
+    {
+     "prize": "medicine",
+     "year": 1964
+    }
+   ]
+  },
+  {
+   "id": "Q8027",
+   "name": "Martin Luther King Jr.",
+   "born": "USA",
+   "prizes": [
+    {
+     "prize": "peace",
+     "year": 1964
+    }
+   ]
+  },
+  {
+   "id": "Q83557",
+   "name": "Nikolay Basov",
+   "born": "RUS",
+   "prizes": [
+    {
+     "prize": "physics",
+     "year": 1964
+    }
+   ]
+  },
+  {
+   "id": "Q223309",
+   "name": "André Lwoff",
+   "born": "FRA",
+   "prizes": [
+    {
+     "prize": "medicine",
+     "year": 1965
+    }
+   ]
+  },
+  {
+   "id": "Q218311",
+   "name": "François Jacob",
+   "born": "FRA",
+   "prizes": [
+    {
+     "prize": "medicine",
+     "year": 1965
+    }
+   ]
+  },
+  {
+   "id": "Q231402",
+   "name": "Jacques Monod",
+   "born": "FRA",
+   "prizes": [
+    {
+     "prize": "medicine",
+     "year": 1965
+    }
+   ]
+  },
+  {
+   "id": "Q186465",
+   "name": "Julian Seymour Schwinger",
+   "born": "USA",
+   "prizes": [
+    {
+     "prize": "physics",
+     "year": 1965
+    }
+   ]
+  },
+  {
+   "id": "Q42398",
+   "name": "Mikhail Sholokhov",
+   "born": "RUS",
+   "prizes": [
+    {
+     "prize": "literature",
+     "year": 1965
+    }
+   ]
+  },
+  {
+   "id": "Q39246",
+   "name": "Richard Feynman",
+   "born": "USA",
+   "prizes": [
+    {
+     "prize": "physics",
+     "year": 1965
+    }
+   ]
+  },
+  {
+   "id": "Q232316",
+   "name": "Robert Burns Woodward",
+   "born": "USA",
+   "prizes": [
+    {
+     "prize": "chemistry",
+     "year": 1965
+    }
+   ]
+  },
+  {
+   "id": "Q184563",
+   "name": "Shinichiro Tomonaga",
+   "born": "JPN",
+   "prizes": [
+    {
+     "prize": "physics",
+     "year": 1965
+    }
+   ]
+  },
+  {
+   "id": "Q71023",
+   "name": "Alfred Kastler",
+   "born": "FRA",
+   "prizes": [
+    {
+     "prize": "physics",
+     "year": 1966
+    }
+   ]
+  },
+  {
+   "id": "Q155371",
+   "name": "Charles Brenton Huggins",
+   "born": "CAN",
+   "prizes": [
+    {
+     "prize": "medicine",
+     "year": 1966
+    }
+   ]
+  },
+  {
+   "id": "Q298707",
+   "name": "Francis Peyton Rous",
+   "born": "USA",
+   "prizes": [
+    {
+     "prize": "medicine",
+     "year": 1966
+    }
+   ]
+  },
+  {
+   "id": "Q57074",
+   "name": "Nelly Sachs",
+   "female": 1,
+   "born": "DEU",
+   "prizes": [
+    {
+     "prize": "literature",
+     "year": 1966
+    }
+   ]
+  },
+  {
+   "id": "Q233355",
+   "name": "Robert S. Mulliken",
+   "born": "USA",
+   "prizes": [
+    {
+     "prize": "chemistry",
+     "year": 1966
+    }
+   ]
+  },
+  {
+   "id": "Q133042",
+   "name": "Shmuel Yosef Agnon",
+   "born": "UKR",
+   "prizes": [
+    {
+     "prize": "literature",
+     "year": 1966
+    }
+   ]
+  },
+  {
+   "id": "Q106762",
+   "name": "George Porter",
+   "born": "GBR",
+   "prizes": [
+    {
+     "prize": "chemistry",
+     "year": 1967
+    }
+   ]
+  },
+  {
+   "id": "Q295724",
+   "name": "George Wald",
+   "born": "USA",
+   "prizes": [
+    {
+     "prize": "medicine",
+     "year": 1967
+    }
+   ]
+  },
+  {
+   "id": "Q309879",
+   "name": "Haldan Keffer Hartline",
+   "born": "USA",
+   "prizes": [
+    {
+     "prize": "medicine",
+     "year": 1967
+    }
+   ]
+  },
+  {
+   "id": "Q155794",
+   "name": "Hans Bethe",
+   "born": "FRA",
+   "prizes": [
+    {
+     "prize": "physics",
+     "year": 1967
+    }
+   ]
+  },
+  {
+   "id": "Q76600",
+   "name": "Manfred Eigen",
+   "born": "DEU",
+   "prizes": [
+    {
+     "prize": "chemistry",
+     "year": 1967
+    }
+   ]
+  },
+  {
+   "id": "Q75603",
+   "name": "Miguel Ángel Asturias",
+   "born": "GTM",
+   "prizes": [
+    {
+     "prize": "literature",
+     "year": 1967
+    }
+   ]
+  },
+  {
+   "id": "Q217722",
+   "name": "Ragnar Granit",
+   "born": "FIN",
+   "prizes": [
+    {
+     "prize": "medicine",
+     "year": 1967
+    }
+   ]
+  },
+  {
+   "id": "Q235834",
+   "name": "Ronald George Wreyford Norrish",
+   "born": "GBR",
+   "prizes": [
+    {
+     "prize": "chemistry",
+     "year": 1967
+    }
+   ]
+  },
+  {
+   "id": "Q107462",
+   "name": "Har Gobind Khorana",
+   "born": "PAK",
+   "prizes": [
+    {
+     "prize": "medicine",
+     "year": 1968
+    }
+   ]
+  },
+  {
+   "id": "Q107405",
+   "name": "Lars Onsager",
+   "born": "NOR",
+   "prizes": [
+    {
+     "prize": "chemistry",
+     "year": 1968
+    }
+   ]
+  },
+  {
+   "id": "Q178344",
+   "name": "Luis Walter Alvarez",
+   "born": "USA",
+   "prizes": [
+    {
+     "prize": "physics",
+     "year": 1968
+    }
+   ]
+  },
+  {
+   "id": "Q110060",
+   "name": "Marshall Warren Nirenberg",
+   "born": "USA",
+   "prizes": [
+    {
+     "prize": "medicine",
+     "year": 1968
+    }
+   ]
+  },
+  {
+   "id": "Q232873",
+   "name": "René Cassin",
+   "born": "FRA",
+   "prizes": [
+    {
+     "prize": "peace",
+     "year": 1968
+    }
+   ]
+  },
+  {
+   "id": "Q108891",
+   "name": "Robert W. Holley",
+   "born": "USA",
+   "prizes": [
+    {
+     "prize": "medicine",
+     "year": 1968
+    }
+   ]
+  },
+  {
+   "id": "Q43736",
+   "name": "Yasunari Kawabata",
+   "born": "JPN",
+   "prizes": [
+    {
+     "prize": "literature",
+     "year": 1968
+    }
+   ]
+  },
+  {
+   "id": "Q271703",
+   "name": "Alfred Hershey",
+   "born": "USA",
+   "prizes": [
+    {
+     "prize": "medicine",
+     "year": 1969
+    }
+   ]
+  },
+  {
+   "id": "Q102419",
+   "name": "Derek Barton",
+   "born": "GBR",
+   "prizes": [
+    {
+     "prize": "chemistry",
+     "year": 1969
+    }
+   ]
+  },
+  {
+   "id": "Q183181",
+   "name": "Jan Tinbergen",
+   "born": "NLD",
+   "prizes": [
+    {
+     "prize": "economics",
+     "year": 1969
+    }
+   ]
+  },
+  {
+   "id": "Q76807",
+   "name": "Max Delbrück",
+   "born": "DEU",
+   "prizes": [
+    {
+     "prize": "medicine",
+     "year": 1969
+    }
+   ]
+  },
+  {
+   "id": "Q172840",
+   "name": "Murray Gell-Mann",
+   "born": "USA",
+   "prizes": [
+    {
+     "prize": "physics",
+     "year": 1969
+    }
+   ]
+  },
+  {
+   "id": "Q157212",
+   "name": "Odd Hassel",
+   "born": "NOR",
+   "prizes": [
+    {
+     "prize": "chemistry",
+     "year": 1969
+    }
+   ]
+  },
+  {
+   "id": "Q187988",
+   "name": "Ragnar Frisch",
+   "born": "NOR",
+   "prizes": [
+    {
+     "prize": "economics",
+     "year": 1969
+    }
+   ]
+  },
+  {
+   "id": "Q205667",
+   "name": "Salvador Luria",
+   "born": "ITA",
+   "prizes": [
+    {
+     "prize": "medicine",
+     "year": 1969
+    }
+   ]
+  },
+  {
+   "id": "Q37327",
+   "name": "Samuel Beckett",
+   "born": "IRL",
+   "prizes": [
+    {
+     "prize": "literature",
+     "year": 1969
+    }
+   ]
+  },
+  {
+   "id": "Q34474",
+   "name": "Aleksandr Solzhenitsyn",
+   "born": "RUS",
+   "prizes": [
+    {
+     "prize": "literature",
+     "year": 1970
+    }
+   ]
+  },
+  {
+   "id": "Q4517",
+   "name": "Bernard Katz",
+   "born": "DEU",
+   "prizes": [
+    {
+     "prize": "medicine",
+     "year": 1970
+    }
+   ]
+  },
+  {
+   "id": "Q54945",
+   "name": "Hannes Alfvén",
+   "born": "SWE",
+   "prizes": [
+    {
+     "prize": "physics",
+     "year": 1970
+    }
+   ]
+  },
+  {
+   "id": "Q110106",
+   "name": "Julius Axelrod",
+   "born": "USA",
+   "prizes": [
+    {
+     "prize": "medicine",
+     "year": 1970
+    }
+   ]
+  },
+  {
+   "id": "Q155781",
+   "name": "Louis Néel",
+   "born": "FRA",
+   "prizes": [
+    {
+     "prize": "physics",
+     "year": 1970
+    }
+   ]
+  },
+  {
+   "id": "Q233985",
+   "name": "Luis Federico Leloir",
+   "born": "FRA",
+   "prizes": [
+    {
+     "prize": "chemistry",
+     "year": 1970
+    }
+   ]
+  },
+  {
+   "id": "Q154824",
+   "name": "Norman Borlaug",
+   "born": "USA",
+   "prizes": [
+    {
+     "prize": "peace",
+     "year": 1970
+    }
+   ]
+  },
+  {
+   "id": "Q102454",
+   "name": "Paul Samuelson",
+   "born": "USA",
+   "prizes": [
+    {
+     "prize": "economics",
+     "year": 1970
+    }
+   ]
+  },
+  {
+   "id": "Q237142",
+   "name": "Ulf von Euler",
+   "born": "SWE",
+   "prizes": [
+    {
+     "prize": "medicine",
+     "year": 1970
+    }
+   ]
+  },
+  {
+   "id": "Q155786",
+   "name": "Dennis Gabor",
+   "born": "HUN",
+   "prizes": [
+    {
+     "prize": "physics",
+     "year": 1971
+    }
+   ]
+  },
+  {
+   "id": "Q68118",
+   "name": "Earl Wilbur Sutherland, Jr.",
+   "born": "USA",
+   "prizes": [
+    {
+     "prize": "medicine",
+     "year": 1971
+    }
+   ]
+  },
+  {
+   "id": "Q76602",
+   "name": "Gerhard Herzberg",
+   "born": "DEU",
+   "prizes": [
+    {
+     "prize": "chemistry",
+     "year": 1971
+    }
+   ]
+  },
+  {
+   "id": "Q34189",
+   "name": "Pablo Neruda",
+   "born": "CHL",
+   "prizes": [
+    {
+     "prize": "literature",
+     "year": 1971
+    }
+   ]
+  },
+  {
+   "id": "Q192577",
+   "name": "Simon Kuznets",
+   "born": "BLR",
+   "prizes": [
+    {
+     "prize": "economics",
+     "year": 1971
+    }
+   ]
+  },
+  {
+   "id": "Q2514",
+   "name": "Willy Brandt",
+   "born": "DEU",
+   "prizes": [
+    {
+     "prize": "peace",
+     "year": 1971
+    }
+   ]
+  },
+  {
+   "id": "Q102278",
+   "name": "Christian B. Anfinsen",
+   "born": "USA",
+   "prizes": [
+    {
+     "prize": "chemistry",
+     "year": 1972
+    }
+   ]
+  },
+  {
+   "id": "Q271766",
+   "name": "Gerald Edelman",
+   "born": "USA",
+   "prizes": [
+    {
+     "prize": "medicine",
+     "year": 1972
+    }
+   ]
+  },
+  {
+   "id": "Q42747",
+   "name": "Heinrich Böll",
+   "born": "DEU",
+   "prizes": [
+    {
+     "prize": "literature",
+     "year": 1972
+    }
+   ]
+  },
+  {
+   "id": "Q184862",
+   "name": "John Richard Hicks",
+   "born": "GBR",
+   "prizes": [
+    {
+     "prize": "economics",
+     "year": 1972
+    }
+   ]
+  },
+  {
+   "id": "Q153201",
+   "name": "John Robert Schrieffer",
+   "born": "USA",
+   "prizes": [
+    {
+     "prize": "physics",
+     "year": 1972
+    }
+   ]
+  },
+  {
+   "id": "Q192592",
+   "name": "Kenneth Arrow",
+   "born": "USA",
+   "prizes": [
+    {
+     "prize": "economics",
+     "year": 1972
+    }
+   ]
+  },
+  {
+   "id": "Q82563",
+   "name": "Leon Cooper",
+   "born": "USA",
+   "prizes": [
+    {
+     "prize": "physics",
+     "year": 1972
+    }
+   ]
+  },
+  {
+   "id": "Q295700",
+   "name": "Rodney Robert Porter",
+   "born": "GBR",
+   "prizes": [
+    {
+     "prize": "medicine",
+     "year": 1972
+    }
+   ]
+  },
+  {
+   "id": "Q110952",
+   "name": "Stanford Moore",
+   "born": "USA",
+   "prizes": [
+    {
+     "prize": "chemistry",
+     "year": 1972
+    }
+   ]
+  },
+  {
+   "id": "Q156492",
+   "name": "William Howard Stein",
+   "born": "USA",
+   "prizes": [
+    {
+     "prize": "chemistry",
+     "year": 1972
+    }
+   ]
+  },
+  {
+   "id": "Q181363",
+   "name": "Brian David Josephson",
+   "born": "GBR",
+   "prizes": [
+    {
+     "prize": "physics",
+     "year": 1973
+    }
+   ]
+  },
+  {
+   "id": "Q44594",
+   "name": "Ernst Otto Fischer",
+   "born": "DEU",
+   "prizes": [
+    {
+     "prize": "chemistry",
+     "year": 1973
+    }
+   ]
+  },
+  {
+   "id": "Q274128",
+   "name": "Geoffrey Wilkinson",
+   "born": "GBR",
+   "prizes": [
+    {
+     "prize": "chemistry",
+     "year": 1973
+    }
+   ]
+  },
+  {
+   "id": "Q66107",
+   "name": "Henry Kissinger",
+   "born": "DEU",
+   "prizes": [
+    {
+     "prize": "peace",
+     "year": 1973
+    }
+   ]
+  },
+  {
+   "id": "Q192688",
+   "name": "Ivar Giæver",
+   "born": "NOR",
+   "prizes": [
+    {
+     "prize": "physics",
+     "year": 1973
+    }
+   ]
+  },
+  {
+   "id": "Q60060",
+   "name": "Karl von Frisch",
+   "born": "AUT",
+   "prizes": [
+    {
+     "prize": "medicine",
+     "year": 1973
+    }
+   ]
+  },
+  {
+   "id": "Q78496",
+   "name": "Konrad Lorenz",
+   "born": "AUT",
+   "prizes": [
+    {
+     "prize": "medicine",
+     "year": 1973
+    }
+   ]
+  },
+  {
+   "id": "Q233969",
+   "name": "Le Duc Tho",
+   "born": "VNM",
+   "prizes": [
+    {
+     "prize": "peace",
+     "year": 1973
+    }
+   ]
+  },
+  {
+   "id": "Q179852",
+   "name": "Leo Esaki",
+   "born": "JPN",
+   "prizes": [
+    {
+     "prize": "physics",
+     "year": 1973
+    }
+   ]
+  },
+  {
+   "id": "Q153890",
+   "name": "Nikolaas Tinbergen",
+   "born": "NLD",
+   "prizes": [
+    {
+     "prize": "medicine",
+     "year": 1973
+    }
+   ]
+  },
+  {
+   "id": "Q129187",
+   "name": "Patrick White",
+   "born": "GBR",
+   "prizes": [
+    {
+     "prize": "literature",
+     "year": 1973
+    }
+   ]
+  },
+  {
+   "id": "Q44061",
+   "name": "Wassily Leontief",
+   "born": "DEU",
+   "prizes": [
+    {
+     "prize": "economics",
+     "year": 1973
+    }
+   ]
+  },
+  {
+   "id": "Q233943",
+   "name": "Albert Claude",
+   "born": "BEL",
+   "prizes": [
+    {
+     "prize": "medicine",
+     "year": 1974
+    }
+   ]
+  },
+  {
+   "id": "Q189990",
+   "name": "Antony Hewish",
+   "born": "GBR",
+   "prizes": [
+    {
+     "prize": "physics",
+     "year": 1974
+    }
+   ]
+  },
+  {
+   "id": "Q234590",
+   "name": "Christian de Duve",
+   "born": "GBR",
+   "prizes": [
+    {
+     "prize": "medicine",
+     "year": 1974
+    }
+   ]
+  },
+  {
+   "id": "Q179871",
+   "name": "Eisaku Satō",
+   "born": "JPN",
+   "prizes": [
+    {
+     "prize": "peace",
+     "year": 1974
+    }
+   ]
+  },
+  {
+   "id": "Q131326",
+   "name": "Eyvind Johnson",
+   "born": "SWE",
+   "prizes": [
+    {
+     "prize": "literature",
+     "year": 1974
+    }
+   ]
+  },
+  {
+   "id": "Q1325",
+   "name": "Friedrich Hayek",
+   "born": "AUT",
+   "prizes": [
+    {
+     "prize": "economics",
+     "year": 1974
+    }
+   ]
+  },
+  {
+   "id": "Q219718",
+   "name": "George Emil Palade",
+   "born": "ROU",
+   "prizes": [
+    {
+     "prize": "medicine",
+     "year": 1974
+    }
+   ]
+  },
+  {
+   "id": "Q152452",
+   "name": "Gunnar Myrdal",
+   "born": "SWE",
+   "prizes": [
+    {
+     "prize": "economics",
+     "year": 1974
+    }
+   ]
+  },
+  {
+   "id": "Q132695",
+   "name": "Harry Martinson",
+   "born": "SWE",
+   "prizes": [
+    {
+     "prize": "literature",
+     "year": 1974
+    }
+   ]
+  },
+  {
+   "id": "Q190766",
+   "name": "Martin Ryle",
+   "born": "GBR",
+   "prizes": [
+    {
+     "prize": "physics",
+     "year": 1974
+    }
+   ]
+  },
+  {
+   "id": "Q176351",
+   "name": "Paul Flory",
+   "born": "USA",
+   "prizes": [
+    {
+     "prize": "chemistry",
+     "year": 1974
+    }
+   ]
+  },
+  {
+   "id": "Q244395",
+   "name": "Seán MacBride",
+   "born": "FRA",
+   "prizes": [
+    {
+     "prize": "peace",
+     "year": 1974
+    }
+   ]
+  },
+  {
+   "id": "Q103854",
+   "name": "Aage Bohr",
+   "born": "DNK",
+   "prizes": [
+    {
+     "prize": "physics",
+     "year": 1975
+    }
+   ]
+  },
+  {
+   "id": "Q997",
+   "name": "Andrei Sakharov",
+   "born": "RUS",
+   "prizes": [
+    {
+     "prize": "peace",
+     "year": 1975
+    }
+   ]
+  },
+  {
+   "id": "Q107423",
+   "name": "Ben Roy Mottelson",
+   "born": "USA",
+   "prizes": [
+    {
+     "prize": "physics",
+     "year": 1975
+    }
+   ]
+  },
+  {
+   "id": "Q234949",
+   "name": "David Baltimore",
+   "born": "USA",
+   "prizes": [
+    {
+     "prize": "medicine",
+     "year": 1975
+    }
+   ]
+  },
+  {
+   "id": "Q83174",
+   "name": "Eugenio Montale",
+   "born": "ITA",
+   "prizes": [
+    {
+     "prize": "literature",
+     "year": 1975
+    }
+   ]
+  },
+  {
+   "id": "Q243536",
+   "name": "Howard Temin",
+   "born": "USA",
+   "prizes": [
+    {
+     "prize": "medicine",
+     "year": 1975
+    }
+   ]
+  },
+  {
+   "id": "Q190745",
+   "name": "James Rainwater",
+   "born": "USA",
+   "prizes": [
+    {
+     "prize": "physics",
+     "year": 1975
+    }
+   ]
+  },
+  {
+   "id": "Q135154",
+   "name": "John Cornforth",
+   "born": "AUS",
+   "prizes": [
+    {
+     "prize": "chemistry",
+     "year": 1975
+    }
+   ]
+  },
+  {
+   "id": "Q107441",
+   "name": "Leonid Kantorovich",
+   "born": "RUS",
+   "prizes": [
+    {
+     "prize": "economics",
+     "year": 1975
+    }
+   ]
+  },
+  {
+   "id": "Q109553",
+   "name": "Renato Dulbecco",
+   "born": "ITA",
+   "prizes": [
+    {
+     "prize": "medicine",
+     "year": 1975
+    }
+   ]
+  },
+  {
+   "id": "Q110968",
+   "name": "Tjalling Koopmans",
+   "born": "NLD",
+   "prizes": [
+    {
+     "prize": "economics",
+     "year": 1975
+    }
+   ]
+  },
+  {
+   "id": "Q83501",
+   "name": "Vladimir Prelog",
+   "born": "BIH",
+   "prizes": [
+    {
+     "prize": "chemistry",
+     "year": 1975
+    }
+   ]
+  },
+  {
+   "id": "Q105830",
+   "name": "Baruch Samuel Blumberg",
+   "born": "USA",
+   "prizes": [
+    {
+     "prize": "medicine",
+     "year": 1976
+    }
+   ]
+  },
+  {
+   "id": "Q157690",
+   "name": "Betty Williams",
+   "female": 1,
+   "born": "GBR",
+   "prizes": [
+    {
+     "prize": "peace",
+     "year": 1976
+    }
+   ]
+  },
+  {
+   "id": "Q192106",
+   "name": "Burton Richter",
+   "born": "USA",
+   "prizes": [
+    {
+     "prize": "physics",
+     "year": 1976
+    }
+   ]
+  },
+  {
+   "id": "Q108576",
+   "name": "Daniel Carleton Gajdusek",
+   "born": "USA",
+   "prizes": [
+    {
+     "prize": "medicine",
+     "year": 1976
+    }
+   ]
+  },
+  {
+   "id": "Q157655",
+   "name": "Mairead Maguire",
+   "female": 1,
+   "born": "GBR",
+   "prizes": [
+    {
+     "prize": "peace",
+     "year": 1976
+    }
+   ]
+  },
+  {
+   "id": "Q47426",
+   "name": "Milton Friedman",
+   "born": "USA",
+   "prizes": [
+    {
+     "prize": "economics",
+     "year": 1976
+    }
+   ]
+  },
+  {
+   "id": "Q192715",
+   "name": "Samuel C. C. Ting",
+   "born": "USA",
+   "prizes": [
+    {
+     "prize": "physics",
+     "year": 1976
+    }
+   ]
+  },
+  {
+   "id": "Q83059",
+   "name": "Saul Bellow",
+   "born": "CAN",
+   "prizes": [
+    {
+     "prize": "literature",
+     "year": 1976
+    }
+   ]
+  },
+  {
+   "id": "Q110935",
+   "name": "William Lipscomb",
+   "born": "USA",
+   "prizes": [
+    {
+     "prize": "chemistry",
+     "year": 1976
+    }
+   ]
+  },
+  {
+   "id": "Q141147",
+   "name": "Andrew Schally",
+   "born": "LTU",
+   "prizes": [
+    {
+     "prize": "medicine",
+     "year": 1977
+    }
+   ]
+  },
+  {
+   "id": "Q179493",
+   "name": "Bertil Ohlin",
+   "born": "SWE",
+   "prizes": [
+    {
+     "prize": "economics",
+     "year": 1977
+    }
+   ]
+  },
+  {
+   "id": "Q183509",
+   "name": "Ilya Prigogine",
+   "born": "RUS",
+   "prizes": [
+    {
+     "prize": "chemistry",
+     "year": 1977
+    }
+   ]
+  },
+  {
+   "id": "Q235843",
+   "name": "James Meade",
+   "born": "GBR",
+   "prizes": [
+    {
+     "prize": "economics",
+     "year": 1977
+    }
+   ]
+  },
+  {
+   "id": "Q193655",
+   "name": "John Hasbrouck Van Vleck",
+   "born": "USA",
+   "prizes": [
+    {
+     "prize": "physics",
+     "year": 1977
+    }
+   ]
+  },
+  {
+   "id": "Q189485",
+   "name": "Nevill Francis Mott",
+   "born": "GBR",
+   "prizes": [
+    {
+     "prize": "physics",
+     "year": 1977
+    }
+   ]
+  },
+  {
+   "id": "Q190770",
+   "name": "Philip W. Anderson",
+   "born": "USA",
+   "prizes": [
+    {
+     "prize": "physics",
+     "year": 1977
+    }
+   ]
+  },
+  {
+   "id": "Q242169",
+   "name": "Roger Guillemin",
+   "born": "FRA",
+   "prizes": [
+    {
+     "prize": "medicine",
+     "year": 1977
+    }
+   ]
+  },
+  {
+   "id": "Q107402",
+   "name": "Rosalyn Sussman Yalow",
+   "female": 1,
+   "born": "USA",
+   "prizes": [
+    {
+     "prize": "medicine",
+     "year": 1977
+    }
+   ]
+  },
+  {
+   "id": "Q134644",
+   "name": "Vicente Aleixandre",
+   "born": "ESP",
+   "prizes": [
+    {
+     "prize": "literature",
+     "year": 1977
+    }
+   ]
+  },
+  {
+   "id": "Q42013",
+   "name": "Anwar Sadat",
+   "born": "EGY",
+   "prizes": [
+    {
+     "prize": "peace",
+     "year": 1978
+    }
+   ]
+  },
+  {
+   "id": "Q172877",
+   "name": "Arno Allan Penzias",
+   "born": "DEU",
+   "prizes": [
+    {
+     "prize": "physics",
+     "year": 1978
+    }
+   ]
+  },
+  {
+   "id": "Q295706",
+   "name": "Daniel Nathans",
+   "born": "USA",
+   "prizes": [
+    {
+     "prize": "medicine",
+     "year": 1978
+    }
+   ]
+  },
+  {
+   "id": "Q108896",
+   "name": "Hamilton Smith",
+   "born": "USA",
+   "prizes": [
+    {
+     "prize": "medicine",
+     "year": 1978
+    }
+   ]
+  },
+  {
+   "id": "Q181529",
+   "name": "Herbert Simon",
+   "born": "USA",
+   "prizes": [
+    {
+     "prize": "economics",
+     "year": 1978
+    }
+   ]
+  },
+  {
+   "id": "Q75612",
+   "name": "Isaac Bashevis Singer",
+   "born": "POL",
+   "prizes": [
+    {
+     "prize": "literature",
+     "year": 1978
+    }
+   ]
+  },
+  {
+   "id": "Q130873",
+   "name": "Menachem Begin",
+   "born": "BLR",
+   "prizes": [
+    {
+     "prize": "peace",
+     "year": 1978
+    }
+   ]
+  },
+  {
+   "id": "Q207992",
+   "name": "Peter D. Mitchell",
+   "born": "GBR",
+   "prizes": [
+    {
+     "prize": "chemistry",
+     "year": 1978
+    }
+   ]
+  },
+  {
+   "id": "Q172844",
+   "name": "Pyotr Kapitsa",
+   "born": "RUS",
+   "prizes": [
+    {
+     "prize": "physics",
+     "year": 1978
+    }
+   ]
+  },
+  {
+   "id": "Q171034",
+   "name": "Robert Wilson",
+   "born": "USA",
+   "prizes": [
+    {
+     "prize": "physics",
+     "year": 1978
+    }
+   ]
+  },
+  {
+   "id": "Q115495",
+   "name": "Werner Arber",
+   "born": "CHE",
+   "prizes": [
+    {
+     "prize": "medicine",
+     "year": 1978
+    }
+   ]
+  },
+  {
+   "id": "Q28189",
+   "name": "Abdus Salam",
+   "born": "PAK",
+   "prizes": [
+    {
+     "prize": "physics",
+     "year": 1979
+    }
+   ]
+  },
+  {
+   "id": "Q223542",
+   "name": "Allan McLeod Cormack",
+   "born": "ZAF",
+   "prizes": [
+    {
+     "prize": "medicine",
+     "year": 1979
+    }
+   ]
+  },
+  {
+   "id": "Q272519",
+   "name": "Arthur Lewis",
+   "born": "LCA",
+   "prizes": [
+    {
+     "prize": "economics",
+     "year": 1979
+    }
+   ]
+  },
+  {
+   "id": "Q77171",
+   "name": "Georg Wittig",
+   "born": "DEU",
+   "prizes": [
+    {
+     "prize": "chemistry",
+     "year": 1979
+    }
+   ]
+  },
+  {
+   "id": "Q273769",
+   "name": "Godfrey Hounsfield",
+   "born": "GBR",
+   "prizes": [
+    {
+     "prize": "medicine",
+     "year": 1979
+    }
+   ]
+  },
+  {
+   "id": "Q102406",
+   "name": "Herbert C. Brown",
+   "born": "GBR",
+   "prizes": [
+    {
+     "prize": "chemistry",
+     "year": 1979
+    }
+   ]
+  },
+  {
+   "id": "Q30547",
+   "name": "Mother Teresa",
+   "female": 1,
+   "born": "MKD",
+   "prizes": [
+    {
+     "prize": "peace",
+     "year": 1979
+    }
+   ]
+  },
+  {
+   "id": "Q160478",
+   "name": "Odysseas Elytis",
+   "born": "GRC",
+   "prizes": [
+    {
+     "prize": "literature",
+     "year": 1979
+    }
+   ]
+  },
+  {
+   "id": "Q107420",
+   "name": "Sheldon Glashow",
+   "born": "USA",
+   "prizes": [
+    {
+     "prize": "physics",
+     "year": 1979
+    }
+   ]
+  },
+  {
+   "id": "Q179282",
+   "name": "Steven Weinberg",
+   "born": "USA",
+   "prizes": [
+    {
+     "prize": "physics",
+     "year": 1979
+    }
+   ]
+  },
+  {
+   "id": "Q233947",
+   "name": "Theodore Schultz",
+   "born": "USA",
+   "prizes": [
+    {
+     "prize": "economics",
+     "year": 1979
+    }
+   ]
+  },
+  {
+   "id": "Q206505",
+   "name": "Adolfo Pérez Esquivel",
+   "born": "ARG",
+   "prizes": [
+    {
+     "prize": "peace",
+     "year": 1980
+    }
+   ]
+  },
+  {
+   "id": "Q234701",
+   "name": "Baruj Benacerraf",
+   "born": "VEN",
+   "prizes": [
+    {
+     "prize": "medicine",
+     "year": 1980
+    }
+   ]
+  },
+  {
+   "id": "Q45970",
+   "name": "Czesław Miłosz",
+   "born": "LTU",
+   "prizes": [
+    {
+     "prize": "literature",
+     "year": 1980
+    }
+   ]
+  },
+  {
+   "id": "Q295666",
+   "name": "George Davis Snell",
+   "born": "USA",
+   "prizes": [
+    {
+     "prize": "medicine",
+     "year": 1980
+    }
+   ]
+  },
+  {
+   "id": "Q193496",
+   "name": "James Cronin",
+   "born": "USA",
+   "prizes": [
+    {
+     "prize": "physics",
+     "year": 1980
+    }
+   ]
+  },
+  {
+   "id": "Q152760",
+   "name": "Jean Dausset",
+   "born": "FRA",
+   "prizes": [
+    {
+     "prize": "medicine",
+     "year": 1980
+    }
+   ]
+  },
+  {
+   "id": "Q295761",
+   "name": "Lawrence Klein",
+   "born": "USA",
+   "prizes": [
+    {
+     "prize": "economics",
+     "year": 1980
+    }
+   ]
+  },
+  {
+   "id": "Q102379",
+   "name": "Paul Berg",
+   "born": "USA",
+   "prizes": [
+    {
+     "prize": "chemistry",
+     "year": 1980
+    }
+   ]
+  },
+  {
+   "id": "Q206499",
+   "name": "Val Logsdon Fitch",
+   "born": "USA",
+   "prizes": [
+    {
+     "prize": "physics",
+     "year": 1980
+    }
+   ]
+  },
+  {
+   "id": "Q217486",
+   "name": "Walter Gilbert",
+   "born": "USA",
+   "prizes": [
+    {
+     "prize": "chemistry",
+     "year": 1980
+    }
+   ]
+  },
+  {
+   "id": "Q190503",
+   "name": "Arthur Leonard Schawlow",
+   "born": "USA",
+   "prizes": [
+    {
+     "prize": "physics",
+     "year": 1981
+    }
+   ]
+  },
+  {
+   "id": "Q295644",
+   "name": "David H. Hubel",
+   "born": "CAN",
+   "prizes": [
+    {
+     "prize": "medicine",
+     "year": 1981
+    }
+   ]
+  },
+  {
+   "id": "Q80064",
+   "name": "Elias Canetti",
+   "born": "BGR",
+   "prizes": [
+    {
+     "prize": "literature",
+     "year": 1981
+    }
+   ]
+  },
+  {
+   "id": "Q211776",
+   "name": "James Tobin",
+   "born": "USA",
+   "prizes": [
+    {
+     "prize": "economics",
+     "year": 1981
+    }
+   ]
+  },
+  {
+   "id": "Q192712",
+   "name": "Kai Siegbahn",
+   "born": "SWE",
+   "prizes": [
+    {
+     "prize": "physics",
+     "year": 1981
+    }
+   ]
+  },
+  {
+   "id": "Q217734",
+   "name": "Kenichi Fukui",
+   "born": "JPN",
+   "prizes": [
+    {
+     "prize": "chemistry",
+     "year": 1981
+    }
+   ]
+  },
+  {
+   "id": "Q189987",
+   "name": "Nicolaas Bloembergen",
+   "born": "NLD",
+   "prizes": [
+    {
+     "prize": "physics",
+     "year": 1981
+    }
+   ]
+  },
+  {
+   "id": "Q273279",
+   "name": "Roald Hoffmann",
+   "born": "UKR",
+   "prizes": [
+    {
+     "prize": "chemistry",
+     "year": 1981
+    }
+   ]
+  },
+  {
+   "id": "Q232305",
+   "name": "Roger Sperry",
+   "born": "USA",
+   "prizes": [
+    {
+     "prize": "medicine",
+     "year": 1981
+    }
+   ]
+  },
+  {
+   "id": "Q271421",
+   "name": "Torsten Nils Wiesel",
+   "born": "SWE",
+   "prizes": [
+    {
+     "prize": "medicine",
+     "year": 1981
+    }
+   ]
+  },
+  {
+   "id": "Q190626",
+   "name": "Aaron Klug",
+   "born": "LTU",
+   "prizes": [
+    {
+     "prize": "chemistry",
+     "year": 1982
+    }
+   ]
+  },
+  {
+   "id": "Q203843",
+   "name": "Alfonso García Robles",
+   "born": "MEX",
+   "prizes": [
+    {
+     "prize": "peace",
+     "year": 1982
+    }
+   ]
+  },
+  {
+   "id": "Q152437",
+   "name": "Alva Myrdal",
+   "female": 1,
+   "born": "SWE",
+   "prizes": [
+    {
+     "prize": "peace",
+     "year": 1982
+    }
+   ]
+  },
+  {
+   "id": "Q295768",
+   "name": "Bengt I. Samuelsson",
+   "born": "SWE",
+   "prizes": [
+    {
+     "prize": "medicine",
+     "year": 1982
+    }
+   ]
+  },
+  {
+   "id": "Q5878",
+   "name": "Gabriel García Márquez",
+   "born": "COL",
+   "prizes": [
+    {
+     "prize": "literature",
+     "year": 1982
+    }
+   ]
+  },
+  {
+   "id": "Q243534",
+   "name": "George Stigler",
+   "born": "USA",
+   "prizes": [
+    {
+     "prize": "economics",
+     "year": 1982
+    }
+   ]
+  },
+  {
+   "id": "Q309971",
+   "name": "John Vane",
+   "born": "GBR",
+   "prizes": [
+    {
+     "prize": "medicine",
+     "year": 1982
+    }
+   ]
+  },
+  {
+   "id": "Q193503",
+   "name": "Kenneth G. Wilson",
+   "born": "USA",
+   "prizes": [
+    {
+     "prize": "physics",
+     "year": 1982
+    }
+   ]
+  },
+  {
+   "id": "Q295696",
+   "name": "Sune Bergström",
+   "born": "SWE",
+   "prizes": [
+    {
+     "prize": "medicine",
+     "year": 1982
+    }
+   ]
+  },
+  {
+   "id": "Q199654",
+   "name": "Barbara McClintock",
+   "female": 1,
+   "born": "USA",
+   "prizes": [
+    {
+     "prize": "medicine",
+     "year": 1983
+    }
+   ]
+  },
+  {
+   "id": "Q210960",
+   "name": "Gérard Debreu",
+   "born": "FRA",
+   "prizes": [
+    {
+     "prize": "economics",
+     "year": 1983
+    }
+   ]
+  },
+  {
+   "id": "Q235983",
+   "name": "Henry Taube",
+   "born": "CAN",
+   "prizes": [
+    {
+     "prize": "chemistry",
+     "year": 1983
+    }
+   ]
+  },
+  {
+   "id": "Q444",
+   "name": "Lech Wałęsa",
+   "born": "POL",
+   "prizes": [
+    {
+     "prize": "peace",
+     "year": 1983
+    }
+   ]
+  },
+  {
+   "id": "Q148109",
+   "name": "Subrahmanyan Chandrasekhar",
+   "born": "PAK",
+   "prizes": [
+    {
+     "prize": "physics",
+     "year": 1983
+    }
+   ]
+  },
+  {
+   "id": "Q46120",
+   "name": "William Alfred Fowler",
+   "born": "USA",
+   "prizes": [
+    {
+     "prize": "physics",
+     "year": 1983
+    }
+   ]
+  },
+  {
+   "id": "Q44183",
+   "name": "William Golding",
+   "born": "GBR",
+   "prizes": [
+    {
+     "prize": "literature",
+     "year": 1983
+    }
+   ]
+  },
+  {
+   "id": "Q187199",
+   "name": "Carlo Rubbia",
+   "born": "ITA",
+   "prizes": [
+    {
+     "prize": "physics",
+     "year": 1984
+    }
+   ]
+  },
+  {
+   "id": "Q155525",
+   "name": "César Milstein",
+   "born": "ARG",
+   "prizes": [
+    {
+     "prize": "medicine",
+     "year": 1984
+    }
+   ]
+  },
+  {
+   "id": "Q43033",
+   "name": "Desmond Tutu",
+   "born": "ZAF",
+   "prizes": [
+    {
+     "prize": "peace",
+     "year": 1984
+    }
+   ]
+  },
+  {
+   "id": "Q77160",
+   "name": "Georges J. F. Köhler",
+   "born": "DEU",
+   "prizes": [
+    {
+     "prize": "medicine",
+     "year": 1984
+    }
+   ]
+  },
+  {
+   "id": "Q102483",
+   "name": "Jaroslav Seifert",
+   "born": "CZE",
+   "prizes": [
+    {
+     "prize": "literature",
+     "year": 1984
+    }
+   ]
+  },
+  {
+   "id": "Q309876",
+   "name": "Niels Kaj Jerne",
+   "born": "GBR",
+   "prizes": [
+    {
+     "prize": "medicine",
+     "year": 1984
+    }
+   ]
+  },
+  {
+   "id": "Q219733",
+   "name": "Richard Stone",
+   "born": "GBR",
+   "prizes": [
+    {
+     "prize": "economics",
+     "year": 1984
+    }
+   ]
+  },
+  {
+   "id": "Q224153",
+   "name": "Robert Bruce Merrifield",
+   "born": "USA",
+   "prizes": [
+    {
+     "prize": "chemistry",
+     "year": 1984
+    }
+   ]
+  },
+  {
+   "id": "Q104779",
+   "name": "Simon van der Meer",
+   "born": "NLD",
+   "prizes": [
+    {
+     "prize": "physics",
+     "year": 1984
+    }
+   ]
+  },
+  {
+   "id": "Q131549",
+   "name": "Claude Simon",
+   "born": "MDG",
+   "prizes": [
+    {
+     "prize": "literature",
+     "year": 1985
+    }
+   ]
+  },
+  {
+   "id": "Q205850",
+   "name": "Franco Modigliani",
+   "born": "ITA",
+   "prizes": [
+    {
+     "prize": "economics",
+     "year": 1985
+    }
+   ]
+  },
+  {
+   "id": "Q107422",
+   "name": "Herbert A. Hauptman",
+   "born": "USA",
+   "prizes": [
+    {
+     "prize": "chemistry",
+     "year": 1985
+    }
+   ]
+  },
+  {
+   "id": "Q106733",
+   "name": "Jerome Karle",
+   "born": "USA",
+   "prizes": [
+    {
+     "prize": "chemistry",
+     "year": 1985
+    }
+   ]
+  },
+  {
+   "id": "Q271424",
+   "name": "Joseph L. Goldstein",
+   "born": "USA",
+   "prizes": [
+    {
+     "prize": "medicine",
+     "year": 1985
+    }
+   ]
+  },
+  {
+   "id": "Q71024",
+   "name": "Klaus von Klitzing",
+   "born": "POL",
+   "prizes": [
+    {
+     "prize": "physics",
+     "year": 1985
+    }
+   ]
+  },
+  {
+   "id": "Q295684",
+   "name": "Michael Stuart Brown",
+   "born": "USA",
+   "prizes": [
+    {
+     "prize": "medicine",
+     "year": 1985
+    }
+   ]
+  },
+  {
+   "id": "Q243196",
+   "name": "Dudley R. Herschbach",
+   "born": "USA",
+   "prizes": [
+    {
+     "prize": "chemistry",
+     "year": 1986
+    }
+   ]
+  },
+  {
+   "id": "Q18391",
+   "name": "Elie Wiesel",
+   "born": "ROU",
+   "prizes": [
+    {
+     "prize": "peace",
+     "year": 1986
+    }
+   ]
+  },
+  {
+   "id": "Q71022",
+   "name": "Ernst Ruska",
+   "born": "DEU",
+   "prizes": [
+    {
+     "prize": "physics",
+     "year": 1986
+    }
+   ]
+  },
+  {
+   "id": "Q76766",
+   "name": "Gerd Binnig",
+   "born": "DEU",
+   "prizes": [
+    {
+     "prize": "physics",
+     "year": 1986
+    }
+   ]
+  },
+  {
+   "id": "Q123029",
+   "name": "Heinrich Rohrer",
+   "born": "CHE",
+   "prizes": [
+    {
+     "prize": "physics",
+     "year": 1986
+    }
+   ]
+  },
+  {
+   "id": "Q205353",
+   "name": "James M. Buchanan",
+   "born": "USA",
+   "prizes": [
+    {
+     "prize": "economics",
+     "year": 1986
+    }
+   ]
+  },
+  {
+   "id": "Q237825",
+   "name": "John Polanyi",
+   "born": "DEU",
+   "prizes": [
+    {
+     "prize": "chemistry",
+     "year": 1986
+    }
+   ]
+  },
+  {
+   "id": "Q185007",
+   "name": "Rita Levi-Montalcini",
+   "female": 1,
+   "born": "ITA",
+   "prizes": [
+    {
+     "prize": "medicine",
+     "year": 1986
+    }
+   ]
+  },
+  {
+   "id": "Q232299",
+   "name": "Stanley Cohen",
+   "born": "USA",
+   "prizes": [
+    {
+     "prize": "medicine",
+     "year": 1986
+    }
+   ]
+  },
+  {
+   "id": "Q41488",
+   "name": "Wole Soyinka",
+   "born": "NGA",
+   "prizes": [
+    {
+     "prize": "literature",
+     "year": 1986
+    }
+   ]
+  },
+  {
+   "id": "Q243190",
+   "name": "Yuan T. Lee",
+   "born": "TWN",
+   "prizes": [
+    {
+     "prize": "chemistry",
+     "year": 1986
+    }
+   ]
+  },
+  {
+   "id": "Q244998",
+   "name": "Charles J. Pedersen",
+   "born": "KOR",
+   "prizes": [
+    {
+     "prize": "chemistry",
+     "year": 1987
+    }
+   ]
+  },
+  {
+   "id": "Q135151",
+   "name": "Donald J. Cram",
+   "born": "USA",
+   "prizes": [
+    {
+     "prize": "chemistry",
+     "year": 1987
+    }
+   ]
+  },
+  {
+   "id": "Q76687",
+   "name": "Georg Bednorz",
+   "born": "DEU",
+   "prizes": [
+    {
+     "prize": "physics",
+     "year": 1987
+    }
+   ]
+  },
+  {
+   "id": "Q107690",
+   "name": "Jean-Marie Lehn",
+   "born": "FRA",
+   "prizes": [
+    {
+     "prize": "chemistry",
+     "year": 1987
+    }
+   ]
+  },
+  {
+   "id": "Q862",
+   "name": "Joseph Brodsky",
+   "born": "RUS",
+   "prizes": [
+    {
+     "prize": "literature",
+     "year": 1987
+    }
+   ]
+  },
+  {
+   "id": "Q122298",
+   "name": "Karl Alexander Müller",
+   "born": "CHE",
+   "prizes": [
+    {
+     "prize": "physics",
+     "year": 1987
+    }
+   ]
+  },
+  {
+   "id": "Q49344",
+   "name": "Óscar Arias Sánchez",
+   "born": "CRI",
+   "prizes": [
+    {
+     "prize": "peace",
+     "year": 1987
+    }
+   ]
+  },
+  {
+   "id": "Q157268",
+   "name": "Robert Solow",
+   "born": "USA",
+   "prizes": [
+    {
+     "prize": "economics",
+     "year": 1987
+    }
+   ]
+  },
+  {
+   "id": "Q108602",
+   "name": "Susumu Tonegawa",
+   "born": "JPN",
+   "prizes": [
+    {
+     "prize": "medicine",
+     "year": 1987
+    }
+   ]
+  },
+  {
+   "id": "Q310487",
+   "name": "George H. Hitchings",
+   "born": "USA",
+   "prizes": [
+    {
+     "prize": "medicine",
+     "year": 1988
+    }
+   ]
+  },
+  {
+   "id": "Q35703",
+   "name": "Gertrude B. Elion",
+   "female": 1,
+   "born": "USA",
+   "prizes": [
+    {
+     "prize": "medicine",
+     "year": 1988
+    }
+   ]
+  },
+  {
+   "id": "Q77086",
+   "name": "Hartmut Michel",
+   "born": "DEU",
+   "prizes": [
+    {
+     "prize": "chemistry",
+     "year": 1988
+    }
+   ]
+  },
+  {
+   "id": "Q153210",
+   "name": "Jack Steinberger",
+   "born": "DEU",
+   "prizes": [
+    {
+     "prize": "physics",
+     "year": 1988
+    }
+   ]
+  },
+  {
+   "id": "Q110974",
+   "name": "James Black",
+   "born": "GBR",
+   "prizes": [
+    {
+     "prize": "medicine",
+     "year": 1988
+    }
+   ]
+  },
+  {
+   "id": "Q76612",
+   "name": "Johann Deisenhofer",
+   "born": "DEU",
+   "prizes": [
+    {
+     "prize": "chemistry",
+     "year": 1988
+    }
+   ]
+  },
+  {
+   "id": "Q192695",
+   "name": "Leon M. Lederman",
+   "born": "USA",
+   "prizes": [
+    {
+     "prize": "physics",
+     "year": 1988
+    }
+   ]
+  },
+  {
+   "id": "Q105962",
+   "name": "Maurice Allais",
+   "born": "FRA",
+   "prizes": [
+    {
+     "prize": "economics",
+     "year": 1988
+    }
+   ]
+  },
+  {
+   "id": "Q189741",
+   "name": "Melvin Schwartz",
+   "born": "USA",
+   "prizes": [
+    {
+     "prize": "physics",
+     "year": 1988
+    }
+   ]
+  },
+  {
+   "id": "Q7176",
+   "name": "Naguib Mahfouz",
+   "born": "EGY",
+   "prizes": [
+    {
+     "prize": "literature",
+     "year": 1988
+    }
+   ]
+  },
+  {
+   "id": "Q76623",
+   "name": "Robert Huber",
+   "born": "DEU",
+   "prizes": [
+    {
+     "prize": "chemistry",
+     "year": 1988
+    }
+   ]
+  },
+  {
+   "id": "Q132589",
+   "name": "Camilo José Cela",
+   "born": "ESP",
+   "prizes": [
+    {
+     "prize": "literature",
+     "year": 1989
+    }
+   ]
+  },
+  {
+   "id": "Q70532",
+   "name": "Hans Georg Dehmelt",
+   "born": "DEU",
+   "prizes": [
+    {
+     "prize": "physics",
+     "year": 1989
+    }
+   ]
+  },
+  {
+   "id": "Q295691",
+   "name": "Harold E. Varmus",
+   "born": "USA",
+   "prizes": [
+    {
+     "prize": "medicine",
+     "year": 1989
+    }
+   ]
+  },
+  {
+   "id": "Q311358",
+   "name": "J. Michael Bishop",
+   "born": "USA",
+   "prizes": [
+    {
+     "prize": "medicine",
+     "year": 1989
+    }
+   ]
+  },
+  {
+   "id": "Q107419",
+   "name": "Norman Foster Ramsey",
+   "born": "USA",
+   "prizes": [
+    {
+     "prize": "physics",
+     "year": 1989
+    }
+   ]
+  },
+  {
+   "id": "Q102266",
+   "name": "Sidney Altman",
+   "born": "CAN",
+   "prizes": [
+    {
+     "prize": "chemistry",
+     "year": 1989
+    }
+   ]
+  },
+  {
+   "id": "Q17293",
+   "name": "Tenzin Gyatso",
+   "born": "CHN",
+   "prizes": [
+    {
+     "prize": "peace",
+     "year": 1989
+    }
+   ]
+  },
+  {
+   "id": "Q135180",
+   "name": "Thomas Cech",
+   "born": "USA",
+   "prizes": [
+    {
+     "prize": "chemistry",
+     "year": 1989
+    }
+   ]
+  },
+  {
+   "id": "Q208124",
+   "name": "Trygve Haavelmo",
+   "born": "NOR",
+   "prizes": [
+    {
+     "prize": "economics",
+     "year": 1989
+    }
+   ]
+  },
+  {
+   "id": "Q57227",
+   "name": "Wolfgang Paul",
+   "born": "DEU",
+   "prizes": [
+    {
+     "prize": "physics",
+     "year": 1989
+    }
+   ]
+  },
+  {
+   "id": "Q310485",
+   "name": "E. Donnall Thomas",
+   "born": "USA",
+   "prizes": [
+    {
+     "prize": "medicine",
+     "year": 1990
+    }
+   ]
+  },
+  {
+   "id": "Q135171",
+   "name": "Elias James Corey",
+   "born": "USA",
+   "prizes": [
+    {
+     "prize": "chemistry",
+     "year": 1990
+    }
+   ]
+  },
+  {
+   "id": "Q272508",
+   "name": "Harry Markowitz",
+   "born": "USA",
+   "prizes": [
+    {
+     "prize": "economics",
+     "year": 1990
+    }
+   ]
+  },
+  {
+   "id": "Q190495",
+   "name": "Henry Way Kendall",
+   "born": "USA",
+   "prizes": [
+    {
+     "prize": "physics",
+     "year": 1990
+    }
+   ]
+  },
+  {
+   "id": "Q187822",
+   "name": "Jerome Isaac Friedman",
+   "born": "USA",
+   "prizes": [
+    {
+     "prize": "physics",
+     "year": 1990
+    }
+   ]
+  },
+  {
+   "id": "Q192282",
+   "name": "Joseph Murray",
+   "born": "USA",
+   "prizes": [
+    {
+     "prize": "medicine",
+     "year": 1990
+    }
+   ]
+  },
+  {
+   "id": "Q157255",
+   "name": "Merton Miller",
+   "born": "USA",
+   "prizes": [
+    {
+     "prize": "economics",
+     "year": 1990
+    }
+   ]
+  },
+  {
+   "id": "Q30487",
+   "name": "Mikhail Gorbachev",
+   "born": "RUS",
+   "prizes": [
+    {
+     "prize": "peace",
+     "year": 1990
+    }
+   ]
+  },
+  {
+   "id": "Q46739",
+   "name": "Octavio Paz",
+   "born": "MEX",
+   "prizes": [
+    {
+     "prize": "literature",
+     "year": 1990
+    }
+   ]
+  },
+  {
+   "id": "Q201470",
+   "name": "Richard E. Taylor",
+   "born": "CAN",
+   "prizes": [
+    {
+     "prize": "physics",
+     "year": 1990
+    }
+   ]
+  },
+  {
+   "id": "Q274111",
+   "name": "William F. Sharpe",
+   "born": "USA",
+   "prizes": [
+    {
+     "prize": "economics",
+     "year": 1990
+    }
+   ]
+  },
+  {
+   "id": "Q36740",
+   "name": "Aung San Suu Kyi",
+   "female": 1,
+   "born": "MMR",
+   "prizes": [
+    {
+     "prize": "peace",
+     "year": 1991
+    }
+   ]
+  },
+  {
+   "id": "Q77081",
+   "name": "Bert Sakmann",
+   "born": "DEU",
+   "prizes": [
+    {
+     "prize": "medicine",
+     "year": 1991
+    }
+   ]
+  },
+  {
+   "id": "Q77126",
+   "name": "Erwin Neher",
+   "born": "DEU",
+   "prizes": [
+    {
+     "prize": "medicine",
+     "year": 1991
+    }
+   ]
+  },
+  {
+   "id": "Q47619",
+   "name": "Nadine Gordimer",
+   "female": 1,
+   "born": "ZAF",
+   "prizes": [
+    {
+     "prize": "literature",
+     "year": 1991
+    }
+   ]
+  },
+  {
+   "id": "Q187224",
+   "name": "Pierre-Gilles de Gennes",
+   "born": "FRA",
+   "prizes": [
+    {
+     "prize": "physics",
+     "year": 1991
+    }
+   ]
+  },
+  {
+   "id": "Q122272",
+   "name": "Richard Ernst",
+   "born": "CHE",
+   "prizes": [
+    {
+     "prize": "chemistry",
+     "year": 1991
+    }
+   ]
+  },
+  {
+   "id": "Q188113",
+   "name": "Ronald Coase",
+   "born": "GBR",
+   "prizes": [
+    {
+     "prize": "economics",
+     "year": 1991
+    }
+   ]
+  },
+  {
+   "id": "Q132701",
+   "name": "Derek Walcott",
+   "born": "LCA",
+   "prizes": [
+    {
+     "prize": "literature",
+     "year": 1992
+    }
+   ]
+  },
+  {
+   "id": "Q109726",
+   "name": "Edmond H. Fischer",
+   "born": "CHN",
+   "prizes": [
+    {
+     "prize": "medicine",
+     "year": 1992
+    }
+   ]
+  },
+  {
+   "id": "Q109731",
+   "name": "Edwin G. Krebs",
+   "born": "USA",
+   "prizes": [
+    {
+     "prize": "medicine",
+     "year": 1992
+    }
+   ]
+  },
+  {
+   "id": "Q191020",
+   "name": "Gary S. Becker",
+   "born": "USA",
+   "prizes": [
+    {
+     "prize": "economics",
+     "year": 1992
+    }
+   ]
+  },
+  {
+   "id": "Q153178",
+   "name": "Georges Charpak",
+   "born": "UKR",
+   "prizes": [
+    {
+     "prize": "physics",
+     "year": 1992
+    }
+   ]
+  },
+  {
+   "id": "Q188620",
+   "name": "Rigoberta Menchú",
+   "female": 1,
+   "born": "GTM",
+   "prizes": [
+    {
+     "prize": "peace",
+     "year": 1992
+    }
+   ]
+  },
+  {
+   "id": "Q239067",
+   "name": "Rudolph A. Marcus",
+   "born": "CAN",
+   "prizes": [
+    {
+     "prize": "chemistry",
+     "year": 1992
+    }
+   ]
+  },
+  {
+   "id": "Q243193",
+   "name": "Douglass North",
+   "born": "USA",
+   "prizes": [
+    {
+     "prize": "economics",
+     "year": 1993
+    }
+   ]
+  },
+  {
+   "id": "Q151813",
+   "name": "F. W. de Klerk",
+   "born": "ZAF",
+   "prizes": [
+    {
+     "prize": "peace",
+     "year": 1993
+    }
+   ]
+  },
+  {
+   "id": "Q192685",
+   "name": "Joseph Hooton Taylor",
+   "born": "USA",
+   "prizes": [
+    {
+     "prize": "physics",
+     "year": 1993
+    }
+   ]
+  },
+  {
+   "id": "Q157224",
+   "name": "Kary Mullis",
+   "born": "USA",
+   "prizes": [
+    {
+     "prize": "chemistry",
+     "year": 1993
+    }
+   ]
+  },
+  {
+   "id": "Q232289",
+   "name": "Michael Smith",
+   "born": "GBR",
+   "prizes": [
+    {
+     "prize": "chemistry",
+     "year": 1993
+    }
+   ]
+  },
+  {
+   "id": "Q8023",
+   "name": "Nelson Mandela",
+   "born": "ZAF",
+   "prizes": [
+    {
+     "prize": "peace",
+     "year": 1993
+    }
+   ]
+  },
+  {
+   "id": "Q312977",
+   "name": "Phillip Sharp",
+   "born": "USA",
+   "prizes": [
+    {
+     "prize": "medicine",
+     "year": 1993
+    }
+   ]
+  },
+  {
+   "id": "Q309816",
+   "name": "Richard Roberts",
+   "born": "GBR",
+   "prizes": [
+    {
+     "prize": "medicine",
+     "year": 1993
+    }
+   ]
+  },
+  {
+   "id": "Q237821",
+   "name": "Robert Fogel",
+   "born": "USA",
+   "prizes": [
+    {
+     "prize": "economics",
+     "year": 1993
+    }
+   ]
+  },
+  {
+   "id": "Q156286",
+   "name": "Russell A. Hulse",
+   "born": "USA",
+   "prizes": [
+    {
+     "prize": "physics",
+     "year": 1993
+    }
+   ]
+  },
+  {
+   "id": "Q72334",
+   "name": "Toni Morrison",
+   "female": 1,
+   "born": "USA",
+   "prizes": [
+    {
+     "prize": "literature",
+     "year": 1993
+    }
+   ]
+  },
+  {
+   "id": "Q296423",
+   "name": "Alfred G. Gilman",
+   "born": "USA",
+   "prizes": [
+    {
+     "prize": "medicine",
+     "year": 1994
+    }
+   ]
+  },
+  {
+   "id": "Q192689",
+   "name": "Bertram Brockhouse",
+   "born": "CAN",
+   "prizes": [
+    {
+     "prize": "physics",
+     "year": 1994
+    }
+   ]
+  },
+  {
+   "id": "Q201506",
+   "name": "Clifford Shull",
+   "born": "USA",
+   "prizes": [
+    {
+     "prize": "physics",
+     "year": 1994
+    }
+   ]
+  },
+  {
+   "id": "Q192603",
+   "name": "George Andrew Olah",
+   "born": "HUN",
+   "prizes": [
+    {
+     "prize": "chemistry",
+     "year": 1994
+    }
+   ]
+  },
+  {
+   "id": "Q128736",
+   "name": "John Forbes Nash",
+   "born": "USA",
+   "prizes": [
+    {
+     "prize": "economics",
+     "year": 1994
+    }
+   ]
+  },
+  {
+   "id": "Q272510",
+   "name": "John Harsanyi",
+   "born": "HUN",
+   "prizes": [
+    {
+     "prize": "economics",
+     "year": 1994
+    }
+   ]
+  },
+  {
+   "id": "Q80095",
+   "name": "Kenzaburō Ōe",
+   "born": "JPN",
+   "prizes": [
+    {
+     "prize": "literature",
+     "year": 1994
+    }
+   ]
+  },
+  {
+   "id": "Q60031",
+   "name": "Martin Rodbell",
+   "born": "USA",
+   "prizes": [
+    {
+     "prize": "medicine",
+     "year": 1994
+    }
+   ]
+  },
+  {
+   "id": "Q12830",
+   "name": "Reinhard Selten",
+   "born": "POL",
+   "prizes": [
+    {
+     "prize": "economics",
+     "year": 1994
+    }
+   ]
+  },
+  {
+   "id": "Q57410",
+   "name": "Shimon Peres",
+   "born": "BLR",
+   "prizes": [
+    {
+     "prize": "peace",
+     "year": 1994
+    }
+   ]
+  },
+  {
+   "id": "Q34211",
+   "name": "Yasser Arafat",
+   "born": "EGY",
+   "prizes": [
+    {
+     "prize": "peace",
+     "year": 1994
+    }
+   ]
+  },
+  {
+   "id": "Q34060",
+   "name": "Yitzhak Rabin",
+   "born": "ISR",
+   "prizes": [
+    {
+     "prize": "peace",
+     "year": 1994
+    }
+   ]
+  },
+  {
+   "id": "Q77174",
+   "name": "Christiane Nüsslein-Volhard",
+   "female": 1,
+   "born": "DEU",
+   "prizes": [
+    {
+     "prize": "medicine",
+     "year": 1995
+    }
+   ]
+  },
+  {
+   "id": "Q274123",
+   "name": "Edward B. Lewis",
+   "born": "USA",
+   "prizes": [
+    {
+     "prize": "medicine",
+     "year": 1995
+    }
+   ]
+  },
+  {
+   "id": "Q301438",
+   "name": "Eric F. Wieschaus",
+   "born": "USA",
+   "prizes": [
+    {
+     "prize": "medicine",
+     "year": 1995
+    }
+   ]
+  },
+  {
+   "id": "Q111190",
+   "name": "F. Sherwood Rowland",
+   "born": "USA",
+   "prizes": [
+    {
+     "prize": "chemistry",
+     "year": 1995
+    }
+   ]
+  },
+  {
+   "id": "Q191922",
+   "name": "Frederick Reines",
+   "born": "USA",
+   "prizes": [
+    {
+     "prize": "physics",
+     "year": 1995
+    }
+   ]
+  },
+  {
+   "id": "Q219982",
+   "name": "Joseph Rotblat",
+   "born": "POL",
+   "prizes": [
+    {
+     "prize": "peace",
+     "year": 1995
+    }
+   ]
+  },
+  {
+   "id": "Q19045",
+   "name": "Mario Molina",
+   "born": "MEX",
+   "prizes": [
+    {
+     "prize": "chemistry",
+     "year": 1995
+    }
+   ]
+  },
+  {
+   "id": "Q107416",
+   "name": "Martin Lewis Perl",
+   "born": "USA",
+   "prizes": [
+    {
+     "prize": "physics",
+     "year": 1995
+    }
+   ]
+  },
+  {
+   "id": "Q135139",
+   "name": "Paul J. Crutzen",
+   "born": "NLD",
+   "prizes": [
+    {
+     "prize": "chemistry",
+     "year": 1995
+    }
+   ]
+  },
+  {
+   "id": "Q107264",
+   "name": "Robert Lucas",
+   "born": "USA",
+   "prizes": [
+    {
+     "prize": "economics",
+     "year": 1995
+    }
+   ]
+  },
+  {
+   "id": "Q93356",
+   "name": "Seamus Heaney",
+   "born": "GBR",
+   "prizes": [
+    {
+     "prize": "literature",
+     "year": 1995
+    }
+   ]
+  },
+  {
+   "id": "Q234001",
+   "name": "Carlos Filipe Ximenes Belo",
+   "born": "TLS",
+   "prizes": [
+    {
+     "prize": "peace",
+     "year": 1996
+    }
+   ]
+  },
+  {
+   "id": "Q201853",
+   "name": "David Lee",
+   "born": "USA",
+   "prizes": [
+    {
+     "prize": "physics",
+     "year": 1996
+    }
+   ]
+  },
+  {
+   "id": "Q206405",
+   "name": "Douglas Osheroff",
+   "born": "USA",
+   "prizes": [
+    {
+     "prize": "physics",
+     "year": 1996
+    }
+   ]
+  },
+  {
+   "id": "Q157250",
+   "name": "Harry Kroto",
+   "born": "GBR",
+   "prizes": [
+    {
+     "prize": "chemistry",
+     "year": 1996
+    }
+   ]
+  },
+  {
+   "id": "Q176643",
+   "name": "James Mirrlees",
+   "born": "GBR",
+   "prizes": [
+    {
+     "prize": "economics",
+     "year": 1996
+    }
+   ]
+  },
+  {
+   "id": "Q11665",
+   "name": "José Ramos-Horta",
+   "born": "TLS",
+   "prizes": [
+    {
+     "prize": "peace",
+     "year": 1996
+    }
+   ]
+  },
+  {
+   "id": "Q309814",
+   "name": "Peter C. Doherty",
+   "born": "AUS",
+   "prizes": [
+    {
+     "prize": "medicine",
+     "year": 1996
+    }
+   ]
+  },
+  {
+   "id": "Q106746",
+   "name": "Richard Smalley",
+   "born": "USA",
+   "prizes": [
+    {
+     "prize": "chemistry",
+     "year": 1996
+    }
+   ]
+  },
+  {
+   "id": "Q192708",
+   "name": "Robert Coleman Richardson",
+   "born": "USA",
+   "prizes": [
+    {
+     "prize": "physics",
+     "year": 1996
+    }
+   ]
+  },
+  {
+   "id": "Q110930",
+   "name": "Robert Curl",
+   "born": "USA",
+   "prizes": [
+    {
+     "prize": "chemistry",
+     "year": 1996
+    }
+   ]
+  },
+  {
+   "id": "Q116064",
+   "name": "Rolf M. Zinkernagel",
+   "born": "CHE",
+   "prizes": [
+    {
+     "prize": "medicine",
+     "year": 1996
+    }
+   ]
+  },
+  {
+   "id": "Q295673",
+   "name": "William Vickrey",
+   "born": "CAN",
+   "prizes": [
+    {
+     "prize": "economics",
+     "year": 1996
+    }
+   ]
+  },
+  {
+   "id": "Q42552",
+   "name": "Wisława Szymborska",
+   "female": 1,
+   "born": "POL",
+   "prizes": [
+    {
+     "prize": "literature",
+     "year": 1996
+    }
+   ]
+  },
+  {
+   "id": "Q190697",
+   "name": "Claude Cohen-Tannoudji",
+   "born": "DZA",
+   "prizes": [
+    {
+     "prize": "physics",
+     "year": 1997
+    }
+   ]
+  },
+  {
+   "id": "Q765",
+   "name": "Dario Fo",
+   "born": "ITA",
+   "prizes": [
+    {
+     "prize": "literature",
+     "year": 1997
+    }
+   ]
+  },
+  {
+   "id": "Q1687170",
+   "name": "Jens Christian Skou",
+   "born": "DNK",
+   "prizes": [
+    {
+     "prize": "chemistry",
+     "year": 1997
+    }
+   ]
+  },
+  {
+   "id": "Q211239",
+   "name": "Jody Williams",
+   "female": 1,
+   "born": "USA",
+   "prizes": [
+    {
+     "prize": "peace",
+     "year": 1997
+    }
+   ]
+  },
+  {
+   "id": "Q235184",
+   "name": "John E. Walker",
+   "born": "GBR",
+   "prizes": [
+    {
+     "prize": "chemistry",
+     "year": 1997
+    }
+   ]
+  },
+  {
+   "id": "Q295647",
+   "name": "Myron Scholes",
+   "born": "CAN",
+   "prizes": [
+    {
+     "prize": "economics",
+     "year": 1997
+    }
+   ]
+  },
+  {
+   "id": "Q102395",
+   "name": "Paul D. Boyer",
+   "born": "USA",
+   "prizes": [
+    {
+     "prize": "chemistry",
+     "year": 1997
+    }
+   ]
+  },
+  {
+   "id": "Q287542",
+   "name": "Robert C. Merton",
+   "born": "USA",
+   "prizes": [
+    {
+     "prize": "economics",
+     "year": 1997
+    }
+   ]
+  },
+  {
+   "id": "Q155380",
+   "name": "Stanley B. Prusiner",
+   "born": "USA",
+   "prizes": [
+    {
+     "prize": "medicine",
+     "year": 1997
+    }
+   ]
+  },
+  {
+   "id": "Q172466",
+   "name": "Steven Chu",
+   "born": "USA",
+   "prizes": [
+    {
+     "prize": "physics",
+     "year": 1997
+    }
+   ]
+  },
+  {
+   "id": "Q190756",
+   "name": "William Daniel Phillips",
+   "born": "USA",
+   "prizes": [
+    {
+     "prize": "physics",
+     "year": 1997
+    }
+   ]
+  },
+  {
+   "id": "Q132489",
+   "name": "Amartya Sen",
+   "born": "IND",
+   "prizes": [
+    {
+     "prize": "economics",
+     "year": 1998
+    }
+   ]
+  },
+  {
+   "id": "Q202138",
+   "name": "Daniel C. Tsui",
+   "born": "CHN",
+   "prizes": [
+    {
+     "prize": "physics",
+     "year": 1998
+    }
+   ]
+  },
+  {
+   "id": "Q192556",
+   "name": "David Trimble",
+   "born": "GBR",
+   "prizes": [
+    {
+     "prize": "peace",
+     "year": 1998
+    }
+   ]
+  },
+  {
+   "id": "Q295999",
+   "name": "Ferid Murad",
+   "born": "USA",
+   "prizes": [
+    {
+     "prize": "medicine",
+     "year": 1998
+    }
+   ]
+  },
+  {
+   "id": "Q71015",
+   "name": "Horst Ludwig Störmer",
+   "born": "DEU",
+   "prizes": [
+    {
+     "prize": "physics",
+     "year": 1998
+    }
+   ]
+  },
+  {
+   "id": "Q193630",
+   "name": "John Hume",
+   "born": "GBR",
+   "prizes": [
+    {
+     "prize": "peace",
+     "year": 1998
+    }
+   ]
+  },
+  {
+   "id": "Q233973",
+   "name": "John Pople",
+   "born": "GBR",
+   "prizes": [
+    {
+     "prize": "chemistry",
+     "year": 1998
+    }
+   ]
+  },
+  {
+   "id": "Q37060",
+   "name": "José Saramago",
+   "born": "PRT",
+   "prizes": [
+    {
+     "prize": "literature",
+     "year": 1998
+    }
+   ]
+  },
+  {
+   "id": "Q309820",
+   "name": "Louis Ignarro",
+   "born": "USA",
+   "prizes": [
+    {
+     "prize": "medicine",
+     "year": 1998
+    }
+   ]
+  },
+  {
+   "id": "Q189997",
+   "name": "Robert B. Laughlin",
+   "born": "USA",
+   "prizes": [
+    {
+     "prize": "physics",
+     "year": 1998
+    }
+   ]
+  },
+  {
+   "id": "Q108880",
+   "name": "Robert F. Furchgott",
+   "born": "USA",
+   "prizes": [
+    {
+     "prize": "medicine",
+     "year": 1998
+    }
+   ]
+  },
+  {
+   "id": "Q78510",
+   "name": "Walter Kohn",
+   "born": "AUT",
+   "prizes": [
+    {
+     "prize": "chemistry",
+     "year": 1998
+    }
+   ]
+  },
+  {
+   "id": "Q106624",
+   "name": "Ahmed Zewail",
+   "born": "EGY",
+   "prizes": [
+    {
+     "prize": "chemistry",
+     "year": 1999
+    }
+   ]
+  },
+  {
+   "id": "Q184592",
+   "name": "Gerard 't Hooft",
+   "born": "NLD",
+   "prizes": [
+    {
+     "prize": "physics",
+     "year": 1999
+    }
+   ]
+  },
+  {
+   "id": "Q60108",
+   "name": "Günter Blobel",
+   "born": "POL",
+   "prizes": [
+    {
+     "prize": "medicine",
+     "year": 1999
+    }
+   ]
+  },
+  {
+   "id": "Q6538",
+   "name": "Günter Grass",
+   "born": "POL",
+   "prizes": [
+    {
+     "prize": "literature",
+     "year": 1999
+    }
+   ]
+  },
+  {
+   "id": "Q202149",
+   "name": "Martinus J. G. Veltman",
+   "born": "NLD",
+   "prizes": [
+    {
+     "prize": "physics",
+     "year": 1999
+    }
+   ]
+  },
+  {
+   "id": "Q219721",
+   "name": "Robert Mundell",
+   "born": "CAN",
+   "prizes": [
+    {
+     "prize": "economics",
+     "year": 1999
+    }
+   ]
+  },
+  {
+   "id": "Q106751",
+   "name": "Alan J. Heeger",
+   "born": "USA",
+   "prizes": [
+    {
+     "prize": "chemistry",
+     "year": 2000
+    }
+   ]
+  },
+  {
+   "id": "Q110942",
+   "name": "Alan MacDiarmid",
+   "born": "NZL",
+   "prizes": [
+    {
+     "prize": "chemistry",
+     "year": 2000
+    }
+   ]
+  },
+  {
+   "id": "Q298045",
+   "name": "Arvid Carlsson",
+   "born": "SWE",
+   "prizes": [
+    {
+     "prize": "medicine",
+     "year": 2000
+    }
+   ]
+  },
+  {
+   "id": "Q312560",
+   "name": "Daniel McFadden",
+   "born": "USA",
+   "prizes": [
+    {
+     "prize": "economics",
+     "year": 2000
+    }
+   ]
+  },
+  {
+   "id": "Q155529",
+   "name": "Eric Kandel",
+   "born": "AUT",
+   "prizes": [
+    {
+     "prize": "medicine",
+     "year": 2000
+    }
+   ]
+  },
+  {
+   "id": "Q18143",
+   "name": "Gao Xingjian",
+   "born": "CHN",
+   "prizes": [
+    {
+     "prize": "literature",
+     "year": 2000
+    }
+   ]
+  },
+  {
+   "id": "Q71016",
+   "name": "Herbert Kroemer",
+   "born": "DEU",
+   "prizes": [
+    {
+     "prize": "physics",
+     "year": 2000
+    }
+   ]
+  },
+  {
+   "id": "Q110916",
+   "name": "Hideki Shirakawa",
+   "born": "JPN",
+   "prizes": [
+    {
+     "prize": "chemistry",
+     "year": 2000
+    }
+   ]
+  },
+  {
+   "id": "Q182031",
+   "name": "Jack Kilby",
+   "born": "USA",
+   "prizes": [
+    {
+     "prize": "physics",
+     "year": 2000
+    }
+   ]
+  },
+  {
+   "id": "Q312561",
+   "name": "James Heckman",
+   "born": "USA",
+   "prizes": [
+    {
+     "prize": "economics",
+     "year": 2000
+    }
+   ]
+  },
+  {
+   "id": "Q45785",
+   "name": "Kim Dae-jung",
+   "born": "KOR",
+   "prizes": [
+    {
+     "prize": "peace",
+     "year": 2000
+    }
+   ]
+  },
+  {
+   "id": "Q309979",
+   "name": "Paul Greengard",
+   "born": "USA",
+   "prizes": [
+    {
+     "prize": "medicine",
+     "year": 2000
+    }
+   ]
+  },
+  {
+   "id": "Q183279",
+   "name": "Zhores Alferov",
+   "born": "BLR",
+   "prizes": [
+    {
+     "prize": "physics",
+     "year": 2000
+    }
+   ]
+  },
+  {
+   "id": "Q206379",
+   "name": "Carl Wieman",
+   "born": "USA",
+   "prizes": [
+    {
+     "prize": "physics",
+     "year": 2001
+    }
+   ]
+  },
+  {
+   "id": "Q205954",
+   "name": "Eric Allin Cornell",
+   "born": "USA",
+   "prizes": [
+    {
+     "prize": "physics",
+     "year": 2001
+    }
+   ]
+  },
+  {
+   "id": "Q222541",
+   "name": "George Akerlof",
+   "born": "USA",
+   "prizes": [
+    {
+     "prize": "economics",
+     "year": 2001
+    }
+   ]
+  },
+  {
+   "id": "Q18430",
+   "name": "Joseph Stiglitz",
+   "born": "USA",
+   "prizes": [
+    {
+     "prize": "economics",
+     "year": 2001
+    }
+   ]
+  },
+  {
+   "id": "Q110925",
+   "name": "Karl Barry Sharpless",
+   "born": "USA",
+   "prizes": [
+    {
+     "prize": "chemistry",
+     "year": 2001
+    },
+    {
+     "prize": "chemistry",
+     "year": 2022
+    }
+   ]
+  },
+  {
+   "id": "Q1254",
+   "name": "Kofi Annan",
+   "born": "GHA",
+   "prizes": [
+    {
+     "prize": "peace",
+     "year": 2001
+    }
+   ]
+  },
+  {
+   "id": "Q295869",
+   "name": "Lee Hartwell",
+   "born": "USA",
+   "prizes": [
+    {
+     "prize": "medicine",
+     "year": 2001
+    }
+   ]
+  },
+  {
+   "id": "Q157245",
+   "name": "Michael Spence",
+   "born": "USA",
+   "prizes": [
+    {
+     "prize": "economics",
+     "year": 2001
+    }
+   ]
+  },
+  {
+   "id": "Q219716",
+   "name": "Paul Nurse",
+   "born": "GBR",
+   "prizes": [
+    {
+     "prize": "medicine",
+     "year": 2001
+    }
+   ]
+  },
+  {
+   "id": "Q157210",
+   "name": "Ryōji Noyori",
+   "born": "JPN",
+   "prizes": [
+    {
+     "prize": "chemistry",
+     "year": 2001
+    }
+   ]
+  },
+  {
+   "id": "Q309977",
+   "name": "Tim Hunt",
+   "born": "GBR",
+   "prizes": [
+    {
+     "prize": "medicine",
+     "year": 2001
+    }
+   ]
+  },
+  {
+   "id": "Q44593",
+   "name": "V. S. Naipaul",
+   "born": "TTO",
+   "prizes": [
+    {
+     "prize": "literature",
+     "year": 2001
+    }
+   ]
+  },
+  {
+   "id": "Q110947",
+   "name": "William Standish Knowles",
+   "born": "USA",
+   "prizes": [
+    {
+     "prize": "chemistry",
+     "year": 2001
+    }
+   ]
+  },
+  {
+   "id": "Q76462",
+   "name": "Wolfgang Ketterle",
+   "born": "DEU",
+   "prizes": [
+    {
+     "prize": "physics",
+     "year": 2001
+    }
+   ]
+  },
+  {
+   "id": "Q233950",
+   "name": "Daniel Kahneman",
+   "born": "ISR",
+   "prizes": [
+    {
+     "prize": "economics",
+     "year": 2002
+    }
+   ]
+  },
+  {
+   "id": "Q295659",
+   "name": "H. Robert Horvitz",
+   "born": "USA",
+   "prizes": [
+    {
+     "prize": "medicine",
+     "year": 2002
+    }
+   ]
+  },
+  {
+   "id": "Q47755",
+   "name": "Imre Kertész",
+   "born": "HUN",
+   "prizes": [
+    {
+     "prize": "literature",
+     "year": 2002
+    }
+   ]
+  },
+  {
+   "id": "Q23685",
+   "name": "Jimmy Carter",
+   "born": "USA",
+   "prizes": [
+    {
+     "prize": "peace",
+     "year": 2002
+    }
+   ]
+  },
+  {
+   "id": "Q106738",
+   "name": "John Fenn",
+   "born": "USA",
+   "prizes": [
+    {
+     "prize": "chemistry",
+     "year": 2002
+    }
+   ]
+  },
+  {
+   "id": "Q271532",
+   "name": "John Sulston",
+   "born": "GBR",
+   "prizes": [
+    {
+     "prize": "medicine",
+     "year": 2002
+    }
+   ]
+  },
+  {
+   "id": "Q110963",
+   "name": "Koichi Tanaka",
+   "born": "JPN",
+   "prizes": [
+    {
+     "prize": "chemistry",
+     "year": 2002
+    }
+   ]
+  },
+  {
+   "id": "Q110957",
+   "name": "Kurt Wüthrich",
+   "born": "CHE",
+   "prizes": [
+    {
+     "prize": "chemistry",
+     "year": 2002
+    }
+   ]
+  },
+  {
+   "id": "Q155773",
+   "name": "Masatoshi Koshiba",
+   "born": "JPN",
+   "prizes": [
+    {
+     "prize": "physics",
+     "year": 2002
+    }
+   ]
+  },
+  {
+   "id": "Q175519",
+   "name": "Raymond Davis Jr.",
+   "born": "USA",
+   "prizes": [
+    {
+     "prize": "physics",
+     "year": 2002
+    }
+   ]
+  },
+  {
+   "id": "Q186481",
+   "name": "Riccardo Giacconi",
+   "born": "ITA",
+   "prizes": [
+    {
+     "prize": "physics",
+     "year": 2002
+    }
+   ]
+  },
+  {
+   "id": "Q234463",
+   "name": "Sydney Brenner",
+   "born": "ZAF",
+   "prizes": [
+    {
+     "prize": "medicine",
+     "year": 2002
+    }
+   ]
+  },
+  {
+   "id": "Q295717",
+   "name": "Vernon L. Smith",
+   "born": "USA",
+   "prizes": [
+    {
+     "prize": "economics",
+     "year": 2002
+    }
+   ]
+  },
+  {
+   "id": "Q188128",
+   "name": "Alexei Abrikosov",
+   "born": "RUS",
+   "prizes": [
+    {
+     "prize": "physics",
+     "year": 2003
+    }
+   ]
+  },
+  {
+   "id": "Q192718",
+   "name": "Anthony James Leggett",
+   "born": "GBR",
+   "prizes": [
+    {
+     "prize": "physics",
+     "year": 2003
+    }
+   ]
+  },
+  {
+   "id": "Q312575",
+   "name": "Clive Granger",
+   "born": "GBR",
+   "prizes": [
+    {
+     "prize": "economics",
+     "year": 2003
+    }
+   ]
+  },
+  {
+   "id": "Q43293",
+   "name": "J. M. Coetzee",
+   "born": "ZAF",
+   "prizes": [
+    {
+     "prize": "literature",
+     "year": 2003
+    }
+   ]
+  },
+  {
+   "id": "Q106547",
+   "name": "Paul Lauterbur",
+   "born": "USA",
+   "prizes": [
+    {
+     "prize": "medicine",
+     "year": 2003
+    }
+   ]
+  },
+  {
+   "id": "Q102250",
+   "name": "Peter Agre",
+   "born": "USA",
+   "prizes": [
+    {
+     "prize": "chemistry",
+     "year": 2003
+    }
+   ]
+  },
+  {
+   "id": "Q243601",
+   "name": "Peter Mansfield",
+   "born": "GBR",
+   "prizes": [
+    {
+     "prize": "medicine",
+     "year": 2003
+    }
+   ]
+  },
+  {
+   "id": "Q295653",
+   "name": "Robert F. Engle",
+   "born": "USA",
+   "prizes": [
+    {
+     "prize": "economics",
+     "year": 2003
+    }
+   ]
+  },
+  {
+   "id": "Q211482",
+   "name": "Roderick MacKinnon",
+   "born": "USA",
+   "prizes": [
+    {
+     "prize": "chemistry",
+     "year": 2003
+    }
+   ]
+  },
+  {
+   "id": "Q131152",
+   "name": "Shirin Ebadi",
+   "female": 1,
+   "born": "IRN",
+   "prizes": [
+    {
+     "prize": "peace",
+     "year": 2003
+    }
+   ]
+  },
+  {
+   "id": "Q104668",
+   "name": "Vitaly Ginzburg",
+   "born": "RUS",
+   "prizes": [
+    {
+     "prize": "physics",
+     "year": 2003
+    }
+   ]
+  },
+  {
+   "id": "Q233205",
+   "name": "Aaron Ciechanover",
+   "born": "ISR",
+   "prizes": [
+    {
+     "prize": "chemistry",
+     "year": 2004
+    }
+   ]
+  },
+  {
+   "id": "Q232302",
+   "name": "Avram Hershko",
+   "born": "HUN",
+   "prizes": [
+    {
+     "prize": "chemistry",
+     "year": 2004
+    }
+   ]
+  },
+  {
+   "id": "Q40262",
+   "name": "David Gross",
+   "born": "USA",
+   "prizes": [
+    {
+     "prize": "physics",
+     "year": 2004
+    }
+   ]
+  },
+  {
+   "id": "Q312585",
+   "name": "Edward C. Prescott",
+   "born": "USA",
+   "prizes": [
+    {
+     "prize": "economics",
+     "year": 2004
+    }
+   ]
+  },
+  {
+   "id": "Q47243",
+   "name": "Elfriede Jelinek",
+   "female": 1,
+   "born": "AUT",
+   "prizes": [
+    {
+     "prize": "literature",
+     "year": 2004
+    }
+   ]
+  },
+  {
+   "id": "Q211097",
+   "name": "Finn E. Kydland",
+   "born": "NOR",
+   "prizes": [
+    {
+     "prize": "economics",
+     "year": 2004
+    }
+   ]
+  },
+  {
+   "id": "Q107450",
+   "name": "Frank Wilczek",
+   "born": "USA",
+   "prizes": [
+    {
+     "prize": "physics",
+     "year": 2004
+    }
+   ]
+  },
+  {
+   "id": "Q107407",
+   "name": "Hugh David Politzer",
+   "born": "USA",
+   "prizes": [
+    {
+     "prize": "physics",
+     "year": 2004
+    }
+   ]
+  },
+  {
+   "id": "Q230652",
+   "name": "Irwin Rose",
+   "born": "USA",
+   "prizes": [
+    {
+     "prize": "chemistry",
+     "year": 2004
+    }
+   ]
+  },
+  {
+   "id": "Q200136",
+   "name": "Linda B. Buck",
+   "female": 1,
+   "born": "USA",
+   "prizes": [
+    {
+     "prize": "medicine",
+     "year": 2004
+    }
+   ]
+  },
+  {
+   "id": "Q211940",
+   "name": "Richard Axel",
+   "born": "USA",
+   "prizes": [
+    {
+     "prize": "medicine",
+     "year": 2004
+    }
+   ]
+  },
+  {
+   "id": "Q46795",
+   "name": "Wangari Muta Maathai",
+   "female": 1,
+   "born": "KEN",
+   "prizes": [
+    {
+     "prize": "peace",
+     "year": 2004
+    }
+   ]
+  },
+  {
+   "id": "Q202136",
+   "name": "Barry Marshall",
+   "born": "AUS",
+   "prizes": [
+    {
+     "prize": "medicine",
+     "year": 2005
+    }
+   ]
+  },
+  {
+   "id": "Q41042",
+   "name": "Harold Pinter",
+   "born": "GBR",
+   "prizes": [
+    {
+     "prize": "literature",
+     "year": 2005
+    }
+   ]
+  },
+  {
+   "id": "Q206390",
+   "name": "John L. Hall",
+   "born": "USA",
+   "prizes": [
+    {
+     "prize": "physics",
+     "year": 2005
+    }
+   ]
+  },
+  {
+   "id": "Q133308",
+   "name": "Mohamed ElBaradei",
+   "born": "EGY",
+   "prizes": [
+    {
+     "prize": "peace",
+     "year": 2005
+    }
+   ]
+  },
+  {
+   "id": "Q202159",
+   "name": "Richard R. Schrock",
+   "born": "USA",
+   "prizes": [
+    {
+     "prize": "chemistry",
+     "year": 2005
+    }
+   ]
+  },
+  {
+   "id": "Q157235",
+   "name": "Robert Aumann",
+   "born": "DEU",
+   "prizes": [
+    {
+     "prize": "economics",
+     "year": 2005
+    }
+   ]
+  },
+  {
+   "id": "Q202140",
+   "name": "Robert H. Grubbs",
+   "born": "USA",
+   "prizes": [
+    {
+     "prize": "chemistry",
+     "year": 2005
+    }
+   ]
+  },
+  {
+   "id": "Q208670",
+   "name": "Robin Warren",
+   "born": "AUS",
+   "prizes": [
+    {
+     "prize": "medicine",
+     "year": 2005
+    }
+   ]
+  },
+  {
+   "id": "Q64188",
+   "name": "Roy J. Glauber",
+   "born": "USA",
+   "prizes": [
+    {
+     "prize": "physics",
+     "year": 2005
+    }
+   ]
+  },
+  {
+   "id": "Q71013",
+   "name": "Theodor W. Hänsch",
+   "born": "DEU",
+   "prizes": [
+    {
+     "prize": "physics",
+     "year": 2005
+    }
+   ]
+  },
+  {
+   "id": "Q206460",
+   "name": "Thomas Schelling",
+   "born": "USA",
+   "prizes": [
+    {
+     "prize": "economics",
+     "year": 2005
+    }
+   ]
+  },
+  {
+   "id": "Q202146",
+   "name": "Yves Chauvin",
+   "born": "BEL",
+   "prizes": [
+    {
+     "prize": "chemistry",
+     "year": 2005
+    }
+   ]
+  },
+  {
+   "id": "Q202152",
+   "name": "Andrew Fire",
+   "born": "USA",
+   "prizes": [
+    {
+     "prize": "medicine",
+     "year": 2006
+    }
+   ]
+  },
+  {
+   "id": "Q206455",
+   "name": "Craig Mello",
+   "born": "USA",
+   "prizes": [
+    {
+     "prize": "medicine",
+     "year": 2006
+    }
+   ]
+  },
+  {
+   "id": "Q192566",
+   "name": "Edmund Phelps",
+   "born": "USA",
+   "prizes": [
+    {
+     "prize": "economics",
+     "year": 2006
+    }
+   ]
+  },
+  {
+   "id": "Q179572",
+   "name": "George F. Smoot",
+   "born": "USA",
+   "prizes": [
+    {
+     "prize": "physics",
+     "year": 2006
+    }
+   ]
+  },
+  {
+   "id": "Q104651",
+   "name": "John C. Mather",
+   "born": "USA",
+   "prizes": [
+    {
+     "prize": "physics",
+     "year": 2006
+    }
+   ]
+  },
+  {
+   "id": "Q43969",
+   "name": "Muhammad Yunus",
+   "born": "BGD",
+   "prizes": [
+    {
+     "prize": "peace",
+     "year": 2006
+    }
+   ]
+  },
+  {
+   "id": "Q241248",
+   "name": "Orhan Pamuk",
+   "born": "TUR",
+   "prizes": [
+    {
+     "prize": "literature",
+     "year": 2006
+    }
+   ]
+  },
+  {
+   "id": "Q170676",
+   "name": "Roger D. Kornberg",
+   "born": "USA",
+   "prizes": [
+    {
+     "prize": "chemistry",
+     "year": 2006
+    }
+   ]
+  },
+  {
+   "id": "Q19673",
+   "name": "Al Gore",
+   "born": "USA",
+   "prizes": [
+    {
+     "prize": "peace",
+     "year": 2007
+    }
+   ]
+  },
+  {
+   "id": "Q153219",
+   "name": "Albert Fert",
+   "born": "FRA",
+   "prizes": [
+    {
+     "prize": "physics",
+     "year": 2007
+    }
+   ]
+  },
+  {
+   "id": "Q40874",
+   "name": "Doris Lessing",
+   "female": 1,
+   "born": "IRN",
+   "prizes": [
+    {
+     "prize": "literature",
+     "year": 2007
+    }
+   ]
+  },
+  {
+   "id": "Q233051",
+   "name": "Eric Maskin",
+   "born": "USA",
+   "prizes": [
+    {
+     "prize": "economics",
+     "year": 2007
+    }
+   ]
+  },
+  {
+   "id": "Q60066",
+   "name": "Gerhard Ertl",
+   "born": "DEU",
+   "prizes": [
+    {
+     "prize": "chemistry",
+     "year": 2007
+    }
+   ]
+  },
+  {
+   "id": "Q157262",
+   "name": "Leonid Hurwicz",
+   "born": "RUS",
+   "prizes": [
+    {
+     "prize": "economics",
+     "year": 2007
+    }
+   ]
+  },
+  {
+   "id": "Q215574",
+   "name": "Mario Capecchi",
+   "born": "ITA",
+   "prizes": [
+    {
+     "prize": "medicine",
+     "year": 2007
+    }
+   ]
+  },
+  {
+   "id": "Q207719",
+   "name": "Martin Evans",
+   "born": "GBR",
+   "prizes": [
+    {
+     "prize": "medicine",
+     "year": 2007
+    }
+   ]
+  },
+  {
+   "id": "Q216318",
+   "name": "Oliver Smithies",
+   "born": "GBR",
+   "prizes": [
+    {
+     "prize": "medicine",
+     "year": 2007
+    }
+   ]
+  },
+  {
+   "id": "Q57120",
+   "name": "Peter Grünberg",
+   "born": "CZE",
+   "prizes": [
+    {
+     "prize": "physics",
+     "year": 2007
+    }
+   ]
+  },
+  {
+   "id": "Q232949",
+   "name": "Roger Myerson",
+   "born": "USA",
+   "prizes": [
+    {
+     "prize": "economics",
+     "year": 2007
+    }
+   ]
+  },
+  {
+   "id": "Q103844",
+   "name": "Françoise Barré-Sinoussi",
+   "female": 1,
+   "born": "FRA",
+   "prizes": [
+    {
+     "prize": "medicine",
+     "year": 2008
+    }
+   ]
+  },
+  {
+   "id": "Q75847",
+   "name": "Harald zur Hausen",
+   "born": "DEU",
+   "prizes": [
+    {
+     "prize": "medicine",
+     "year": 2008
+    }
+   ]
+  },
+  {
+   "id": "Q42037",
+   "name": "Jean-Marie Gustave Le Clézio",
+   "born": "FRA",
+   "prizes": [
+    {
+     "prize": "literature",
+     "year": 2008
+    }
+   ]
+  },
+  {
+   "id": "Q103598",
+   "name": "Luc Montagnier",
+   "born": "FRA",
+   "prizes": [
+    {
+     "prize": "medicine",
+     "year": 2008
+    }
+   ]
+  },
+  {
+   "id": "Q202164",
+   "name": "Makoto Kobayashi",
+   "born": "JPN",
+   "prizes": [
+    {
+     "prize": "physics",
+     "year": 2008
+    }
+   ]
+  },
+  {
+   "id": "Q106699",
+   "name": "Martin Chalfie",
+   "born": "USA",
+   "prizes": [
+    {
+     "prize": "chemistry",
+     "year": 2008
+    }
+   ]
+  },
+  {
+   "id": "Q29230",
+   "name": "Martti Ahtisaari",
+   "born": "RUS",
+   "prizes": [
+    {
+     "prize": "peace",
+     "year": 2008
+    }
+   ]
+  },
+  {
+   "id": "Q205345",
+   "name": "Osamu Shimomura",
+   "born": "JPN",
+   "prizes": [
+    {
+     "prize": "chemistry",
+     "year": 2008
+    }
+   ]
+  },
+  {
+   "id": "Q131112",
+   "name": "Paul Krugman",
+   "born": "USA",
+   "prizes": [
+    {
+     "prize": "economics",
+     "year": 2008
+    }
+   ]
+  },
+  {
+   "id": "Q200470",
+   "name": "Roger Y. Tsien",
+   "born": "USA",
+   "prizes": [
+    {
+     "prize": "chemistry",
+     "year": 2008
+    }
+   ]
+  },
+  {
+   "id": "Q202168",
+   "name": "Toshihide Maskawa",
+   "born": "JPN",
+   "prizes": [
+    {
+     "prize": "physics",
+     "year": 2008
+    }
+   ]
+  },
+  {
+   "id": "Q188120",
+   "name": "Yoichiro Nambu",
+   "born": "JPN",
+   "prizes": [
+    {
+     "prize": "physics",
+     "year": 2008
+    }
+   ]
+  },
+  {
+   "id": "Q7426",
+   "name": "Ada Yonath",
+   "female": 1,
+   "born": "ISR",
+   "prizes": [
+    {
+     "prize": "chemistry",
+     "year": 2009
+    }
+   ]
+  },
+  {
+   "id": "Q76",
+   "name": "Barack Obama",
+   "born": "USA",
+   "prizes": [
+    {
+     "prize": "peace",
+     "year": 2009
+    }
+   ]
+  },
+  {
+   "id": "Q26322",
+   "name": "Carol Greider",
+   "female": 1,
+   "born": "USA",
+   "prizes": [
+    {
+     "prize": "medicine",
+     "year": 2009
+    }
+   ]
+  },
+  {
+   "id": "Q16389",
+   "name": "Charles K. Kao",
+   "born": "CHN",
+   "prizes": [
+    {
+     "prize": "physics",
+     "year": 2009
+    }
+   ]
+  },
+  {
+   "id": "Q153761",
+   "name": "Elinor Ostrom",
+   "female": 1,
+   "born": "USA",
+   "prizes": [
+    {
+     "prize": "economics",
+     "year": 2009
+    }
+   ]
+  },
+  {
+   "id": "Q26321",
+   "name": "Elizabeth Blackburn",
+   "female": 1,
+   "born": "AUS",
+   "prizes": [
+    {
+     "prize": "medicine",
+     "year": 2009
+    }
+   ]
+  },
+  {
+   "id": "Q76373",
+   "name": "George E. Smith",
+   "born": "USA",
+   "prizes": [
+    {
+     "prize": "physics",
+     "year": 2009
+    }
+   ]
+  },
+  {
+   "id": "Q38049",
+   "name": "Herta Müller",
+   "female": 1,
+   "born": "ROU",
+   "prizes": [
+    {
+     "prize": "literature",
+     "year": 2009
+    }
+   ]
+  },
+  {
+   "id": "Q104600",
+   "name": "Jack Szostak",
+   "born": "GBR",
+   "prizes": [
+    {
+     "prize": "medicine",
+     "year": 2009
+    }
+   ]
+  },
+  {
+   "id": "Q232062",
+   "name": "Oliver E. Williamson",
+   "born": "USA",
+   "prizes": [
+    {
+     "prize": "economics",
+     "year": 2009
+    }
+   ]
+  },
+  {
+   "id": "Q109559",
+   "name": "Thomas A. Steitz",
+   "born": "USA",
+   "prizes": [
+    {
+     "prize": "chemistry",
+     "year": 2009
+    }
+   ]
+  },
+  {
+   "id": "Q60061",
+   "name": "Venkatraman Ramakrishnan",
+   "born": "IND",
+   "prizes": [
+    {
+     "prize": "chemistry",
+     "year": 2009
+    }
+   ]
+  },
+  {
+   "id": "Q73058",
+   "name": "Willard Boyle",
+   "born": "CAN",
+   "prizes": [
+    {
+     "prize": "physics",
+     "year": 2009
+    }
+   ]
+  },
+  {
+   "id": "Q105949",
+   "name": "Akira Suzuki",
+   "born": "JPN",
+   "prizes": [
+    {
+     "prize": "chemistry",
+     "year": 2010
+    }
+   ]
+  },
+  {
+   "id": "Q104104",
+   "name": "Andre Geim",
+   "born": "RUS",
+   "prizes": [
+    {
+     "prize": "physics",
+     "year": 2010
+    }
+   ]
+  },
+  {
+   "id": "Q109582",
+   "name": "Christopher A. Pissarides",
+   "born": "CYP",
+   "prizes": [
+    {
+     "prize": "economics",
+     "year": 2010
+    }
+   ]
+  },
+  {
+   "id": "Q109721",
+   "name": "Dale T. Mortensen",
+   "born": "USA",
+   "prizes": [
+    {
+     "prize": "economics",
+     "year": 2010
+    }
+   ]
+  },
+  {
+   "id": "Q105927",
+   "name": "Ei-ichi Negishi",
+   "born": "CHN",
+   "prizes": [
+    {
+     "prize": "chemistry",
+     "year": 2010
+    }
+   ]
+  },
+  {
+   "id": "Q106494",
+   "name": "Konstantin Novoselov",
+   "born": "RUS",
+   "prizes": [
+    {
+     "prize": "physics",
+     "year": 2010
+    }
+   ]
+  },
+  {
+   "id": "Q41617",
+   "name": "Liu Xiaobo",
+   "born": "CHN",
+   "prizes": [
+    {
+     "prize": "peace",
+     "year": 2010
+    }
+   ]
+  },
+  {
+   "id": "Q39803",
+   "name": "Mario Vargas Llosa",
+   "born": "PER",
+   "prizes": [
+    {
+     "prize": "literature",
+     "year": 2010
+    }
+   ]
+  },
+  {
+   "id": "Q109570",
+   "name": "Peter Diamond",
+   "born": "USA",
+   "prizes": [
+    {
+     "prize": "economics",
+     "year": 2010
+    }
+   ]
+  },
+  {
+   "id": "Q106471",
+   "name": "Richard F. Heck",
+   "born": "USA",
+   "prizes": [
+    {
+     "prize": "chemistry",
+     "year": 2010
+    }
+   ]
+  },
+  {
+   "id": "Q104913",
+   "name": "Robert Edwards",
+   "born": "GBR",
+   "prizes": [
+    {
+     "prize": "medicine",
+     "year": 2010
+    }
+   ]
+  },
+  {
+   "id": "Q106454",
+   "name": "Adam Riess",
+   "born": "USA",
+   "prizes": [
+    {
+     "prize": "physics",
+     "year": 2011
+    }
+   ]
+  },
+  {
+   "id": "Q201452",
+   "name": "Brian Schmidt",
+   "born": "USA",
+   "prizes": [
+    {
+     "prize": "physics",
+     "year": 2011
+    }
+   ]
+  },
+  {
+   "id": "Q104592",
+   "name": "Bruce Beutler",
+   "born": "USA",
+   "prizes": [
+    {
+     "prize": "medicine",
+     "year": 2011
+    }
+   ]
+  },
+  {
+   "id": "Q109737",
+   "name": "Christopher A. Sims",
+   "born": "USA",
+   "prizes": [
+    {
+     "prize": "economics",
+     "year": 2011
+    }
+   ]
+  },
+  {
+   "id": "Q44111",
+   "name": "Dan Shechtman",
+   "born": "ISR",
+   "prizes": [
+    {
+     "prize": "chemistry",
+     "year": 2011
+    }
+   ]
+  },
+  {
+   "id": "Q43179",
+   "name": "Ellen Johnson Sirleaf",
+   "female": 1,
+   "born": "LBR",
+   "prizes": [
+    {
+     "prize": "peace",
+     "year": 2011
+    }
+   ]
+  },
+  {
+   "id": "Q105605",
+   "name": "Jules A. Hoffmann",
+   "born": "LUX",
+   "prizes": [
+    {
+     "prize": "medicine",
+     "year": 2011
+    }
+   ]
+  },
+  {
+   "id": "Q107037",
+   "name": "Leymah Gbowee",
+   "female": 1,
+   "born": "LBR",
+   "prizes": [
+    {
+     "prize": "peace",
+     "year": 2011
+    }
+   ]
+  },
+  {
+   "id": "Q105494",
+   "name": "Ralph Steinman",
+   "born": "CAN",
+   "prizes": [
+    {
+     "prize": "medicine",
+     "year": 2011
+    }
+   ]
+  },
+  {
+   "id": "Q106949",
+   "name": "Saul Perlmutter",
+   "born": "USA",
+   "prizes": [
+    {
+     "prize": "physics",
+     "year": 2011
+    }
+   ]
+  },
+  {
+   "id": "Q104622",
+   "name": "Tawakkol Karman",
+   "female": 1,
+   "born": "YEM",
+   "prizes": [
+    {
+     "prize": "peace",
+     "year": 2011
+    }
+   ]
+  },
+  {
+   "id": "Q107964",
+   "name": "Thomas J. Sargent",
+   "born": "USA",
+   "prizes": [
+    {
+     "prize": "economics",
+     "year": 2011
+    }
+   ]
+  },
+  {
+   "id": "Q42122",
+   "name": "Tomas Tranströmer",
+   "born": "SWE",
+   "prizes": [
+    {
+     "prize": "literature",
+     "year": 2011
+    }
+   ]
+  },
+  {
+   "id": "Q28542",
+   "name": "Alvin Eliot Roth",
+   "born": "USA",
+   "prizes": [
+    {
+     "prize": "economics",
+     "year": 2012
+    }
+   ]
+  },
+  {
+   "id": "Q80907",
+   "name": "Brian Kobilka",
+   "born": "USA",
+   "prizes": [
+    {
+     "prize": "chemistry",
+     "year": 2012
+    }
+   ]
+  },
+  {
+   "id": "Q61045",
+   "name": "David J. Wineland",
+   "born": "USA",
+   "prizes": [
+    {
+     "prize": "physics",
+     "year": 2012
+    }
+   ]
+  },
+  {
+   "id": "Q81218",
+   "name": "John Gurdon",
+   "born": "GBR",
+   "prizes": [
+    {
+     "prize": "medicine",
+     "year": 2012
+    }
+   ]
+  },
+  {
+   "id": "Q244739",
+   "name": "Lloyd Shapley",
+   "born": "USA",
+   "prizes": [
+    {
+     "prize": "economics",
+     "year": 2012
+    }
+   ]
+  },
+  {
+   "id": "Q8998",
+   "name": "Mo Yan",
+   "born": "CHN",
+   "prizes": [
+    {
+     "prize": "literature",
+     "year": 2012
+    }
+   ]
+  },
+  {
+   "id": "Q80910",
+   "name": "Robert Lefkowitz",
+   "born": "USA",
+   "prizes": [
+    {
+     "prize": "chemistry",
+     "year": 2012
+    }
+   ]
+  },
+  {
+   "id": "Q109588",
+   "name": "Serge Haroche",
+   "born": "MAR",
+   "prizes": [
+    {
+     "prize": "physics",
+     "year": 2012
+    }
+   ]
+  },
+  {
+   "id": "Q80917",
+   "name": "Shinya Yamanaka",
+   "born": "JPN",
+   "prizes": [
+    {
+     "prize": "medicine",
+     "year": 2012
+    }
+   ]
+  },
+  {
+   "id": "Q234819",
+   "name": "Alice Munro",
+   "female": 1,
+   "born": "CAN",
+   "prizes": [
+    {
+     "prize": "literature",
+     "year": 2013
+    }
+   ]
+  },
+  {
+   "id": "Q4790366",
+   "name": "Arieh Warshel",
+   "born": "ISR",
+   "prizes": [
+    {
+     "prize": "chemistry",
+     "year": 2013
+    }
+   ]
+  },
+  {
+   "id": "Q359317",
+   "name": "Eugene Fama",
+   "born": "USA",
+   "prizes": [
+    {
+     "prize": "economics",
+     "year": 2013
+    }
+   ]
+  },
+  {
+   "id": "Q151746",
+   "name": "François Englert",
+   "born": "BEL",
+   "prizes": [
+    {
+     "prize": "physics",
+     "year": 2013
+    }
+   ]
+  },
+  {
+   "id": "Q444270",
+   "name": "James Rothman",
+   "born": "USA",
+   "prizes": [
+    {
+     "prize": "medicine",
+     "year": 2013
+    }
+   ]
+  },
+  {
+   "id": "Q1386049",
+   "name": "Lars Peter Hansen",
+   "born": "USA",
+   "prizes": [
+    {
+     "prize": "economics",
+     "year": 2013
+    }
+   ]
+  },
+  {
+   "id": "Q903471",
+   "name": "Martin Karplus",
+   "born": "AUT",
+   "prizes": [
+    {
+     "prize": "chemistry",
+     "year": 2013
+    }
+   ]
+  },
+  {
+   "id": "Q6832227",
+   "name": "Michael Levitt",
+   "born": "ZAF",
+   "prizes": [
+    {
+     "prize": "chemistry",
+     "year": 2013
+    }
+   ]
+  },
+  {
+   "id": "Q192112",
+   "name": "Peter Higgs",
+   "born": "GBR",
+   "prizes": [
+    {
+     "prize": "physics",
+     "year": 2013
+    }
+   ]
+  },
+  {
+   "id": "Q740638",
+   "name": "Randy Schekman",
+   "born": "USA",
+   "prizes": [
+    {
+     "prize": "medicine",
+     "year": 2013
+    }
+   ]
+  },
+  {
+   "id": "Q338151",
+   "name": "Robert J. Shiller",
+   "born": "USA",
+   "prizes": [
+    {
+     "prize": "economics",
+     "year": 2013
+    }
+   ]
+  },
+  {
+   "id": "Q97270",
+   "name": "Thomas C. Südhof",
+   "born": "DEU",
+   "prizes": [
+    {
+     "prize": "medicine",
+     "year": 2013
+    }
+   ]
+  },
+  {
+   "id": "Q5341373",
+   "name": "Edvard Moser",
+   "born": "NOR",
+   "prizes": [
+    {
+     "prize": "medicine",
+     "year": 2014
+    }
+   ]
+  },
+  {
+   "id": "Q1351105",
+   "name": "Eric Betzig",
+   "born": "USA",
+   "prizes": [
+    {
+     "prize": "chemistry",
+     "year": 2014
+    }
+   ]
+  },
+  {
+   "id": "Q11443689",
+   "name": "Hiroshi Amano",
+   "born": "JPN",
+   "prizes": [
+    {
+     "prize": "physics",
+     "year": 2014
+    }
+   ]
+  },
+  {
+   "id": "Q1673706",
+   "name": "Isamu Akasaki",
+   "born": "JPN",
+   "prizes": [
+    {
+     "prize": "physics",
+     "year": 2014
+    }
+   ]
+  },
+  {
+   "id": "Q173994",
+   "name": "Jean Tirole",
+   "born": "FRA",
+   "prizes": [
+    {
+     "prize": "economics",
+     "year": 2014
+    }
+   ]
+  },
+  {
+   "id": "Q1701279",
+   "name": "John O'Keefe",
+   "born": "USA",
+   "prizes": [
+    {
+     "prize": "medicine",
+     "year": 2014
+    }
+   ]
+  },
+  {
+   "id": "Q3442375",
+   "name": "Kailash Satyarthi",
+   "born": "IND",
+   "prizes": [
+    {
+     "prize": "peace",
+     "year": 2014
+    }
+   ]
+  },
+  {
+   "id": "Q32732",
+   "name": "Malala Yousafzai",
+   "female": 1,
+   "born": "PAK",
+   "prizes": [
+    {
+     "prize": "peace",
+     "year": 2014
+    }
+   ]
+  },
+  {
+   "id": "Q6796222",
+   "name": "May-Britt Moser",
+   "female": 1,
+   "born": "NOR",
+   "prizes": [
+    {
+     "prize": "medicine",
+     "year": 2014
+    }
+   ]
+  },
+  {
+   "id": "Q222944",
+   "name": "Patrick Modiano",
+   "born": "FRA",
+   "prizes": [
+    {
+     "prize": "literature",
+     "year": 2014
+    }
+   ]
+  },
+  {
+   "id": "Q730065",
+   "name": "Shuji Nakamura",
+   "born": "JPN",
+   "prizes": [
+    {
+     "prize": "physics",
+     "year": 2014
+    }
+   ]
+  },
+  {
+   "id": "Q91410",
+   "name": "Stefan Hell",
+   "born": "ROU",
+   "prizes": [
+    {
+     "prize": "chemistry",
+     "year": 2014
+    }
+   ]
+  },
+  {
+   "id": "Q1387059",
+   "name": "William E. Moerner",
+   "born": "USA",
+   "prizes": [
+    {
+     "prize": "chemistry",
+     "year": 2014
+    }
+   ]
+  },
+  {
+   "id": "Q204078",
+   "name": "Angus Deaton",
+   "born": "GBR",
+   "prizes": [
+    {
+     "prize": "economics",
+     "year": 2015
+    }
+   ]
+  },
+  {
+   "id": "Q710597",
+   "name": "Arthur B. McDonald",
+   "born": "CAN",
+   "prizes": [
+    {
+     "prize": "physics",
+     "year": 2015
+    }
+   ]
+  },
+  {
+   "id": "Q15118973",
+   "name": "Aziz Sancar",
+   "born": "TUR",
+   "prizes": [
+    {
+     "prize": "chemistry",
+     "year": 2015
+    }
+   ]
+  },
+  {
+   "id": "Q7151888",
+   "name": "Paul L. Modrich",
+   "born": "USA",
+   "prizes": [
+    {
+     "prize": "chemistry",
+     "year": 2015
+    }
+   ]
+  },
+  {
+   "id": "Q21061207",
+   "name": "Satoshi Ōmura",
+   "born": "JPN",
+   "prizes": [
+    {
+     "prize": "medicine",
+     "year": 2015
+    }
+   ]
+  },
+  {
+   "id": "Q274334",
+   "name": "Svetlana Alexievich",
+   "female": 1,
+   "born": "UKR",
+   "prizes": [
+    {
+     "prize": "literature",
+     "year": 2015
+    }
+   ]
+  },
+  {
+   "id": "Q11538917",
+   "name": "Takaaki Kajita",
+   "born": "JPN",
+   "prizes": [
+    {
+     "prize": "physics",
+     "year": 2015
+    }
+   ]
+  },
+  {
+   "id": "Q1886068",
+   "name": "Tomas Lindahl",
+   "born": "SWE",
+   "prizes": [
+    {
+     "prize": "chemistry",
+     "year": 2015
+    }
+   ]
+  },
+  {
+   "id": "Q462843",
+   "name": "Tu Youyou",
+   "female": 1,
+   "born": "CHN",
+   "prizes": [
+    {
+     "prize": "medicine",
+     "year": 2015
+    }
+   ]
+  },
+  {
+   "id": "Q21061212",
+   "name": "William C. Campbell",
+   "born": "IRL",
+   "prizes": [
+    {
+     "prize": "medicine",
+     "year": 2015
+    }
+   ]
+  },
+  {
+   "id": "Q3259614",
+   "name": "Ben Feringa",
+   "born": "NLD",
+   "prizes": [
+    {
+     "prize": "chemistry",
+     "year": 2016
+    }
+   ]
+  },
+  {
+   "id": "Q354897",
+   "name": "Bengt Holmström",
+   "born": "FIN",
+   "prizes": [
+    {
+     "prize": "economics",
+     "year": 2016
+    }
+   ]
+  },
+  {
+   "id": "Q392",
+   "name": "Bob Dylan",
+   "born": "USA",
+   "prizes": [
+    {
+     "prize": "literature",
+     "year": 2016
+    }
+   ]
+  },
+  {
+   "id": "Q726394",
+   "name": "David J. Thouless",
+   "born": "GBR",
+   "prizes": [
+    {
+     "prize": "physics",
+     "year": 2016
+    }
+   ]
+  },
+  {
+   "id": "Q1002250",
+   "name": "Duncan Haldane",
+   "born": "GBR",
+   "prizes": [
+    {
+     "prize": "physics",
+     "year": 2016
+    }
+   ]
+  },
+  {
+   "id": "Q376243",
+   "name": "Fraser Stoddart",
+   "born": "GBR",
+   "prizes": [
+    {
+     "prize": "chemistry",
+     "year": 2016
+    }
+   ]
+  },
+  {
+   "id": "Q1700920",
+   "name": "J. Michael Kosterlitz",
+   "born": "GBR",
+   "prizes": [
+    {
+     "prize": "physics",
+     "year": 2016
+    }
+   ]
+  },
+  {
+   "id": "Q3169751",
+   "name": "Jean-Pierre Sauvage",
+   "born": "FRA",
+   "prizes": [
+    {
+     "prize": "chemistry",
+     "year": 2016
+    }
+   ]
+  },
+  {
+   "id": "Q57311",
+   "name": "Juan Manuel Santos",
+   "born": "COL",
+   "prizes": [
+    {
+     "prize": "peace",
+     "year": 2016
+    }
+   ]
+  },
+  {
+   "id": "Q432890",
+   "name": "Oliver Hart",
+   "born": "GBR",
+   "prizes": [
+    {
+     "prize": "economics",
+     "year": 2016
+    }
+   ]
+  },
+  {
+   "id": "Q8056214",
+   "name": "Yoshinori Ohsumi",
+   "born": "JPN",
+   "prizes": [
+    {
+     "prize": "medicine",
+     "year": 2016
+    }
+   ]
+  },
+  {
+   "id": "Q15900993",
+   "name": "Barry C. Barish",
+   "born": "USA",
+   "prizes": [
+    {
+     "prize": "physics",
+     "year": 2017
+    }
+   ]
+  },
+  {
+   "id": "Q41585344",
+   "name": "Jacques Dubochet",
+   "born": "CHE",
+   "prizes": [
+    {
+     "prize": "chemistry",
+     "year": 2017
+    }
+   ]
+  },
+  {
+   "id": "Q1686435",
+   "name": "Jeffrey C. Hall",
+   "born": "USA",
+   "prizes": [
+    {
+     "prize": "medicine",
+     "year": 2017
+    }
+   ]
+  },
+  {
+   "id": "Q28833112",
+   "name": "Joachim Frank",
+   "born": "DEU",
+   "prizes": [
+    {
+     "prize": "chemistry",
+     "year": 2017
+    }
+   ]
+  },
+  {
+   "id": "Q272855",
+   "name": "Kazuo Ishiguro",
+   "born": "JPN",
+   "prizes": [
+    {
+     "prize": "literature",
+     "year": 2017
+    }
+   ]
+  },
+  {
+   "id": "Q323320",
+   "name": "Kip S. Thorne",
+   "born": "USA",
+   "prizes": [
+    {
+     "prize": "physics",
+     "year": 2017
+    }
+   ]
+  },
+  {
+   "id": "Q1297741",
+   "name": "Michael Rosbash",
+   "born": "USA",
+   "prizes": [
+    {
+     "prize": "medicine",
+     "year": 2017
+    }
+   ]
+  },
+  {
+   "id": "Q1929672",
+   "name": "Michael W. Young",
+   "born": "USA",
+   "prizes": [
+    {
+     "prize": "medicine",
+     "year": 2017
+    }
+   ]
+  },
+  {
+   "id": "Q2128461",
+   "name": "Rainer Weiss",
+   "born": "DEU",
+   "prizes": [
+    {
+     "prize": "physics",
+     "year": 2017
+    }
+   ]
+  },
+  {
+   "id": "Q1678456",
+   "name": "Richard Henderson",
+   "born": "GBR",
+   "prizes": [
+    {
+     "prize": "chemistry",
+     "year": 2017
+    }
+   ]
+  },
+  {
+   "id": "Q371212",
+   "name": "Richard Thaler",
+   "born": "USA",
+   "prizes": [
+    {
+     "prize": "economics",
+     "year": 2017
+    }
+   ]
+  },
+  {
+   "id": "Q708472",
+   "name": "Arthur Ashkin",
+   "born": "USA",
+   "prizes": [
+    {
+     "prize": "physics",
+     "year": 2018
+    }
+   ]
+  },
+  {
+   "id": "Q1187542",
+   "name": "Denis Mukwege",
+   "born": "COD",
+   "prizes": [
+    {
+     "prize": "peace",
+     "year": 2018
+    }
+   ]
+  },
+  {
+   "id": "Q56855591",
+   "name": "Donna Strickland",
+   "female": 1,
+   "born": "CAN",
+   "prizes": [
+    {
+     "prize": "physics",
+     "year": 2018
+    }
+   ]
+  },
+  {
+   "id": "Q4273363",
+   "name": "Frances Arnold",
+   "female": 1,
+   "born": "USA",
+   "prizes": [
+    {
+     "prize": "chemistry",
+     "year": 2018
+    }
+   ]
+  },
+  {
+   "id": "Q56868017",
+   "name": "George Smith",
+   "born": "USA",
+   "prizes": [
+    {
+     "prize": "chemistry",
+     "year": 2018
+    }
+   ]
+  },
+  {
+   "id": "Q556543",
+   "name": "Gérard Mourou",
+   "born": "FRA",
+   "prizes": [
+    {
+     "prize": "physics",
+     "year": 2018
+    }
+   ]
+  },
+  {
+   "id": "Q1545000",
+   "name": "Greg Winter",
+   "born": "GBR",
+   "prizes": [
+    {
+     "prize": "chemistry",
+     "year": 2018
+    }
+   ]
+  },
+  {
+   "id": "Q6140731",
+   "name": "James P. Allison",
+   "born": "USA",
+   "prizes": [
+    {
+     "prize": "medicine",
+     "year": 2018
+    }
+   ]
+  },
+  {
+   "id": "Q22007112",
+   "name": "Nadia Murad",
+   "female": 1,
+   "born": "IRQ",
+   "prizes": [
+    {
+     "prize": "peace",
+     "year": 2018
+    }
+   ]
+  },
+  {
+   "id": "Q254032",
+   "name": "Olga Tokarczuk",
+   "female": 1,
+   "born": "POL",
+   "prizes": [
+    {
+     "prize": "literature",
+     "year": 2018
+    }
+   ]
+  },
+  {
+   "id": "Q509262",
+   "name": "Paul M. Romer",
+   "born": "USA",
+   "prizes": [
+    {
+     "prize": "economics",
+     "year": 2018
+    }
+   ]
+  },
+  {
+   "id": "Q2395341",
+   "name": "Tasuku Honjo",
+   "born": "JPN",
+   "prizes": [
+    {
+     "prize": "medicine",
+     "year": 2018
+    }
+   ]
+  },
+  {
+   "id": "Q562481",
+   "name": "William Nordhaus",
+   "born": "USA",
+   "prizes": [
+    {
+     "prize": "economics",
+     "year": 2018
+    }
+   ]
+  },
+  {
+   "id": "Q320578",
+   "name": "Abhijit Banerjee",
+   "born": "IND",
+   "prizes": [
+    {
+     "prize": "economics",
+     "year": 2019
+    }
+   ]
+  },
+  {
+   "id": "Q50365049",
+   "name": "Abiy Ahmed",
+   "born": "ETH",
+   "prizes": [
+    {
+     "prize": "peace",
+     "year": 2019
+    }
+   ]
+  },
+  {
+   "id": "Q4701206",
+   "name": "Akira Yoshino",
+   "born": "JPN",
+   "prizes": [
+    {
+     "prize": "chemistry",
+     "year": 2019
+    }
+   ]
+  },
+  {
+   "id": "Q124013",
+   "name": "Didier Queloz",
+   "born": "CHE",
+   "prizes": [
+    {
+     "prize": "physics",
+     "year": 2019
+    }
+   ]
+  },
+  {
+   "id": "Q434509",
+   "name": "Esther Duflo",
+   "female": 1,
+   "born": "FRA",
+   "prizes": [
+    {
+     "prize": "economics",
+     "year": 2019
+    }
+   ]
+  },
+  {
+   "id": "Q1545025",
+   "name": "Gregg L. Semenza",
+   "born": "USA",
+   "prizes": [
+    {
+     "prize": "medicine",
+     "year": 2019
+    }
+   ]
+  },
+  {
+   "id": "Q728331",
+   "name": "Jim Peebles",
+   "born": "CAN",
+   "prizes": [
+    {
+     "prize": "physics",
+     "year": 2019
+    }
+   ]
+  },
+  {
+   "id": "Q906529",
+   "name": "John B. Goodenough",
+   "born": "DEU",
+   "prizes": [
+    {
+     "prize": "chemistry",
+     "year": 2019
+    }
+   ]
+  },
+  {
+   "id": "Q285062",
+   "name": "M. Stanley Whittingham",
+   "born": "GBR",
+   "prizes": [
+    {
+     "prize": "chemistry",
+     "year": 2019
+    }
+   ]
+  },
+  {
+   "id": "Q1635006",
+   "name": "Michael Kremer",
+   "born": "USA",
+   "prizes": [
+    {
+     "prize": "economics",
+     "year": 2019
+    }
+   ]
+  },
+  {
+   "id": "Q123975",
+   "name": "Michel Mayor",
+   "born": "CHE",
+   "prizes": [
+    {
+     "prize": "physics",
+     "year": 2019
+    }
+   ]
+  },
+  {
+   "id": "Q44107",
+   "name": "Peter Handke",
+   "born": "AUT",
+   "prizes": [
+    {
+     "prize": "literature",
+     "year": 2019
+    }
+   ]
+  },
+  {
+   "id": "Q2075967",
+   "name": "Peter J. Ratcliffe",
+   "born": "GBR",
+   "prizes": [
+    {
+     "prize": "medicine",
+     "year": 2019
+    }
+   ]
+  },
+  {
+   "id": "Q1603351",
+   "name": "William G. Kaelin",
+   "born": "USA",
+   "prizes": [
+    {
+     "prize": "medicine",
+     "year": 2019
+    }
+   ]
+  },
+  {
+   "id": "Q493956",
+   "name": "Andrea M. Ghez",
+   "female": 1,
+   "born": "USA",
+   "prizes": [
+    {
+     "prize": "physics",
+     "year": 2020
+    }
+   ]
+  },
+  {
+   "id": "Q22669757",
+   "name": "Charles M. Rice",
+   "born": "USA",
+   "prizes": [
+    {
+     "prize": "medicine",
+     "year": 2020
+    }
+   ]
+  },
+  {
+   "id": "Q17280087",
+   "name": "Emmanuelle Charpentier",
+   "female": 1,
+   "born": "FRA",
+   "prizes": [
+    {
+     "prize": "chemistry",
+     "year": 2020
+    }
+   ]
+  },
+  {
+   "id": "Q5677307",
+   "name": "Harvey J. Alter",
+   "born": "USA",
+   "prizes": [
+    {
+     "prize": "medicine",
+     "year": 2020
+    }
+   ]
+  },
+  {
+   "id": "Q56068",
+   "name": "Jennifer Doudna",
+   "female": 1,
+   "born": "USA",
+   "prizes": [
+    {
+     "prize": "chemistry",
+     "year": 2020
+    }
+   ]
+  },
+  {
+   "id": "Q2344210",
+   "name": "Louise Glück",
+   "female": 1,
+   "born": "USA",
+   "prizes": [
+    {
+     "prize": "literature",
+     "year": 2020
+    }
+   ]
+  },
+  {
+   "id": "Q1927895",
+   "name": "Michael Houghton",
+   "born": "GBR",
+   "prizes": [
+    {
+     "prize": "medicine",
+     "year": 2020
+    }
+   ]
+  },
+  {
+   "id": "Q1359990",
+   "name": "Paul Milgrom",
+   "born": "USA",
+   "prizes": [
+    {
+     "prize": "economics",
+     "year": 2020
+    }
+   ]
+  },
+  {
+   "id": "Q65807",
+   "name": "Reinhard Genzel",
+   "born": "DEU",
+   "prizes": [
+    {
+     "prize": "physics",
+     "year": 2020
+    }
+   ]
+  },
+  {
+   "id": "Q377265",
+   "name": "Robert B. Wilson",
+   "born": "USA",
+   "prizes": [
+    {
+     "prize": "economics",
+     "year": 2020
+    }
+   ]
+  },
+  {
+   "id": "Q193803",
+   "name": "Roger Penrose",
+   "born": "GBR",
+   "prizes": [
+    {
+     "prize": "physics",
+     "year": 2020
+    }
+   ]
+  },
+  {
+   "id": "Q317877",
+   "name": "Abdulrazak Gurnah",
+   "born": "TZA",
+   "prizes": [
+    {
+     "prize": "literature",
+     "year": 2021
+    }
+   ]
+  },
+  {
+   "id": "Q60322501",
+   "name": "Ardem Patapoutian",
+   "born": "LBN",
+   "prizes": [
+    {
+     "prize": "medicine",
+     "year": 2021
+    }
+   ]
+  },
+  {
+   "id": "Q105572",
+   "name": "Benjamin List",
+   "born": "DEU",
+   "prizes": [
+    {
+     "prize": "chemistry",
+     "year": 2021
+    }
+   ]
+  },
+  {
+   "id": "Q1173928",
+   "name": "David Card",
+   "born": "CAN",
+   "prizes": [
+    {
+     "prize": "economics",
+     "year": 2021
+    }
+   ]
+  },
+  {
+   "id": "Q1174906",
+   "name": "David Julius",
+   "born": "USA",
+   "prizes": [
+    {
+     "prize": "medicine",
+     "year": 2021
+    }
+   ]
+  },
+  {
+   "id": "Q5237001",
+   "name": "David MacMillan",
+   "born": "GBR",
+   "prizes": [
+    {
+     "prize": "chemistry",
+     "year": 2021
+    }
+   ]
+  },
+  {
+   "id": "Q1823418",
+   "name": "Dmitri Muratov",
+   "born": "RUS",
+   "prizes": [
+    {
+     "prize": "peace",
+     "year": 2021
+    }
+   ]
+  },
+  {
+   "id": "Q1235614",
+   "name": "Giorgio Parisi",
+   "born": "ITA",
+   "prizes": [
+    {
+     "prize": "physics",
+     "year": 2021
+    }
+   ]
+  },
+  {
+   "id": "Q16730042",
+   "name": "Guido Imbens",
+   "born": "NLD",
+   "prizes": [
+    {
+     "prize": "economics",
+     "year": 2021
+    }
+   ]
+  },
+  {
+   "id": "Q921499",
+   "name": "Joshua Angrist",
+   "born": "USA",
+   "prizes": [
+    {
+     "prize": "economics",
+     "year": 2021
+    }
+   ]
+  },
+  {
+   "id": "Q109370",
+   "name": "Klaus Hasselmann",
+   "born": "DEU",
+   "prizes": [
+    {
+     "prize": "physics",
+     "year": 2021
+    }
+   ]
+  },
+  {
+   "id": "Q6761526",
+   "name": "Maria Ressa",
+   "female": 1,
+   "born": "PHL",
+   "prizes": [
+    {
+     "prize": "peace",
+     "year": 2021
+    }
+   ]
+  },
+  {
+   "id": "Q3675789",
+   "name": "Syukuro Manabe",
+   "born": "JPN",
+   "prizes": [
+    {
+     "prize": "physics",
+     "year": 2021
+    }
+   ]
+  },
+  {
+   "id": "Q364997",
+   "name": "Alain Aspect",
+   "born": "FRA",
+   "prizes": [
+    {
+     "prize": "physics",
+     "year": 2022
+    }
+   ]
+  },
+  {
+   "id": "Q118263",
+   "name": "Ales Bialiatski",
+   "born": "RUS",
+   "prizes": [
+    {
+     "prize": "peace",
+     "year": 2022
+    }
+   ]
+  },
+  {
+   "id": "Q1153825",
+   "name": "Annie Ernaux",
+   "female": 1,
+   "born": "FRA",
+   "prizes": [
+    {
+     "prize": "literature",
+     "year": 2022
+    }
+   ]
+  },
+  {
+   "id": "Q78610",
+   "name": "Anton Zeilinger",
+   "born": "AUT",
+   "prizes": [
+    {
+     "prize": "physics",
+     "year": 2022
+    }
+   ]
+  },
+  {
+   "id": "Q201795",
+   "name": "Ben Bernanke",
+   "born": "USA",
+   "prizes": [
+    {
+     "prize": "economics",
+     "year": 2022
+    }
+   ]
+  },
+  {
+   "id": "Q7442",
+   "name": "Carolyn Bertozzi",
+   "female": 1,
+   "born": "USA",
+   "prizes": [
+    {
+     "prize": "chemistry",
+     "year": 2022
+    }
+   ]
+  },
+  {
+   "id": "Q185871",
+   "name": "Douglas Diamond",
+   "born": "USA",
+   "prizes": [
+    {
+     "prize": "economics",
+     "year": 2022
+    }
+   ]
+  },
+  {
+   "id": "Q1365270",
+   "name": "John Clauser",
+   "born": "USA",
+   "prizes": [
+    {
+     "prize": "physics",
+     "year": 2022
+    }
+   ]
+  },
+  {
+   "id": "Q6914509",
+   "name": "Morten P. Meldal",
+   "born": "DNK",
+   "prizes": [
+    {
+     "prize": "chemistry",
+     "year": 2022
+    }
+   ]
+  },
+  {
+   "id": "Q24565948",
+   "name": "Philip H. Dybvig",
+   "born": "USA",
+   "prizes": [
+    {
+     "prize": "economics",
+     "year": 2022
+    }
+   ]
+  },
+  {
+   "id": "Q170342",
+   "name": "Svante Pääbo",
+   "born": "SWE",
+   "prizes": [
+    {
+     "prize": "medicine",
+     "year": 2022
+    }
+   ]
+  },
+  {
+   "id": "Q1547368",
+   "name": "Alexey Ekimov",
+   "born": "RUS",
+   "prizes": [
+    {
+     "prize": "chemistry",
+     "year": 2023
+    }
+   ]
+  },
+  {
+   "id": "Q565544",
+   "name": "Anne L'Huillier",
+   "female": 1,
+   "born": "FRA",
+   "prizes": [
+    {
+     "prize": "physics",
+     "year": 2023
+    }
+   ]
+  },
+  {
+   "id": "Q1097475",
+   "name": "Claudia Goldin",
+   "female": 1,
+   "born": "USA",
+   "prizes": [
+    {
+     "prize": "economics",
+     "year": 2023
+    }
+   ]
+  },
+  {
+   "id": "Q88608402",
+   "name": "Drew Weissman",
+   "born": "USA",
+   "prizes": [
+    {
+     "prize": "medicine",
+     "year": 2023
+    }
+   ]
+  },
+  {
+   "id": "Q86970",
+   "name": "Ferenc Krausz",
+   "born": "HUN",
+   "prizes": [
+    {
+     "prize": "physics",
+     "year": 2023
+    }
+   ]
+  },
+  {
+   "id": "Q443868",
+   "name": "Jon Fosse",
+   "born": "NOR",
+   "prizes": [
+    {
+     "prize": "literature",
+     "year": 2023
+    }
+   ]
+  },
+  {
+   "id": "Q88608397",
+   "name": "Katalin Karikó",
+   "female": 1,
+   "born": "HUN",
+   "prizes": [
+    {
+     "prize": "medicine",
+     "year": 2023
+    }
+   ]
+  },
+  {
+   "id": "Q194646",
+   "name": "Louis E. Brus",
+   "born": "USA",
+   "prizes": [
+    {
+     "prize": "chemistry",
+     "year": 2023
+    }
+   ]
+  },
+  {
+   "id": "Q15433043",
+   "name": "Moungi Bawendi",
+   "born": "FRA",
+   "prizes": [
+    {
+     "prize": "chemistry",
+     "year": 2023
+    }
+   ]
+  },
+  {
+   "id": "Q4967771",
+   "name": "Narges Mohammadi",
+   "female": 1,
+   "born": "IRN",
+   "prizes": [
+    {
+     "prize": "peace",
+     "year": 2023
+    }
+   ]
+  },
+  {
+   "id": "Q57020342",
+   "name": "Pierre Agostini",
+   "born": "TUN",
+   "prizes": [
+    {
+     "prize": "physics",
+     "year": 2023
+    }
+   ]
+  },
+  {
+   "id": "Q718581",
+   "name": "Daron Acemoğlu",
+   "born": "TUR",
+   "prizes": [
+    {
+     "prize": "economics",
+     "year": 2024
+    }
+   ]
+  },
+  {
+   "id": "Q3814528",
+   "name": "David Baker",
+   "born": "USA",
+   "prizes": [
+    {
+     "prize": "chemistry",
+     "year": 2024
+    }
+   ]
+  },
+  {
+   "id": "Q3022141",
+   "name": "Demis Hassabis",
+   "born": "GBR",
+   "prizes": [
+    {
+     "prize": "chemistry",
+     "year": 2024
+    }
+   ]
+  },
+  {
+   "id": "Q504021",
+   "name": "Gary Ruvkun",
+   "born": "USA",
+   "prizes": [
+    {
+     "prize": "medicine",
+     "year": 2024
+    }
+   ]
+  },
+  {
+   "id": "Q92894",
+   "name": "Geoffrey Hinton",
+   "born": "GBR",
+   "prizes": [
+    {
+     "prize": "physics",
+     "year": 2024
+    }
+   ]
+  },
+  {
+   "id": "Q5646626",
+   "name": "Han Kang",
+   "female": 1,
+   "born": "KOR",
+   "prizes": [
+    {
+     "prize": "literature",
+     "year": 2024
+    }
+   ]
+  },
+  {
+   "id": "Q19520018",
+   "name": "James A. Robinson",
+   "born": "GBR",
+   "prizes": [
+    {
+     "prize": "economics",
+     "year": 2024
+    }
+   ]
+  },
+  {
+   "id": "Q391237",
+   "name": "John Hopfield",
+   "born": "USA",
+   "prizes": [
+    {
+     "prize": "physics",
+     "year": 2024
+    }
+   ]
+  },
+  {
+   "id": "Q89620738",
+   "name": "John Michael Jumper",
+   "born": "USA",
+   "prizes": [
+    {
+     "prize": "chemistry",
+     "year": 2024
+    }
+   ]
+  },
+  {
+   "id": "Q1461050",
+   "name": "Simon Johnson",
+   "born": "GBR",
+   "prizes": [
+    {
+     "prize": "economics",
+     "year": 2024
+    }
+   ]
+  },
+  {
+   "id": "Q983858",
+   "name": "Victor Ambros",
+   "born": "USA",
+   "prizes": [
+    {
+     "prize": "medicine",
+     "year": 2024
+    }
+   ]
+  },
+  {
+   "id": "Q28212107",
+   "name": "Fred Ramsdell",
+   "born": "USA",
+   "prizes": [
+    {
+     "prize": "medicine",
+     "year": 2025
+    }
+   ]
+  },
+  {
+   "id": "Q2899100",
+   "name": "Joel Mokyr",
+   "born": "NLD",
+   "prizes": [
+    {
+     "prize": "economics",
+     "year": 2025
+    }
+   ]
+  },
+  {
+   "id": "Q555849",
+   "name": "John Clarke",
+   "born": "GBR",
+   "prizes": [
+    {
+     "prize": "physics",
+     "year": 2025
+    }
+   ]
+  },
+  {
+   "id": "Q28976188",
+   "name": "John M. Martinis",
+   "born": "USA",
+   "prizes": [
+    {
+     "prize": "physics",
+     "year": 2025
+    }
+   ]
+  },
+  {
+   "id": "Q512062",
+   "name": "László Krasznahorkai",
+   "born": "HUN",
+   "prizes": [
+    {
+     "prize": "literature",
+     "year": 2025
+    }
+   ]
+  },
+  {
+   "id": "Q439564",
+   "name": "María Corina Machado",
+   "female": 1,
+   "born": "VEN",
+   "prizes": [
+    {
+     "prize": "peace",
+     "year": 2025
+    }
+   ]
+  },
+  {
+   "id": "Q114564137",
+   "name": "Mary E. Brunkow",
+   "female": 1,
+   "born": "USA",
+   "prizes": [
+    {
+     "prize": "medicine",
+     "year": 2025
+    }
+   ]
+  },
+  {
+   "id": "Q26703310",
+   "name": "Michel Devoret",
+   "born": "FRA",
+   "prizes": [
+    {
+     "prize": "physics",
+     "year": 2025
+    }
+   ]
+  },
+  {
+   "id": "Q743252",
+   "name": "Omar M. Yaghi",
+   "born": "JOR",
+   "prizes": [
+    {
+     "prize": "chemistry",
+     "year": 2025
+    }
+   ]
+  },
+  {
+   "id": "Q7174757",
+   "name": "Peter Howitt",
+   "born": "CAN",
+   "prizes": [
+    {
+     "prize": "economics",
+     "year": 2025
+    }
+   ]
+  },
+  {
+   "id": "Q376364",
+   "name": "Philippe Aghion",
+   "born": "FRA",
+   "prizes": [
+    {
+     "prize": "economics",
+     "year": 2025
+    }
+   ]
+  },
+  {
+   "id": "Q23073819",
+   "name": "Richard Robson",
+   "born": "GBR",
+   "prizes": [
+    {
+     "prize": "chemistry",
+     "year": 2025
+    }
+   ]
+  },
+  {
+   "id": "Q17502433",
+   "name": "Shimon Sakaguchi",
+   "born": "JPN",
+   "prizes": [
+    {
+     "prize": "medicine",
+     "year": 2025
+    }
+   ]
+  },
+  {
+   "id": "Q11401680",
+   "name": "Susumu Kitagawa",
+   "born": "JPN",
+   "prizes": [
+    {
+     "prize": "chemistry",
+     "year": 2025
+    }
+   ]
+  },
+  {
+   "id": "Q2633699",
+   "name": "Anne Carson",
+   "female": 1,
+   "born": "CAN",
+   "prizes": [
+    {
+     "prize": "literature",
+     "year": 2026
+    }
+   ]
+  },
+  {
+   "id": "Q20942818",
+   "name": "Francis Halzen",
+   "born": "BEL",
+   "prizes": [
+    {
+     "prize": "physics",
+     "year": 2026
+    }
+   ]
+  },
+  {
+   "id": "Q1247068",
+   "name": "Georg Nagel",
+   "born": "DEU",
+   "prizes": [
+    {
+     "prize": "medicine",
+     "year": 2026
+    }
+   ]
+  },
+  {
+   "id": "Q354979",
+   "name": "Henri B. Kagan",
+   "born": "FRA",
+   "prizes": [
+    {
+     "prize": "chemistry",
+     "year": 2026
+    }
+   ]
+  },
+  {
+   "id": "Q935993",
+   "name": "Karl Deisseroth",
+   "born": "USA",
+   "prizes": [
+    {
+     "prize": "medicine",
+     "year": 2026
+    }
+   ]
+  },
+  {
+   "id": "Q24284511",
+   "name": "Kensō Soai",
+   "born": "JPN",
+   "prizes": [
+    {
+     "prize": "chemistry",
+     "year": 2026
+    }
+   ]
+  },
+  {
+   "id": "Q381692",
+   "name": "Michael Dean Woodford",
+   "born": "USA",
+   "prizes": [
+    {
+     "prize": "economics",
+     "year": 2026
+    }
+   ]
+  },
+  {
+   "id": "Q242078",
+   "name": "Navanethem Pillay",
+   "female": 1,
+   "born": "ZAF",
+   "prizes": [
+    {
+     "prize": "peace",
+     "year": 2026
+    }
+   ]
+  },
+  {
+   "id": "Q2075526",
+   "name": "Peter Hegemann",
+   "born": "DEU",
+   "prizes": [
+    {
+     "prize": "medicine",
+     "year": 2026
+    }
+   ]
+  },
+  {
+   "id": "Q2156948",
+   "name": "Robert Hall",
+   "born": "USA",
+   "prizes": [
+    {
+     "prize": "economics",
+     "year": 2026
+    }
+   ]
+  }
+ ]
+}

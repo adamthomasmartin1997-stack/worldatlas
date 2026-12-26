@@ -1,14 +1,15 @@
-// The Geography and Culture themes in Explore (Culture's data helpers are in culture.ts). Everything here is read from countries.json and
+// The Explore themes, and the Geography helpers (Culture, Politics and Science helpers are in culture.ts, politics.ts and science.ts). Everything here is read from countries.json and
 // heritage.json (Wikidata, mledoze/countries); the only working-out is which landlocked
 // countries are "double landlocked" (every neighbour is landlocked too), which says so on its page.
 import { REGIONS, SOVEREIGN, fmt, type Country } from './countries';
 import type { Measure } from './measures';
 
-export type ThemeSection = 'Geography' | 'Culture' | 'Politics';
+export type ThemeSection = 'Geography' | 'Culture' | 'Politics' | 'Science';
 export const THEME_SECTIONS: { name: ThemeSection; id: string; blurb: string }[] = [
   { name: 'Geography', id: 'geography', blurb: 'Mountains, coastlines and natural wonders, country by country.' },
   { name: 'Culture', id: 'culture', blurb: 'The languages people speak and the flags they fly.' },
   { name: 'Politics', id: 'politics', blurb: 'Who runs each country, and the clubs countries join.' },
+  { name: 'Science', id: 'science', blurb: 'Where Nobel Prize winners come from, and who puts the most into research.' },
 ];
 export interface Theme { slug: string; name: string; blurb: string; section: ThemeSection }
 
@@ -20,6 +21,8 @@ export const THEMES: Theme[] = [
   { slug: 'flag-colours', name: 'Flag colours', blurb: 'Which colours the world puts on its flags, and which flags use the most.', section: 'Culture' },
   { slug: 'organisations', name: 'World organisations', blurb: 'The UN, the EU, NATO and 11 more: who belongs to which, on a map.', section: 'Politics' },
   { slug: 'monarchies', name: 'Kings, queens and presidents', blurb: 'The 43 countries that still have a monarch, and who is in charge everywhere else.', section: 'Politics' },
+  { slug: 'nobel-prizes', name: 'Nobel prizes', blurb: 'Where every winner was born, prize by prize, and how few of them are women.', section: 'Science' },
+  { slug: 'research', name: 'Research and scientists', blurb: 'How much each country spends on research, and how many researchers it has.', section: 'Science' },
 ];
 
 export const getTheme = (slug: string | undefined) => THEMES.find((t) => t.slug === slug);

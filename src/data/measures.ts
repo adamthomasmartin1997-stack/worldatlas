@@ -5,12 +5,13 @@ import { SOVEREIGN, WORLD, fmt, type Country, type Fact } from './countries';
 import type { SourceId } from './sources';
 import { fmtCompact, fmtPeople, fmtUsd, fmtUsdAxis, fmtYears, fmtYearsAxis } from '../lib/format';
 
-export type MeasureGroup = 'People' | 'Economy' | 'Planet' | 'Daily life';
+export type MeasureGroup = 'People' | 'Economy' | 'Planet' | 'Daily life' | 'Science';
 export const MEASURE_GROUPS: { name: MeasureGroup; blurb: string }[] = [
   { name: 'People', blurb: 'How many, how crowded, how long they live.' },
   { name: 'Economy', blurb: 'How big each economy is, what it is made of and how much it sells abroad.' },
   { name: 'Planet', blurb: 'Land, forests, farms, rain and carbon.' },
   { name: 'Daily life', blurb: 'Cities, the internet and reading.' },
+  { name: 'Science', blurb: 'How much each country puts into research, and how many people do it.' },
 ];
 
 /** The per-country time series files hold these four; the others only have a latest value. */
@@ -151,6 +152,18 @@ export const MEASURES: Measure[] = [
     explain: 'The share of people aged 15 and over who can read and write a short, simple sentence.',
     note: 'Many countries, including most of Europe and North America, no longer report this, so they show as "no data". Years vary from country to country.',
     sources: ['world-bank'], world: WORLD.literacy,
+  },
+  {
+    slug: 'research', unit: '% of GDP', name: 'Spending on research', group: 'Science', get: ind('research'), format: (v) => `${gdpPct(v)} of GDP`, short: gdpPct,
+    explain: 'How much a country spends on research and development (by companies, governments, universities and charities) as a share of its whole economy.',
+    note: 'Only figures from 2010 or later are shown. Years vary from country to country, and many poorer countries don\'t report it.',
+    sources: ['world-bank'], world: WORLD.research,
+  },
+  {
+    slug: 'researchers', unit: 'per million people', name: 'Researchers', group: 'Science', get: ind('researchers'), format: (v) => `${fmt.format(Math.round(v))} per million people`, short: (v) => fmt.format(Math.round(v)),
+    explain: 'How many people work as researchers (creating new knowledge, products or methods) for every million people in the country.',
+    note: 'Only figures from 2010 or later are shown. Years vary from country to country.',
+    sources: ['world-bank'], world: WORLD.researchers,
   },
 ];
 

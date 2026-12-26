@@ -30,6 +30,8 @@ export const INDICATORS = {
   'AG.LND.FRST.ZS': { key: 'forest', label: 'Forest cover', unit: '% of land area', since: 2000 },
   'AG.LND.AGRI.ZS': { key: 'farmland', label: 'Farmland', unit: '% of land area', since: 2000 },
   'AG.LND.PRCP.MM': { key: 'rainfall', label: 'Average rainfall', unit: 'mm per year', since: 1990 },
+  'GB.XPD.RSDV.GD.ZS': { key: 'research', label: 'Research and development spending', unit: '% of GDP', since: 2005 },
+  'SP.POP.SCIE.RD.P6': { key: 'researchers', label: 'Researchers in R&D', unit: 'per million people', since: 2005 },
   'AG.SRF.TOTL.K2': { key: 'surfaceArea', label: 'Surface area', unit: 'km²' },
 };
 

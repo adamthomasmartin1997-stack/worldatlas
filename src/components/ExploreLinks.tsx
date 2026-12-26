@@ -46,6 +46,12 @@ export function themeLink(t: Theme, c: Country): { to: string; text: string } | 
         to: `${base}?c=${code}`,
         text: COMMONWEALTH_REALMS.includes(c.cca3) && c.cca3 !== 'GBR' ? 'Shares the British monarch' : isMonarchy(c) ? 'Has a monarch' : `Head of state: ${c.government.headOfState}`,
       };
+    case 'nobel-prizes':
+      return { to: `${base}?c=${code}`, text: `Nobel Prize winners born in ${c.name}` };
+    case 'research': {
+      const r = c.indicators?.research;
+      return r ? { to: `${base}?c=${code}`, text: `Spends ${r.value.toFixed(1)}% of its GDP on research (${r.year})` } : { to: `${base}?m=researchers&c=${code}`, text: 'Research spending and researchers' };
+    }
     default:
       return null;
   }

@@ -1,0 +1,37 @@
+{
+  "note": "Birth countries Wikidata can't settle on its own: places whose country has changed since (counted by where they are today), and two-country cases. Applied by scripts/importers/wikidata-nobel.mjs.",
+  "born": {
+    "Q6538": {
+      "iso": "POL",
+      "why": "Born in the Free City of Danzig, now Gdańsk, Poland."
+    },
+    "Q77104": {
+      "iso": "RUS",
+      "why": "Born in Königsberg, now Kaliningrad, Russia."
+    },
+    "Q243190": {
+      "iso": "TWN",
+      "why": "Born in Shinchiku under Japanese rule, now Hsinchu, Taiwan."
+    },
+    "Q182964": {
+      "iso": "DNK",
+      "why": "Born in Tórshavn, Faroe Islands, part of the Kingdom of Denmark."
+    },
+    "Q7426": {
+      "iso": "ISR",
+      "why": "Born in Jerusalem (Geula, West Jerusalem), under Israeli rule since 1948."
+    },
+    "Q34060": {
+      "iso": "ISR",
+      "why": "Born in Jerusalem (West Jerusalem), under Israeli rule since 1948."
+    },
+    "Q57127": {
+      "iso": "RUS",
+      "why": "Born in Königsberg, now Kaliningrad, Russia."
+    },
+    "Q105927": {
+      "iso": "CHN",
+      "why": "Born in Hsinking (Manchukuo), now Changchun, China."
+    }
+  }
+}

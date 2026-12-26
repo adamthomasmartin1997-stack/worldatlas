@@ -83,13 +83,14 @@ function government(c) {
   return out.headOfState || memberships.length ? out : null;
 }
 
-/** Extra World Bank indicators, latest value each. Literacy older than 2010 is left out as too out of date. */
-const INDICATOR_KEYS = ['literacy', 'internet', 'urban', 'co2', 'forest', 'farmland', 'rainfall'];
+/** Extra World Bank indicators, latest value each. Literacy and research figures older than 2010 are left out as too out of date. */
+const INDICATOR_KEYS = ['literacy', 'internet', 'urban', 'co2', 'forest', 'farmland', 'rainfall', 'research', 'researchers'];
+const STALE_BEFORE_2010 = new Set(['literacy', 'research', 'researchers']);
 function indicators(iso) {
   const out = {};
   for (const k of INDICATOR_KEYS) {
     const l = latest(wb[iso]?.[k]);
-    if (!l || (k === 'literacy' && l[0] < 2010)) continue;
+    if (!l || (STALE_BEFORE_2010.has(k) && l[0] < 2010)) continue;
     out[k] = { value: Math.round(l[1] * 10) / 10, year: l[0], source: 'world-bank' };
   }
   return Object.keys(out).length ? out : null;
@@ -190,7 +191,13 @@ for (const c of out) if (c.flag) writeFileSync(`public/data/flags/${c.cca3.toLow
 // Deep-dive extras, loaded on demand by the deep-dive pages:
 // - heritage.json: each country's best-known World Heritage Sites with coordinates (Wikidata, CC0)
 // - structure.json: population by age and sex, and jobs by sector (World Bank, CC BY 4.0)
+// - nobel.json: every Nobel Prize winner and the country they were born in, by today's borders (Wikidata, CC0)
 {
+  const nobel = load('data/sources/wikidata-nobel.json');
+  if (nobel) {
+    const people = nobel.people.map((p) => ({ n: p.name, b: p.born, ...(p.female ? { f: 1 } : {}), p: p.prizes.map((x) => [x.prize, x.year]) }));
+    writeFileSync('public/data/nobel.json', JSON.stringify({ retrieved: nobel.retrieved, people }));
+  }
   const heritage = load('data/sources/wikidata-heritage.json');
   if (heritage) {
     const count = new Map();
