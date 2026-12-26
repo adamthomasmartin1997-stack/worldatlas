@@ -120,18 +120,12 @@ export function Home() {
         </div>
       </section>
 
-      <section className="container section home-history" aria-labelledby="time-h">
-        <div className="home-history-grid">
-          <OnThisDay />
-          <div className="card time-travel">
-            <p className="eyebrow">History</p>
-            <h2 id="time-h">Travel through time</h2>
-            <p className="muted">Nine eras, from the first cities to today. Pick one to see what happened and who ruled.</p>
-            <ol className="era-chips">
-              {ERAS.map((e) => <li key={e.slug}><Link className="chip" to={`/history/eras/${e.slug}`}>{shortEraName(e)} <span className="chip-years">{fmtRange(e.from, e.to)}</span></Link></li>)}
-            </ol>
-            <p><Link className="text-link" to="/history/meanwhile?year=1453">Or pick any year and see the whole world at once <ArrowRight size={16} aria-hidden="true" /></Link></p>
-          </div>
+      <section className="container section home-sections" aria-labelledby="sections-h">
+        <h2 id="sections-h">Where do you want to start?</h2>
+        <div className="grid grid-5">
+          {SECTIONS.map((s) => (
+            <Card key={s.to} to={s.to} icon={s.icon} title={s.title}><p className="muted">{s.text}</p></Card>
+          ))}
         </div>
       </section>
 
@@ -148,7 +142,7 @@ export function Home() {
                   const l = today.sovereign ? themeLink(t, today) : null;
                   return (
                     <li key={t.slug}>
-                      <Link to={l?.to ?? themePath(t)}>{t.name} <ArrowRight size={16} aria-hidden="true" /></Link>
+                      <Link to={l?.to ?? themePath(t)}>{t.name}</Link>
                       {l && <span className="muted">{l.text}</span>}
                     </li>
                   );
@@ -159,12 +153,18 @@ export function Home() {
         </div>
       </section>
 
-      <section className="container section home-sections" aria-labelledby="sections-h">
-        <h2 id="sections-h">Where do you want to start?</h2>
-        <div className="grid grid-5">
-          {SECTIONS.map((s) => (
-            <Card key={s.to} to={s.to} icon={s.icon} title={s.title}><p className="muted">{s.text}</p></Card>
-          ))}
+      <section className="container section home-history" aria-labelledby="time-h">
+        <div className="home-history-grid">
+          <OnThisDay />
+          <div className="card time-travel">
+            <p className="eyebrow">History</p>
+            <h2 id="time-h">Travel through time</h2>
+            <p className="muted">Nine eras, from the first cities to today. Pick one to see what happened and who ruled.</p>
+            <ol className="era-chips">
+              {ERAS.map((e) => <li key={e.slug}><Link className="chip" to={`/history/eras/${e.slug}`}>{shortEraName(e)} <span className="chip-years">{fmtRange(e.from, e.to)}</span></Link></li>)}
+            </ol>
+            <p><Link className="text-link" to="/history/meanwhile?year=1453">Or pick any year and see the whole world at once <ArrowRight size={16} aria-hidden="true" /></Link></p>
+          </div>
         </div>
       </section>
 
