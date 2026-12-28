@@ -10,7 +10,7 @@ import { Home } from './pages/Home';
 function page<K extends string>(load: () => Promise<Record<K, ComponentType>>, name: K) {
   return lazy(() => load().then((m) => ({ default: m[name] })));
 }
-const Explore = page(() => import('./pages/Explore'), 'Explore');
+const Subject = page(() => import('./pages/Subject'), 'Subject');
 const Countries = page(() => import('./pages/Countries'), 'Countries');
 const CountryProfile = page(() => import('./pages/CountryProfile'), 'CountryProfile');
 const CountryQuiz = page(() => import('./pages/CountryQuiz'), 'CountryQuiz');
@@ -47,14 +47,26 @@ function RedirectKeepingQuery({ to }: { to: string }) {
   return <Navigate to={`${to}${search}`} replace />;
 }
 
+/** /explore?region=europe now lives on the Countries page; /explore#sport on the Sport tab. */
+function OldExplore() {
+  const { search, hash } = useLocation();
+  const subject = hash.slice(1);
+  return <Navigate to={['geography', 'culture', 'politics', 'science', 'sport'].includes(subject) ? `/${subject}` : `/countries${search}`} replace />;
+}
+
 const createRouter = import.meta.env.VITE_HASH_ROUTER ? createHashRouter : createBrowserRouter;
 const router = createRouter([
   {
     element: <Layout />,
     children: [
       { path: '/', element: <Home /> },
-      { path: '/explore', element: <Explore /> },
+      // Explore was split into one tab per subject in December 2026; old links still work.
+      { path: '/explore', element: <OldExplore /> },
       { path: '/explore/:theme', element: <ExploreTheme /> },
+      ...['geography', 'culture', 'politics', 'science', 'sport'].flatMap((id) => [
+        { path: `/${id}`, element: <Subject key={id} /> },
+        { path: `/${id}/:theme`, element: <ExploreTheme /> },
+      ]),
       { path: '/countries', element: <Countries /> },
       { path: '/countries/:code', element: <CountryProfile /> },
       { path: '/countries/:code/quiz/:topic', element: <CountryQuiz /> },

@@ -12,7 +12,7 @@
   ],
   "sport": [
     {"q": "The Super Bowl is the championship game of which sport?", "options": ["American football", "Baseball", "Basketball", "Ice hockey"], "answer": 0, "explain": "It decides the winner of the NFL season."},
-    {"q": "In which year did the United States first host the men's FIFA World Cup?", "options": ["1994", "1986", "2002", "1974"], "answer": 0, "explain": "It is co-hosting again in 2026 with Canada and Mexico.", "link": "/explore/world-cup?c=usa"},
+    {"q": "In which year did the United States first host the men's FIFA World Cup?", "options": ["1994", "1986", "2002", "1974"], "answer": 0, "explain": "It is co-hosting again in 2026 with Canada and Mexico.", "link": "/sport/world-cup?c=usa"},
     {"q": "Michael Phelps won a record 23 Olympic gold medals in which sport?", "options": ["Swimming", "Athletics", "Gymnastics", "Cycling"], "answer": 0, "explain": "He won them at five Games, from 2004 to 2016."}
   ]
 }

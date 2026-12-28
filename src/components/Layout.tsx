@@ -4,9 +4,13 @@ import { Link, NavLink, Outlet, useLocation } from 'react-router-dom';
 import { Menu, X } from 'lucide-react';
 
 export const NAV_ITEMS = [
-  { to: '/explore', label: 'Explore' },
   { to: '/countries', label: 'Countries' },
   { to: '/history', label: 'History' },
+  { to: '/geography', label: 'Geography' },
+  { to: '/culture', label: 'Culture' },
+  { to: '/politics', label: 'Politics' },
+  { to: '/science', label: 'Science' },
+  { to: '/sport', label: 'Sport' },
   { to: '/games', label: 'Games' },
   { to: '/data', label: 'Data' },
 ] as const;

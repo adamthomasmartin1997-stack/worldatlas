@@ -7,12 +7,12 @@
   ],
   "culture": [
     {"q": "Switzerland has four national languages: German, French, Italian and which other?", "options": ["Romansh", "Swiss German", "Ladin", "Occitan"], "answer": 0, "explain": "Romansh is spoken by about 0.5% of people, mostly in Graubünden."},
-    {"q": "Albert Einstein worked out special relativity in 1905 while working at a patent office in which city?", "options": ["Bern", "Zurich", "Geneva", "Basel"], "answer": 0, "explain": "He later won the Nobel Prize in Physics.", "link": "/explore/nobel-prizes?c=deu"},
+    {"q": "Albert Einstein worked out special relativity in 1905 while working at a patent office in which city?", "options": ["Bern", "Zurich", "Geneva", "Basel"], "answer": 0, "explain": "He later won the Nobel Prize in Physics.", "link": "/science/nobel-prizes?c=deu"},
     {"q": "The Matterhorn sits on Switzerland's border with which country?", "options": ["Italy", "France", "Austria", "Germany"], "answer": 0, "explain": "It is 4,478 metres high.", "link": "/countries/ita"}
   ],
   "sport": [
     {"q": "Roger Federer won a record eight men's singles titles at which tournament?", "options": ["Wimbledon", "The US Open", "The French Open", "The Australian Open"], "answer": 0, "explain": "His first was in 2003 and his last in 2017."},
     {"q": "The International Olympic Committee has its headquarters in which Swiss city?", "options": ["Lausanne", "Geneva", "Zurich", "Lucerne"], "answer": 0, "explain": "FIFA's headquarters are in Zurich."},
-    {"q": "Switzerland hosted the men's World Cup in which year?", "options": ["1954", "1938", "1966", "1974"], "answer": 0, "explain": "West Germany won it.", "link": "/explore/world-cup?c=che"}
+    {"q": "Switzerland hosted the men's World Cup in which year?", "options": ["1954", "1938", "1966", "1974"], "answer": 0, "explain": "West Germany won it.", "link": "/sport/world-cup?c=che"}
   ]
 }

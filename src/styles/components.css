@@ -16,7 +16,8 @@
 .nav-link:hover { color: var(--ink); background: var(--surface); border-color: var(--ink); }
 .nav-link.active { background: var(--sun); border-color: var(--ink); }
 .nav-toggle { display: none; }
-@media (max-width: 767px) {
+/* Nine tabs need about 1,000px, so tablets use the menu button too. */
+@media (max-width: 1024px) {
   .nav-toggle {
     display: inline-flex; align-items: center; justify-content: center; width: var(--touch); height: var(--touch);
     background: var(--surface); border: var(--outline); border-radius: var(--radius-control); box-shadow: var(--shadow-sm); color: var(--ink); cursor: pointer;

@@ -12,7 +12,7 @@
   ],
   "sport": [
     {"q": "Kırkpınar, held in Edirne for centuries, is a festival of which sport?", "options": ["Oil wrestling", "Horse racing", "Archery", "Camel wrestling"], "answer": 0, "explain": "Wrestlers cover themselves in olive oil."},
-    {"q": "Turkey finished third at which men's World Cup?", "options": ["2002", "1998", "2010", "1954"], "answer": 0, "explain": "It beat co-hosts South Korea in the third-place match.", "link": "/explore/world-cup?c=tur"},
+    {"q": "Turkey finished third at which men's World Cup?", "options": ["2002", "1998", "2010", "1954"], "answer": 0, "explain": "It beat co-hosts South Korea in the third-place match.", "link": "/sport/world-cup?c=tur"},
     {"q": "In the 2005 'Miracle of Istanbul', which club came back from 3–0 down to win the Champions League final?", "options": ["Liverpool", "Manchester United", "Chelsea", "Arsenal"], "answer": 0, "explain": "Liverpool beat AC Milan on penalties."}
   ]
 }

@@ -11,7 +11,7 @@
     {"q": "What are Morocco's two official languages?", "options": ["Arabic and Amazigh (Berber)", "Arabic and French", "French only", "Arabic and Spanish"], "answer": 0, "explain": "Amazigh became official in 2011. French is widely used in business."}
   ],
   "sport": [
-    {"q": "At the 2022 men's World Cup, Morocco became the first African team to reach which stage?", "options": ["The semi-finals", "The quarter-finals", "The final", "The last 16"], "answer": 0, "explain": "It lost to France, then to Croatia in the third-place match.", "link": "/explore/world-cup?c=mar"},
+    {"q": "At the 2022 men's World Cup, Morocco became the first African team to reach which stage?", "options": ["The semi-finals", "The quarter-finals", "The final", "The last 16"], "answer": 0, "explain": "It lost to France, then to Croatia in the third-place match.", "link": "/sport/world-cup?c=mar"},
     {"q": "Hicham El Guerrouj set a world record in 1998 that still stood decades later. In which event?", "options": ["1500 metres", "Marathon", "100 metres", "High jump"], "answer": 0, "explain": "He ran 3:26.00 in Rome."},
     {"q": "In 1984 Nawal El Moutawakel became the first woman from an Arab country to win Olympic gold. In which event?", "options": ["400 metres hurdles", "Marathon", "Javelin", "1500 metres"], "answer": 0, "explain": "She won at the Los Angeles Games."}
   ]

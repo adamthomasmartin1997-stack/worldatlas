@@ -13,6 +13,6 @@
   "sport": [
     {"q": "Cristiano Ronaldo was born on which Portuguese island?", "options": ["Madeira", "São Miguel", "Porto Santo", "Terceira"], "answer": 0, "explain": "Madeira's airport is named after him."},
     {"q": "Portugal won its first major men's football trophy, Euro 2016, in which country?", "options": ["France", "Portugal", "Germany", "Spain"], "answer": 0, "explain": "It beat the hosts, France, in the final."},
-    {"q": "Portugal will co-host the 2030 men's World Cup with Spain and which country?", "options": ["Morocco", "Italy", "France", "Brazil"], "answer": 0, "explain": "Three opening matches will also be played in South America.", "link": "/explore/world-cup?c=prt"}
+    {"q": "Portugal will co-host the 2030 men's World Cup with Spain and which country?", "options": ["Morocco", "Italy", "France", "Brazil"], "answer": 0, "explain": "Three opening matches will also be played in South America.", "link": "/sport/world-cup?c=prt"}
   ]
 }

@@ -11,8 +11,8 @@
     {"q": "Most of which rainforest lies in Brazil?", "options": ["The Amazon", "The Congo", "The Daintree", "The Borneo lowland"], "answer": 0, "explain": "About 60% of the Amazon rainforest is in Brazil."}
   ],
   "sport": [
-    {"q": "How many men's FIFA World Cups has Brazil won?", "options": ["5", "4", "3", "6"], "answer": 0, "explain": "1958, 1962, 1970, 1994 and 2002, more than any other country.", "link": "/explore/world-cup?c=bra"},
+    {"q": "How many men's FIFA World Cups has Brazil won?", "options": ["5", "4", "3", "6"], "answer": 0, "explain": "1958, 1962, 1970, 1994 and 2002, more than any other country.", "link": "/sport/world-cup?c=bra"},
     {"q": "How many World Cups did Pelé win as a player?", "options": ["3", "2", "1", "4"], "answer": 0, "explain": "He won in 1958, 1962 and 1970."},
-    {"q": "Rio de Janeiro hosted the first Olympic Games in South America, in which year?", "options": ["2016", "2012", "2008", "2020"], "answer": 0, "explain": "They were the 2016 Summer Olympics.", "link": "/explore/olympics?c=bra"}
+    {"q": "Rio de Janeiro hosted the first Olympic Games in South America, in which year?", "options": ["2016", "2012", "2008", "2020"], "answer": 0, "explain": "They were the 2016 Summer Olympics.", "link": "/sport/olympics?c=bra"}
   ]
 }

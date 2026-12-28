@@ -1,5 +1,6 @@
 import { useMemo, useState } from 'react';
-import { Link } from 'react-router-dom';
+import { Link, useNavigate, useSearchParams } from 'react-router-dom';
+import { WorldMap } from '../components/WorldMap';
 import { PageHeader, SourceNote } from '../components/ui';
 import { COUNTRIES, REGIONS, countryPath, fmt } from '../data/countries';
 import { normalize } from '../lib/answers';
@@ -7,7 +8,12 @@ import { flagUrl } from '../lib/difficulty';
 
 export function Countries() {
   const [q, setQ] = useState('');
-  const [region, setRegion] = useState('');
+  const [params, setParams] = useSearchParams();
+  const navigate = useNavigate();
+  // ?region=europe, so a country page's region link opens here zoomed in.
+  const region = REGIONS.find((r) => r.toLowerCase() === params.get('region')) ?? '';
+  const setRegion = (r: string) => setParams(r ? { region: r.toLowerCase() } : {}, { replace: true, preventScrollReset: true });
+  const focus = useMemo(() => (region ? COUNTRIES.filter((c) => c.sovereign && c.region === region).map((c) => c.cca3) : undefined), [region]);
   const [all, setAll] = useState(false);
 
   const list = useMemo(() => {
@@ -20,7 +26,23 @@ export function Countries() {
       <PageHeader eyebrow="Countries" title="Every country in the world">
         <p className="muted">{COUNTRIES.filter((c) => c.sovereign).length} sovereign states — the 193 UN members plus the Holy See and Palestine — and {COUNTRIES.filter((c) => !c.sovereign).length} territories.</p>
       </PageHeader>
-      <section className="container" style={{ paddingBottom: 'var(--space-16)' }}>
+      <section className="container" aria-labelledby="map-h">
+        <h2 id="map-h" className="sr-only">Map of {region || 'the world'}</h2>
+        <div className="segmented" role="group" aria-label="Region">
+          <button className={!region ? 'on' : ''} aria-pressed={!region} onClick={() => setRegion('')}>World</button>
+          {REGIONS.map((r) => <button key={r} className={region === r ? 'on' : ''} aria-pressed={region === r} onClick={() => setRegion(r)}>{r}</button>)}
+        </div>
+        <div className="data-map">
+          <WorldMap
+            label={`Map of ${region || 'the world'}. Tap a country to open its profile. Every country is also in the table below.`}
+            focus={focus}
+            onSelect={(c) => navigate(countryPath({ cca3: c }))}
+            classFor={(c) => (region && !COUNTRIES.some((x) => x.cca3 === c && x.region === region) ? 'dim' : undefined)}
+          />
+        </div>
+        <SourceNote sources={['natural-earth']}>Some disputed areas are shown without a profile.</SourceNote>
+      </section>
+      <section className="container section" style={{ paddingBottom: 'var(--space-16)' }}>
         <div className="filters">
           <label className="field">
             <span>Filter</span>

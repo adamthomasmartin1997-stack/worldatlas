@@ -11,8 +11,8 @@
     {"q": "The Brothers Grimm are famous for collecting what?", "options": ["Fairy tales", "Folk songs", "Recipes", "Maps"], "answer": 0, "explain": "Their collection includes Snow White, Hansel and Gretel and Cinderella."}
   ],
   "sport": [
-    {"q": "How many men's FIFA World Cups has Germany won?", "options": ["4", "3", "5", "2"], "answer": 0, "explain": "1954, 1974 and 1990 as West Germany, and 2014.", "link": "/explore/world-cup?c=deu"},
-    {"q": "Which German city hosted the 1972 Summer Olympics?", "options": ["Munich", "Berlin", "Hamburg", "Frankfurt"], "answer": 0, "explain": "Berlin had hosted in 1936.", "link": "/explore/olympics?c=deu"},
+    {"q": "How many men's FIFA World Cups has Germany won?", "options": ["4", "3", "5", "2"], "answer": 0, "explain": "1954, 1974 and 1990 as West Germany, and 2014.", "link": "/sport/world-cup?c=deu"},
+    {"q": "Which German city hosted the 1972 Summer Olympics?", "options": ["Munich", "Berlin", "Hamburg", "Frankfurt"], "answer": 0, "explain": "Berlin had hosted in 1936.", "link": "/sport/olympics?c=deu"},
     {"q": "Which German driver won seven Formula One world titles?", "options": ["Michael Schumacher", "Sebastian Vettel", "Nico Rosberg", "Niki Lauda"], "answer": 0, "explain": "Schumacher won in 1994, 1995 and every year from 2000 to 2004. Lauda was Austrian."}
   ]
 }

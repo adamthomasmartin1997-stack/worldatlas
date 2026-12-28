@@ -1,17 +1,16 @@
 import { describe, expect, it } from 'vitest';
 import { WRITTEN_QUIZZES, questionsFor } from './quiz';
-import { THEMES } from '../data/geography';
+import { THEMES, themePath } from '../data/geography';
 import { getCountry } from '../data/countries';
 
 const files = Object.entries(WRITTEN_QUIZZES).map(([path, data]) => [path.match(/(\w+)\.json$/)![1], data] as const);
-const THEME_SLUGS = new Set(THEMES.map((t) => t.slug));
+const THEME_PATHS = new Set(THEMES.map(themePath));
 
-/** Links in written quizzes must go to a country page or an Explore theme. */
+/** Links in written quizzes must go to a country page or a subject theme page. */
 function linkWorks(link: string) {
   const country = link.match(/^\/countries\/([a-z]{3})$/);
   if (country) return Boolean(getCountry(country[1]));
-  const theme = link.match(/^\/explore\/([a-z-]+)(\?.*)?$/);
-  return Boolean(theme && THEME_SLUGS.has(theme[1]));
+  return THEME_PATHS.has(link.split('?')[0]);
 }
 
 describe('hand-written country quizzes', () => {

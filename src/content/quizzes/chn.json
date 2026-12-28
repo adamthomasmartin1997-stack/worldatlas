@@ -11,7 +11,7 @@
     {"q": "Wild giant pandas live mostly in the mountains of which Chinese province?", "options": ["Sichuan", "Guangdong", "Xinjiang", "Hainan"], "answer": 0, "explain": "A few also live in Shaanxi and Gansu."}
   ],
   "sport": [
-    {"q": "Beijing became the first city to host both the Summer and Winter Olympics. When were its Winter Games?", "options": ["2022", "2018", "2014", "2010"], "answer": 0, "explain": "Its Summer Games were in 2008.", "link": "/explore/olympics?c=chn"},
+    {"q": "Beijing became the first city to host both the Summer and Winter Olympics. When were its Winter Games?", "options": ["2022", "2018", "2014", "2010"], "answer": 0, "explain": "Its Summer Games were in 2008.", "link": "/sport/olympics?c=chn"},
     {"q": "What was the nickname of the main stadium at the 2008 Beijing Olympics?", "options": ["The Bird's Nest", "The Water Cube", "The Dragon's Den", "The Lotus"], "answer": 0, "explain": "The Water Cube was the swimming venue."},
     {"q": "In 2011 Li Na became the first player from Asia to win a Grand Slam singles title. In which sport?", "options": ["Tennis", "Badminton", "Table tennis", "Squash"], "answer": 0, "explain": "She won the French Open, then the Australian Open in 2014."}
   ]

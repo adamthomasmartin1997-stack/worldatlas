@@ -12,7 +12,7 @@
   ],
   "sport": [
     {"q": "Rikishi fight in a ring called a dohyō in which sport?", "options": ["Sumo wrestling", "Judo", "Karate", "Kendo"], "answer": 0, "explain": "Sumo is Japan's national sport."},
-    {"q": "The Tokyo 2020 Olympics were held in which year?", "options": ["2021", "2020", "2022", "2019"], "answer": 0, "explain": "They were delayed by a year because of the COVID-19 pandemic.", "link": "/explore/olympics?c=jpn"},
+    {"q": "The Tokyo 2020 Olympics were held in which year?", "options": ["2021", "2020", "2022", "2019"], "answer": 0, "explain": "They were delayed by a year because of the COVID-19 pandemic.", "link": "/sport/olympics?c=jpn"},
     {"q": "Japan co-hosted the 2002 men's World Cup with which country?", "options": ["South Korea", "China", "Australia", "Thailand"], "answer": 0, "explain": "It was the first World Cup held in Asia.", "link": "/countries/kor"}
   ]
 }

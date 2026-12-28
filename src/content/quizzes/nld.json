@@ -11,7 +11,7 @@
     {"q": "Which colour do Dutch people wear on King's Day?", "options": ["Orange", "Red", "Blue", "White"], "answer": 0, "explain": "It comes from the royal family, the House of Orange-Nassau."}
   ],
   "sport": [
-    {"q": "How many men's World Cup finals have the Netherlands lost?", "options": ["3", "2", "1", "0"], "answer": 0, "explain": "1974, 1978 and 2010.", "link": "/explore/world-cup?c=nld"},
+    {"q": "How many men's World Cup finals have the Netherlands lost?", "options": ["3", "2", "1", "0"], "answer": 0, "explain": "1974, 1978 and 2010.", "link": "/sport/world-cup?c=nld"},
     {"q": "Most of the Netherlands' Winter Olympic medals come from which sport?", "options": ["Speed skating", "Skiing", "Ice hockey", "Curling"], "answer": 0, "explain": "Many Dutch people skate on frozen canals in cold winters."},
     {"q": "Johan Cruyff was the star of which style of football?", "options": ["Total Football", "Catenaccio", "Route one", "Kick and rush"], "answer": 0, "explain": "Any outfield player could swap into any position. Catenaccio is a defensive Italian system."}
   ]

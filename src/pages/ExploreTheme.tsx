@@ -1,5 +1,5 @@
 import { useMemo } from 'react';
-import { Link, useNavigate, useParams, useSearchParams } from 'react-router-dom';
+import { Link, Navigate, useLocation, useNavigate, useParams, useSearchParams } from 'react-router-dom';
 import { ArrowRight, Play } from 'lucide-react';
 import { WorldMap } from '../components/WorldMap';
 import { CountrySearch } from '../components/CountrySearch';
@@ -8,7 +8,7 @@ import { useData } from '../components/useData';
 import { REGIONS, SOVEREIGN, countryPath, fmt, getCountry, type Country } from '../data/countries';
 import { bucketOf, ordinal, quintileCuts, rankCountries } from '../data/measures';
 import {
-  HIGHEST_POINT, THEME_SECTIONS, belowSeaLevel, doubleLandlocked, getTheme, landlockedByRegion, landlockedCountries, naturalWonders,
+  HIGHEST_POINT, THEME_SECTIONS, belowSeaLevel, sectionPath, themePath, doubleLandlocked, getTheme, landlockedByRegion, landlockedCountries, naturalWonders,
   type HeritageFile, type Theme,
 } from '../data/geography';
 import { Legend } from './DataTopic';
@@ -220,7 +220,7 @@ function Landlocked() {
               <tbody>
                 {regions.map((r) => (
                   <tr key={r.region}>
-                    <th scope="row"><Link to={`/explore?region=${r.region.toLowerCase()}`}>{r.region}</Link></th>
+                    <th scope="row"><Link to={`/countries?region=${r.region.toLowerCase()}`}>{r.region}</Link></th>
                     <td><span className="bar" style={{ width: `${Math.max(1, (r.list.length / maxRegion) * 70)}%` }} aria-hidden="true" /><span className="bar-value">{r.list.length} of {r.total}</span></td>
                   </tr>
                 ))}
@@ -345,15 +345,18 @@ function NaturalWonders() {
 
 const PAGES: Record<string, () => JSX.Element> = { mountains: Mountains, landlocked: Landlocked, 'natural-wonders': NaturalWonders, languages: Languages, 'flag-colours': FlagColours, organisations: Organisations, monarchies: Monarchies, 'nobel-prizes': NobelPrizes, research: Research, neighbours: Neighbours, currencies: Currencies, 'world-cup': WorldCup, olympics: Olympics };
 
+/** A theme page, at /<section>/<theme>. Old /explore/<theme> links and wrong sections redirect here. */
 export function ExploreTheme() {
   const { theme } = useParams();
+  const { pathname, search } = useLocation();
   const t: Theme | undefined = getTheme(theme);
   if (!t) return <NotFound />;
+  if (!pathname.startsWith(`${sectionPath(t.section)}/`)) return <Navigate to={themePath(t) + search} replace />;
   const Page = PAGES[t.slug];
   const section = THEME_SECTIONS.find((x) => x.name === t.section)!;
   return (
     <>
-      <PageHeader title={t.name} crumbs={[{ to: '/explore', label: 'Explore' }, { to: `/explore#${section.id}`, label: section.name }, { label: t.name }]}>
+      <PageHeader title={t.name} crumbs={[{ to: sectionPath(section.name), label: section.name }, { label: t.name }]}>
         <p>{t.blurb}</p>
       </PageHeader>
       <div className="container"><ThemeNav current={t} /></div>

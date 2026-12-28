@@ -901,3 +901,13 @@ a.chip:hover { color: var(--ink); background: var(--sun); background: var(--tint
 .review-why { display: grid; gap: var(--space-1); margin-top: var(--space-1) !important; color: var(--ink-muted); }
 
 .currency-list { list-style: none; margin: 0; padding: 0; display: grid; gap: var(--space-2); }
+
+/* ---------- Subject pages (/geography, /culture …) ---------- */
+.subject-themes { list-style: none; margin: var(--space-6) 0 0; padding: 0; display: grid; gap: var(--space-4); grid-template-columns: 1fr; }
+@media (min-width: 640px) { .subject-themes { grid-template-columns: repeat(2, 1fr); } }
+@media (min-width: 1025px) { .subject-themes { grid-template-columns: repeat(3, 1fr); } }
+.subject-theme { display: flex; flex-direction: column; gap: var(--space-2); height: 100%; color: var(--ink); text-decoration: none; transition: background var(--ease); }
+.subject-theme:hover { background: var(--tint-sun); color: var(--ink); }
+.subject-theme-name { font-family: var(--font-display); font-weight: 900; font-stretch: 125%; font-size: var(--text-xl); line-height: 1.15; }
+.subject-theme-fit { font-size: var(--text-lg); color: var(--pen); }
+.subject-theme-go { margin-top: auto; }

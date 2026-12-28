@@ -1,6 +1,6 @@
 import { useMemo } from 'react';
 import { Link } from 'react-router-dom';
-import { Compass, Flag, Landmark, Gamepad2, BarChart3, ArrowRight, RotateCcw, CalendarDays } from 'lucide-react';
+import { Flag, Landmark, Gamepad2, BarChart3, ArrowRight, RotateCcw, CalendarDays } from 'lucide-react';
 import { useWeakCounts } from '../components/MistakeReview';
 import { useData } from '../components/useData';
 import { ERAS, fmtRange, shortEraName } from '../data/eras';
@@ -13,7 +13,6 @@ import { THEMES, THEME_SECTIONS, themePath } from '../data/geography';
 import { themeLink } from '../components/ExploreLinks';
 
 const SECTIONS = [
-  { to: '/explore', icon: Compass, title: 'Explore', text: 'Maps of mountains, languages, flags, kings and queens, Nobel prizes and the World Cup.' },
   { to: '/countries', icon: Flag, title: 'Countries', text: 'A profile for every country and territory.' },
   { to: '/history', icon: Landmark, title: 'History', text: 'Nine eras, thousands of events, and what happened at the same time.' },
   { to: '/games', icon: Gamepad2, title: 'Games', text: 'Map, typing, quiz and timeline games, plus your weak spots.' },
@@ -92,7 +91,7 @@ export function Home() {
           <div className="hero-more">
             <CountrySearch placeholder="Search any country…" />
             <div className="hero-links">
-              <Link className="text-link" to="/explore">Explore the map <ArrowRight size={16} aria-hidden="true" /></Link>
+              <Link className="text-link" to="/countries">Browse the world map <ArrowRight size={16} aria-hidden="true" /></Link>
               <WeakSpotsChip />
             </div>
           </div>
@@ -122,7 +121,7 @@ export function Home() {
 
       <section className="container section home-sections" aria-labelledby="sections-h">
         <h2 id="sections-h">Where do you want to start?</h2>
-        <div className="grid grid-5">
+        <div className="grid grid-4">
           {SECTIONS.map((s) => (
             <Card key={s.to} to={s.to} icon={s.icon} title={s.title}><p className="muted">{s.text}</p></Card>
           ))}
@@ -130,12 +129,12 @@ export function Home() {
       </section>
 
       <section className="container section" aria-labelledby="themes-h">
-        <h2 id="themes-h">Explore the world by theme</h2>
-        <p className="muted prose">Every theme is a map you can tap, with a list beside it. Under each one: where today's country, {today.name}, fits.</p>
+        <h2 id="themes-h">Or pick a subject</h2>
+        <p className="muted prose">Geography, culture, politics, science and sport, each as maps you can tap with a list beside them. Under each one: where today's country, {today.name}, fits.</p>
         <div className="home-themes">
           {THEME_SECTIONS.map((sec) => (
             <div key={sec.id} className="card home-theme">
-              <h3 className="card-title"><Link to={`/explore#${sec.id}`}>{sec.name}</Link></h3>
+              <h3 className="card-title"><Link to={`/${sec.id}`}>{sec.name}</Link></h3>
               <p className="muted">{sec.blurb}</p>
               <ul>
                 {THEMES.filter((t) => t.section === sec.name).map((t) => {

@@ -8,7 +8,7 @@
   "culture": [
     {"q": "What is Nigeria's huge film industry called?", "options": ["Nollywood", "Bollywood", "Hollywood", "Lollywood"], "answer": 0, "explain": "It makes more films each year than almost any other country."},
     {"q": "Which Nigerian author wrote Things Fall Apart?", "options": ["Chinua Achebe", "Wole Soyinka", "Chimamanda Ngozi Adichie", "Ben Okri"], "answer": 0, "explain": "Published in 1958, it is one of the most read African novels."},
-    {"q": "In 1986 Wole Soyinka became the first African to win which Nobel Prize?", "options": ["Literature", "Peace", "Medicine", "Physics"], "answer": 0, "explain": "He is a playwright, poet and novelist.", "link": "/explore/nobel-prizes?c=nga"}
+    {"q": "In 1986 Wole Soyinka became the first African to win which Nobel Prize?", "options": ["Literature", "Peace", "Medicine", "Physics"], "answer": 0, "explain": "He is a playwright, poet and novelist.", "link": "/science/nobel-prizes?c=nga"}
   ],
   "sport": [
     {"q": "Nigeria won the men's Olympic football gold medal at which Games?", "options": ["Atlanta 1996", "Sydney 2000", "Seoul 1988", "Beijing 2008"], "answer": 0, "explain": "It beat Brazil and Argentina on the way."},

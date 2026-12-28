@@ -11,8 +11,8 @@
     {"q": "The Aztecs drank xocolatl, an early form of what?", "options": ["Hot chocolate", "Coffee", "Tea", "Tequila"], "answer": 0, "explain": "It was made from cacao beans and was often bitter and spicy."}
   ],
   "sport": [
-    {"q": "Mexico became the first country to host the men's World Cup three times in which year?", "options": ["2026", "1986", "1994", "2010"], "answer": 0, "explain": "It also hosted in 1970 and 1986.", "link": "/explore/world-cup?c=mex"},
-    {"q": "Mexico City hosted the Summer Olympics in which year?", "options": ["1968", "1972", "1984", "1956"], "answer": 0, "explain": "They were the first Games held in Latin America.", "link": "/explore/olympics?c=mex"},
+    {"q": "Mexico became the first country to host the men's World Cup three times in which year?", "options": ["2026", "1986", "1994", "2010"], "answer": 0, "explain": "It also hosted in 1970 and 1986.", "link": "/sport/world-cup?c=mex"},
+    {"q": "Mexico City hosted the Summer Olympics in which year?", "options": ["1968", "1972", "1984", "1956"], "answer": 0, "explain": "They were the first Games held in Latin America.", "link": "/sport/olympics?c=mex"},
     {"q": "What is lucha libre?", "options": ["Professional wrestling", "Bullfighting", "Boxing", "Rodeo"], "answer": 0, "explain": "Many luchadores wear masks and never show their faces in public."}
   ]
 }

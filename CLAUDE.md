@@ -21,9 +21,9 @@ Long term it will cover:
 
 ## Main navigation
 
-`Explore` · `Countries` · `History` · `Games` · `Data`
+`Countries` · `History` · `Geography` · `Culture` · `Politics` · `Science` · `Sport` · `Games` · `Data`
 
-Keep these five as the top-level sections. New subjects get added inside them, not as new top-level items, unless I agree otherwise.
+Agreed in December 2026: each subject is its own top-level tab (Explore was split up; old `/explore` links redirect). A subject tab has a hub page (`src/pages/Subject.tsx`) and theme pages at `/<subject>/<theme>`, and is built out towards History's depth one subject at a time. The world region map lives on Countries. Don't add further top-level tabs unless I agree. The nine tabs need about 1,000px, so phones and tablets (up to 1024px) use the menu button.
 
 ## Design direction
 

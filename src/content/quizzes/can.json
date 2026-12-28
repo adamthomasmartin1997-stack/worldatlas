@@ -13,6 +13,6 @@
   "sport": [
     {"q": "Which trophy is won by the champions of the National Hockey League?", "options": ["The Stanley Cup", "The Grey Cup", "The Calder Cup", "The Davis Cup"], "answer": 0, "explain": "The Grey Cup is Canadian football's prize."},
     {"q": "Canadian James Naismith invented which sport in 1891?", "options": ["Basketball", "Ice hockey", "Volleyball", "Lacrosse"], "answer": 0, "explain": "He invented it while teaching in Massachusetts, in the United States.", "link": "/countries/usa"},
-    {"q": "Vancouver hosted the Winter Olympics in which year?", "options": ["2010", "2006", "2002", "1988"], "answer": 0, "explain": "Calgary hosted in 1988, and Montreal the Summer Games in 1976.", "link": "/explore/olympics?c=can"}
+    {"q": "Vancouver hosted the Winter Olympics in which year?", "options": ["2010", "2006", "2002", "1988"], "answer": 0, "explain": "Calgary hosted in 1988, and Montreal the Summer Games in 1976.", "link": "/sport/olympics?c=can"}
   ]
 }

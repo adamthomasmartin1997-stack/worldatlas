@@ -11,7 +11,7 @@
     {"q": "Russian is written in which alphabet?", "options": ["Cyrillic", "Latin", "Greek", "Arabic"], "answer": 0, "explain": "Cyrillic is also used for Ukrainian, Bulgarian and Serbian, among others."}
   ],
   "sport": [
-    {"q": "Which Russian city hosted the 2014 Winter Olympics?", "options": ["Sochi", "Moscow", "Saint Petersburg", "Kazan"], "answer": 0, "explain": "Moscow hosted the Summer Games in 1980, as part of the Soviet Union.", "link": "/explore/olympics?c=rus"},
+    {"q": "Which Russian city hosted the 2014 Winter Olympics?", "options": ["Sochi", "Moscow", "Saint Petersburg", "Kazan"], "answer": 0, "explain": "Moscow hosted the Summer Games in 1980, as part of the Soviet Union.", "link": "/sport/olympics?c=rus"},
     {"q": "Which team won the 2018 men's World Cup, held in Russia?", "options": ["France", "Croatia", "Germany", "Brazil"], "answer": 0, "explain": "France beat Croatia 4–2 in the final in Moscow.", "link": "/countries/fra"},
     {"q": "Garry Kasparov was world champion in which game from 1985 to 2000?", "options": ["Chess", "Go", "Draughts", "Poker"], "answer": 0, "explain": "He played for the Soviet Union and then Russia."}
   ]

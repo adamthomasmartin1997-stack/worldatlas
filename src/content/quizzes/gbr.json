@@ -12,7 +12,7 @@
   ],
   "sport": [
     {"q": "Wimbledon is a famous tournament in which sport?", "options": ["Tennis", "Golf", "Cricket", "Rowing"], "answer": 0, "explain": "It is the oldest tennis tournament in the world, first held in 1877."},
-    {"q": "In which year did England win the men's FIFA World Cup?", "options": ["1966", "1970", "1990", "1954"], "answer": 0, "explain": "England beat West Germany 4–2 in the final at Wembley.", "link": "/explore/world-cup?c=gbr"},
-    {"q": "Which British city has hosted the Summer Olympics three times?", "options": ["London", "Manchester", "Birmingham", "Glasgow"], "answer": 0, "explain": "London hosted in 1908, 1948 and 2012.", "link": "/explore/olympics?c=gbr"}
+    {"q": "In which year did England win the men's FIFA World Cup?", "options": ["1966", "1970", "1990", "1954"], "answer": 0, "explain": "England beat West Germany 4–2 in the final at Wembley.", "link": "/sport/world-cup?c=gbr"},
+    {"q": "Which British city has hosted the Summer Olympics three times?", "options": ["London", "Manchester", "Birmingham", "Glasgow"], "answer": 0, "explain": "London hosted in 1908, 1948 and 2012.", "link": "/sport/olympics?c=gbr"}
   ]
 }

@@ -6,7 +6,7 @@
     {"q": "Poland vanished from the map in 1795. In which year did it become independent again?", "options": ["1918", "1945", "1848", "1989"], "answer": 0, "explain": "Its land had been split between Russia, Prussia and Austria."}
   ],
   "culture": [
-    {"q": "Marie Curie, the first person to win two Nobel Prizes, was born in which city?", "options": ["Warsaw", "Paris", "Kraków", "Vienna"], "answer": 0, "explain": "She did her prize-winning work in France.", "link": "/explore/nobel-prizes?c=pol"},
+    {"q": "Marie Curie, the first person to win two Nobel Prizes, was born in which city?", "options": ["Warsaw", "Paris", "Kraków", "Vienna"], "answer": 0, "explain": "She did her prize-winning work in France.", "link": "/science/nobel-prizes?c=pol"},
     {"q": "Which Polish composer is famous for his piano music?", "options": ["Frédéric Chopin", "Antonín Dvořák", "Franz Liszt", "Béla Bartók"], "answer": 0, "explain": "Warsaw holds an international Chopin piano competition every five years."},
     {"q": "Nicolaus Copernicus, from Toruń, argued that the Earth goes around what?", "options": ["The Sun", "The Moon", "Mars", "The Pole Star"], "answer": 0, "explain": "His book was published in 1543, the year he died."}
   ],

@@ -11,8 +11,8 @@
     {"q": "Which Italian city is built on more than 100 small islands in a lagoon?", "options": ["Venice", "Florence", "Genoa", "Milan"], "answer": 0, "explain": "Its streets are canals, crossed by hundreds of bridges."}
   ],
   "sport": [
-    {"q": "How many men's FIFA World Cups has Italy won?", "options": ["4", "2", "3", "5"], "answer": 0, "explain": "1934, 1938, 1982 and 2006.", "link": "/explore/world-cup?c=ita"},
+    {"q": "How many men's FIFA World Cups has Italy won?", "options": ["4", "2", "3", "5"], "answer": 0, "explain": "1934, 1938, 1982 and 2006.", "link": "/sport/world-cup?c=ita"},
     {"q": "The Giro d'Italia is a famous race in which sport?", "options": ["Cycling", "Motor racing", "Sailing", "Running"], "answer": 0, "explain": "It has been raced every year since 1909, apart from the war years."},
-    {"q": "Which city co-hosted the 2026 Winter Olympics with Cortina d'Ampezzo?", "options": ["Milan", "Turin", "Rome", "Bologna"], "answer": 0, "explain": "Turin hosted the Winter Games in 2006.", "link": "/explore/olympics?c=ita"}
+    {"q": "Which city co-hosted the 2026 Winter Olympics with Cortina d'Ampezzo?", "options": ["Milan", "Turin", "Rome", "Bologna"], "answer": 0, "explain": "Turin hosted the Winter Games in 2006.", "link": "/sport/olympics?c=ita"}
   ]
 }

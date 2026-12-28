@@ -56,9 +56,10 @@ button, input, select { font: inherit; color: inherit; }
 }
 .stack > * + * { margin-top: var(--space-4); }
 .grid { display: grid; gap: var(--space-6); grid-template-columns: 1fr; }
-@media (min-width: 640px) { .grid-2, .grid-3, .grid-5 { grid-template-columns: repeat(2, 1fr); } }
+@media (min-width: 640px) { .grid-2, .grid-3, .grid-4, .grid-5 { grid-template-columns: repeat(2, 1fr); } }
 @media (min-width: 1025px) {
   .grid-3 { grid-template-columns: repeat(3, 1fr); }
+  .grid-4 { grid-template-columns: repeat(4, 1fr); }
   .grid-5 { grid-template-columns: repeat(5, 1fr); }
 }
 .prose { max-width: var(--measure); }

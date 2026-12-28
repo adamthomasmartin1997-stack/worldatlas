@@ -12,7 +12,7 @@
   ],
   "sport": [
     {"q": "When South Africa won the 1995 Rugby World Cup at home, who handed the trophy to captain François Pienaar?", "options": ["Nelson Mandela", "Desmond Tutu", "F. W. de Klerk", "Thabo Mbeki"], "answer": 0, "explain": "Mandela wore a Springbok shirt, a symbol of a new, united country."},
-    {"q": "South Africa became the first African country to host the men's World Cup in which year?", "options": ["2010", "2006", "2014", "2002"], "answer": 0, "explain": "Spain won the tournament.", "link": "/explore/world-cup?c=zaf"},
+    {"q": "South Africa became the first African country to host the men's World Cup in which year?", "options": ["2010", "2006", "2014", "2002"], "answer": 0, "explain": "Spain won the tournament.", "link": "/sport/world-cup?c=zaf"},
     {"q": "The Springboks are South Africa's national team in which sport?", "options": ["Rugby union", "Cricket", "Football", "Netball"], "answer": 0, "explain": "The football team is called Bafana Bafana."}
   ]
 }

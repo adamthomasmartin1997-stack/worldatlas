@@ -11,7 +11,7 @@
     {"q": "Which animal appears on Australia's coat of arms with the emu?", "options": ["The kangaroo", "The koala", "The platypus", "The wombat"], "answer": 0, "explain": "Neither animal can easily walk backwards, which is often given as the reason."}
   ],
   "sport": [
-    {"q": "Which Australian city hosted the 1956 Summer Olympics?", "options": ["Melbourne", "Sydney", "Brisbane", "Perth"], "answer": 0, "explain": "Sydney hosted in 2000, and Brisbane will in 2032.", "link": "/explore/olympics?c=aus"},
+    {"q": "Which Australian city hosted the 1956 Summer Olympics?", "options": ["Melbourne", "Sydney", "Brisbane", "Perth"], "answer": 0, "explain": "Sydney hosted in 2000, and Brisbane will in 2032.", "link": "/sport/olympics?c=aus"},
     {"q": "The Ashes is a series between Australia and England in which sport?", "options": ["Cricket", "Rugby union", "Tennis", "Netball"], "answer": 0, "explain": "It began in 1882.", "link": "/countries/gbr"},
     {"q": "Cathy Freeman lit the Olympic cauldron in Sydney in 2000, then won gold in which event?", "options": ["400 metres", "100 metres", "800 metres", "Long jump"], "answer": 0, "explain": "She is a Kuku Yalanji and Birri Gubba woman."}
   ]

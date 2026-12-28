@@ -3,7 +3,7 @@
   "history": [
     {"q": "Kenya became independent from Britain in which year?", "options": ["1963", "1957", "1980", "1945"], "answer": 0, "explain": "Independence Day is 12 December.", "link": "/countries/gbr"},
     {"q": "Who was Kenya's first president?", "options": ["Jomo Kenyatta", "Daniel arap Moi", "Mwai Kibaki", "Uhuru Kenyatta"], "answer": 0, "explain": "His son Uhuru Kenyatta was president from 2013 to 2022."},
-    {"q": "Wangari Maathai won the 2004 Nobel Peace Prize after her movement planted millions of what?", "options": ["Trees", "Crops", "Schools", "Wells"], "answer": 0, "explain": "Her Green Belt Movement planted more than 30 million trees.", "link": "/explore/nobel-prizes?c=ken"}
+    {"q": "Wangari Maathai won the 2004 Nobel Peace Prize after her movement planted millions of what?", "options": ["Trees", "Crops", "Schools", "Wells"], "answer": 0, "explain": "Her Green Belt Movement planted more than 30 million trees.", "link": "/science/nobel-prizes?c=ken"}
   ],
   "culture": [
     {"q": "The word 'safari' comes from Swahili. What does it mean?", "options": ["Journey", "Lion", "Grassland", "Camera"], "answer": 0, "explain": "Swahili is one of Kenya's two official languages, with English."},

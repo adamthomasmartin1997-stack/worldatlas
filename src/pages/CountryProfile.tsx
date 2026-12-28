@@ -362,7 +362,7 @@ function Profile({ c, content }: { c: Country; content: CountryContent | undefin
                 <div key={m.title} className="item-card">
                   <span className="item-title">{m.url ? <a href={m.url} target="_blank" rel="noreferrer">{m.title}</a> : m.title}</span>
                   <span className="muted">{m.text}</span>
-                  <Link className="text-link" to={`/explore/organisations?org=${orgSlug(m.key)}&c=${c.cca3.toLowerCase()}`}>See every member on a map <ArrowRight size={16} aria-hidden="true" /></Link>
+                  <Link className="text-link" to={`/politics/organisations?org=${orgSlug(m.key)}&c=${c.cca3.toLowerCase()}`}>See every member on a map <ArrowRight size={16} aria-hidden="true" /></Link>
                 </div>
               ))}</div>
             </div>
@@ -450,7 +450,7 @@ function Profile({ c, content }: { c: Country; content: CountryContent | undefin
     <>
       <section className="container country-hero" aria-labelledby="country-h">
         <div className="country-hero-copy">
-          <Breadcrumbs items={[{ to: '/countries', label: 'Countries' }, { to: `/explore?region=${region}`, label: c.region }, { label: c.name }]} />
+          <Breadcrumbs items={[{ to: '/countries', label: 'Countries' }, { to: `/countries?region=${region}`, label: c.region }, { label: c.name }]} />
           <span className="sticker sticker-green">{c.subregion ?? c.region}</span>
           <div className="country-title">
             {c.flag && <img className="flag country-flag" src={flagUrl(c)} alt={`Flag of ${c.name}`} width={96} height={72} />}
@@ -506,7 +506,7 @@ function Profile({ c, content }: { c: Country; content: CountryContent | undefin
           <div className="grid grid-3">
             {nearby.map((n) => <Card key={n.cca3} to={countryPath(n)} title={n.name}><p className="muted">Capital: {n.capital[0] ?? '—'}</p></Card>)}
           </div>
-          <p><Link className="text-link" to={`/explore?region=${region}`}>See all of {c.region} on the map <ArrowRight size={16} aria-hidden="true" /></Link></p>
+          <p><Link className="text-link" to={`/countries?region=${region}`}>See all of {c.region} on the map <ArrowRight size={16} aria-hidden="true" /></Link></p>
         </section>
       )}
     </>

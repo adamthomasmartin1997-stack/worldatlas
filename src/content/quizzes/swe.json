@@ -1,7 +1,7 @@
 {
   "status": "draft",
   "history": [
-    {"q": "Alfred Nobel, who left his fortune to set up the Nobel Prizes, invented what?", "options": ["Dynamite", "The telephone", "The safety match", "The zip"], "answer": 0, "explain": "He was a Swedish chemist and died in 1896.", "link": "/explore/nobel-prizes?c=swe"},
+    {"q": "Alfred Nobel, who left his fortune to set up the Nobel Prizes, invented what?", "options": ["Dynamite", "The telephone", "The safety match", "The zip"], "answer": 0, "explain": "He was a Swedish chemist and died in 1896.", "link": "/science/nobel-prizes?c=swe"},
     {"q": "Sweden joined NATO in which year?", "options": ["2024", "1949", "1995", "2009"], "answer": 0, "explain": "It had stayed out of military alliances for about 200 years. It joined the EU in 1995."},
     {"q": "Sweden ruled which neighbouring country until 1809?", "options": ["Finland", "Norway", "Denmark", "Estonia"], "answer": 0, "explain": "Finland then became part of the Russian Empire.", "link": "/countries/fin"}
   ],
@@ -11,8 +11,8 @@
     {"q": "At which summer festival do Swedes dance around a maypole?", "options": ["Midsummer", "Lucia", "Easter", "Walpurgis Night"], "answer": 0, "explain": "Lucia, with candles, is celebrated in December."}
   ],
   "sport": [
-    {"q": "Sweden reached the 1958 men's World Cup final at home but lost to which team?", "options": ["Brazil", "West Germany", "Hungary", "Italy"], "answer": 0, "explain": "A 17-year-old Pelé scored twice in the final.", "link": "/explore/world-cup?c=swe"},
-    {"q": "Stockholm hosted the Summer Olympics in which year?", "options": ["1912", "1936", "1956", "1896"], "answer": 0, "explain": "Its Olympic Stadium is still used today.", "link": "/explore/olympics?c=swe"},
+    {"q": "Sweden reached the 1958 men's World Cup final at home but lost to which team?", "options": ["Brazil", "West Germany", "Hungary", "Italy"], "answer": 0, "explain": "A 17-year-old Pelé scored twice in the final.", "link": "/sport/world-cup?c=swe"},
+    {"q": "Stockholm hosted the Summer Olympics in which year?", "options": ["1912", "1936", "1956", "1896"], "answer": 0, "explain": "Its Olympic Stadium is still used today.", "link": "/sport/olympics?c=swe"},
     {"q": "Björn Borg won five Wimbledon titles in a row. In which year did he win the last?", "options": ["1980", "1976", "1984", "1972"], "answer": 0, "explain": "His run began in 1976."}
   ]
 }

@@ -13,6 +13,6 @@
   "sport": [
     {"q": "Spain won its first men's FIFA World Cup in 2010. Which country hosted it?", "options": ["South Africa", "Brazil", "Germany", "Japan"], "answer": 0, "explain": "It was the first World Cup held in Africa.", "link": "/countries/zaf"},
     {"q": "What are matches between Real Madrid and FC Barcelona called?", "options": ["El Clásico", "El Derbi", "La Liga Final", "El Superclásico"], "answer": 0, "explain": "El Superclásico is Argentina's Boca Juniors against River Plate."},
-    {"q": "Barcelona hosted the Summer Olympics in which year?", "options": ["1992", "1982", "1996", "1972"], "answer": 0, "explain": "Spain hosted the men's World Cup ten years earlier, in 1982.", "link": "/explore/olympics?c=esp"}
+    {"q": "Barcelona hosted the Summer Olympics in which year?", "options": ["1992", "1982", "1996", "1972"], "answer": 0, "explain": "Spain hosted the men's World Cup ten years earlier, in 1982.", "link": "/sport/olympics?c=esp"}
   ]
 }

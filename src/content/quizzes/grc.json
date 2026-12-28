@@ -11,7 +11,7 @@
     {"q": "The word 'alphabet' comes from the first two Greek letters: alpha and what?", "options": ["Beta", "Gamma", "Delta", "Omega"], "answer": 0, "explain": "Omega is the last letter."}
   ],
   "sport": [
-    {"q": "Athens hosted the first modern Olympic Games in which year?", "options": ["1896", "1900", "1908", "1924"], "answer": 0, "explain": "Athens hosted again in 2004.", "link": "/explore/olympics?c=grc"},
+    {"q": "Athens hosted the first modern Olympic Games in which year?", "options": ["1896", "1900", "1908", "1924"], "answer": 0, "explain": "Athens hosted again in 2004.", "link": "/sport/olympics?c=grc"},
     {"q": "Greece surprised the football world by winning which tournament in 2004?", "options": ["The European Championship", "The World Cup", "The Champions League", "The Confederations Cup"], "answer": 0, "explain": "Greece beat the hosts, Portugal, in the final.", "link": "/countries/prt"},
     {"q": "The marathon is named after a legendary run from Marathon to which city?", "options": ["Athens", "Sparta", "Olympia", "Delphi"], "answer": 0, "explain": "Legend says a messenger ran to Athens with news of victory over the Persians in 490 BC."}
   ]

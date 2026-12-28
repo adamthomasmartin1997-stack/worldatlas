@@ -12,7 +12,7 @@
   ],
   "sport": [
     {"q": "Taekwondo, an Olympic sport since 2000, comes from which country?", "options": ["South Korea", "Japan", "China", "Thailand"], "answer": 0, "explain": "Its name means roughly 'the way of the foot and fist'."},
-    {"q": "Seoul hosted the Summer Olympics in which year?", "options": ["1988", "1984", "1992", "1980"], "answer": 0, "explain": "PyeongChang hosted the Winter Games in 2018.", "link": "/explore/olympics?c=kor"},
+    {"q": "Seoul hosted the Summer Olympics in which year?", "options": ["1988", "1984", "1992", "1980"], "answer": 0, "explain": "PyeongChang hosted the Winter Games in 2018.", "link": "/sport/olympics?c=kor"},
     {"q": "Son Heung-min captained which English club to the 2025 Europa League title?", "options": ["Tottenham Hotspur", "Manchester United", "Arsenal", "Chelsea"], "answer": 0, "explain": "It was Tottenham's first trophy in 17 years."}
   ]
 }

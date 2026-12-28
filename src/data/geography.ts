@@ -31,7 +31,9 @@ export const THEMES: Theme[] = [
 ];
 
 export const getTheme = (slug: string | undefined) => THEMES.find((t) => t.slug === slug);
-export const themePath = (t: Theme) => `/explore/${t.slug}`;
+/** The top-level tab a section lives under, e.g. /geography. */
+export const sectionPath = (name: ThemeSection) => `/${THEME_SECTIONS.find((s) => s.name === name)!.id}`;
+export const themePath = (t: Theme) => `${sectionPath(t.section)}/${t.slug}`;
 
 const metres = (v: number) => `${fmt.format(Math.round(v))} m`;
 
