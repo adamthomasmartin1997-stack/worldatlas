@@ -10,6 +10,7 @@ import { Home } from './pages/Home';
 function page<K extends string>(load: () => Promise<Record<K, ComponentType>>, name: K) {
   return lazy(() => load().then((m) => ({ default: m[name] })));
 }
+const LongShot = page(() => import('./pages/games/LongShot'), 'LongShot');
 const Subject = page(() => import('./pages/Subject'), 'Subject');
 const Countries = page(() => import('./pages/Countries'), 'Countries');
 const CountryProfile = page(() => import('./pages/CountryProfile'), 'CountryProfile');
@@ -90,6 +91,7 @@ const router = createRouter([
       // Which came first? became Timeline builder (more events, weak spots); old links still work.
       { path: '/games/which-came-first', element: <RedirectKeepingQuery to="/games/timeline" /> },
       { path: '/games/who-am-i', element: <WhoAmI /> },
+      { path: '/games/long-shot', element: <LongShot /> },
       { path: '/games/speed-round', element: <SpeedRound /> },
       { path: '/games/name-the-capitals', element: <NameTheCapitals /> },
       { path: '/data', element: <Data /> },

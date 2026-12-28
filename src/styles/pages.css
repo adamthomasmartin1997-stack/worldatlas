@@ -911,3 +911,18 @@ a.chip:hover { color: var(--ink); background: var(--sun); background: var(--tint
 .subject-theme-name { font-family: var(--font-display); font-weight: 900; font-stretch: 125%; font-size: var(--text-xl); line-height: 1.15; }
 .subject-theme-fit { font-size: var(--text-lg); color: var(--pen); }
 .subject-theme-go { margin-top: auto; }
+
+/* ---------- Long shot ---------- */
+.ls-prompt { font-size: var(--text-2xl); line-height: 1.2; margin: 0 0 var(--space-2); }
+.ls-prompt .muted { display: block; font-family: var(--font-sans); font-weight: 700; font-stretch: 100%; font-size: var(--text-lg); }
+.ls-note { color: var(--pen); font-size: var(--text-lg); margin: var(--space-3) 0 0; }
+.ls-results { list-style: none; margin: var(--space-6) 0 0; padding: 0; display: grid; gap: var(--space-3); }
+.ls-result { border: var(--outline); border-radius: var(--radius-control); padding: var(--space-3) var(--space-4); background: var(--surface); }
+.ls-result.correct { background: var(--tint-green); }
+.ls-result.incorrect { background: var(--tint-coral); }
+.ls-result p { margin: 0; }
+.ls-result-prompt { font-weight: 700; }
+.ls-result-answer { display: flex; flex-wrap: wrap; align-items: center; gap: var(--space-2); margin-top: var(--space-2) !important; font-size: var(--text-lg); }
+.ls-points { margin-left: auto; }
+.ls-rarest { margin-top: var(--space-2) !important; color: var(--ink-muted); font-size: var(--text-sm); }
+.ls-final { margin-top: var(--space-2); }
