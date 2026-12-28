@@ -1,5 +1,5 @@
 /**
- * Long shot: name a country that fits each prompt. Any country that fits scores, but the less well
+ * Off the map: name a country that fits each prompt. Any country that fits scores, but the less well
  * known it is, the more it scores: only the least-known fitting country is worth the full 100.
  *
  * Prompts are built from the site's own data (region, coast, borders, languages, currency, flag
@@ -141,11 +141,11 @@ export function promptsFor(seed: string): Prompt[] {
   return picked;
 }
 
-export const dailySeed = (d = new Date()) => `long-shot-${dayKey(d)}`;
+export const dailySeed = (d = new Date()) => `off-the-map-${dayKey(d)}`;
 
 // ---- Saved daily games ------------------------------------------------------------------------
 
-const KEY = 'ww-long-shot.v1';
+const KEY = 'ww-off-the-map.v1';
 /** The countries picked so far today, one per prompt (cca3), in order. */
 export interface SavedGame { answers: string[] }
 
@@ -162,5 +162,5 @@ export function saveGame(game: SavedGame, day = dayKey()) {
 /** A result to share, without the answers: points per prompt. */
 export function shareText(points: number[], day: string, url: string) {
   const total = points.reduce((a, b) => a + b, 0);
-  return `Worldwise Long shot ${day}\n${points.join(' · ')}\nTotal ${total} of ${PROMPTS_PER_GAME * MAX_POINTS}\n${url}`;
+  return `Worldwise Off the map ${day}\n${points.join(' · ')}\nTotal ${total} of ${PROMPTS_PER_GAME * MAX_POINTS}\n${url}`;
 }

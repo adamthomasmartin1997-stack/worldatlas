@@ -1,9 +1,15 @@
 {
- "_readme": "Language names from mledoze/countries that are dialect labels or out of date, mapped to the language itself, so each country shows on the right language map. Applied by scripts/build-data.mjs. Moldova's constitution has named its language Romanian since 2023.",
+ "_readme": "Language names from mledoze/countries that are dialect labels or out of date, mapped to the language itself, so each country shows on the right language map. Applied by scripts/build-data.mjs. Moldova's constitution has named its language Romanian since 2023. 'remove' drops languages that are widely spoken but not official: Belize's only official language is English.",
  "rename": {
   "Swiss German": "German",
   "Austro-Bavarian German": "German",
   "Southern Sotho": "Sotho",
   "Moldavian": "Romanian"
+ },
+ "remove": {
+  "BLZ": [
+   "Spanish",
+   "Belizean Creole"
+  ]
  }
 }

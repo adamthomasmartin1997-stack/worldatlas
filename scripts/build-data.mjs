@@ -52,6 +52,7 @@ const gov = load('data/sources/wikidata-government.json')?.countries ?? {};
 const mottos = load('data/sources/wikidata-mottos.json')?.countries ?? {};
 const govFixes = load('data/government-corrections.json') ?? {};
 const languageRename = load('data/language-corrections.json')?.rename ?? {};
+const languageRemove = load('data/language-corrections.json')?.remove ?? {};
 const currencyFixes = load('data/currency-corrections.json') ?? {};
 const fame = load('data/sources/wikidata-fame.json')?.countries ?? {};
 // Landmark photos (data/photos, data/sources/landmarks.json) are kept for a future gallery but not built into the site yet.
@@ -157,7 +158,7 @@ const out = countries
     region: c.region,
     subregion: c.subregion || null,
     capital: c.capital ?? [],
-    languages: [...new Set(Object.values(c.languages ?? {}).map((l) => languageRename[l] ?? l))],
+    languages: [...new Set(Object.values(c.languages ?? {}).map((l) => languageRename[l] ?? l))].filter((l) => !languageRemove[c.cca3]?.includes(l)),
     currencies: currencyFixes.currencies?.[c.cca3] ?? Object.entries(c.currencies ?? {}).map(([code, v]) => ({ code, name: v.name })),
     area: area(c.cca3, c.area),
     highestPoint: wd[c.cca3]?.highestPoint ?? null,

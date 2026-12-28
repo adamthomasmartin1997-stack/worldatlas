@@ -19,7 +19,7 @@ const GAMES: Game[] = [
   { id: 'flags', icon: Flag, title: 'Flags', text: 'Name the country from its flag, or pick the right flag from four. Hard mode uses look-alike flags.', regions: true, best: pct('flags') },
   { id: 'silhouettes', icon: Shapes, title: 'Silhouettes', text: 'Name the country from its outline alone. Hard mode picks neighbours of a similar size.', regions: true, best: pct('silhouettes') },
   { id: 'higher-lower', icon: ArrowUpDown, title: 'Higher or lower', text: 'More people? Bigger? Longer lives? Compare real numbers and keep your streak going.', regions: true, best: (r) => { const b = getBest(`higher-lower-population-${r}-medium`); return b == null ? null : `streak ${b}`; } },
-  { id: 'long-shot', icon: Crosshair, title: 'Long shot', text: 'Five prompts a day. Any country that fits scores, but only the least-known one gets 100. Hard to max out.', regions: false, links: [{ to: '/games/long-shot', label: "Today's five" }, { to: '/games/long-shot?mode=practice', label: 'Practice' }], best: () => { const b = getBest('long-shot'); return b == null ? null : `${b} of 500`; } },
+  { id: 'off-the-map', icon: Crosshair, title: 'Off the map', text: 'Five prompts a day. Any country that fits scores, but only the least-known one gets 100. Hard to max out.', regions: false, links: [{ to: '/games/off-the-map', label: "Today's five" }, { to: '/games/off-the-map?mode=practice', label: 'Practice' }], best: () => { const b = getBest('off-the-map'); return b == null ? null : `${b} of 500`; } },
   { id: 'who-am-i', icon: HelpCircle, title: 'Who am I?', text: 'Guess the country from as few clues as you can. Each clue is easier, but worth less.', regions: false, links: [{ to: '/games/who-am-i?level=easy', label: 'Easy' }, { to: '/games/who-am-i', label: 'Medium' }, { to: '/games/who-am-i?level=hard', label: 'Hard' }] },
   { id: 'border-chain', icon: Route, title: 'Border chain', text: 'Travel overland from one country to another, naming each neighbour along the way.', regions: false, links: [{ to: '/games/border-chain?level=easy', label: 'Easy' }, { to: '/games/border-chain', label: 'Medium' }, { to: '/games/border-chain?level=hard', label: 'Hard' }] },
   { id: 'timeline', icon: CalendarRange, title: 'Timeline builder', text: 'Put five real events from history in order, from the pyramids to the World Cup. Pick an era or play them all.', regions: false, links: [{ to: '/games/timeline?level=easy', label: 'Easy' }, { to: '/games/timeline', label: 'Medium' }, { to: '/games/timeline?level=hard', label: 'Hard' }] },
@@ -31,7 +31,7 @@ const GAMES: Game[] = [
 ];
 
 const GROUPS = [
-  { title: 'Puzzles', text: 'Think it through: clues, routes and timelines.', ids: ['long-shot', 'timeline', 'mystery', 'who-am-i', 'border-chain'] },
+  { title: 'Puzzles', text: 'Think it through: clues, routes and timelines.', ids: ['off-the-map', 'timeline', 'mystery', 'who-am-i', 'border-chain'] },
   { title: 'Quick-fire quizzes', text: 'Four options, one right answer. Pick easy, medium or hard.', ids: ['flags', 'silhouettes', 'capitals', 'higher-lower', 'speed-round'] },
   { title: 'Map and typing games', text: 'Type or click your way around the map against the clock.', ids: ['find-on-map', 'name-the-countries', 'name-the-capitals'] },
 ];

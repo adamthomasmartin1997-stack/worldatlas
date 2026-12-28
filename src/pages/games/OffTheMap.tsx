@@ -9,14 +9,14 @@ import { flagUrl } from '../../lib/difficulty';
 import { getBest, saveBest } from '../../lib/progress';
 import {
   MAX_POINTS, PROMPTS_PER_GAME, dailySeed, fitting, pointsFor, promptsFor, rarest, readGame, saveGame, shareText,
-} from '../../lib/longShot';
+} from '../../lib/offTheMap';
 
 /**
- * Long shot: five prompts, one country each. Anything that fits scores, but only the least-known
+ * Off the map: five prompts, one country each. Anything that fits scores, but only the least-known
  * fitting country is worth 100. The daily game is the same for everyone and can be played once;
  * practice deals a new random set every time.
  */
-export function LongShot() {
+export function OffTheMap() {
   const [params, setParams] = useSearchParams();
   const practice = params.get('mode') === 'practice';
   const today = dayKey();
@@ -32,7 +32,7 @@ export function LongShot() {
   const done = answers.length >= PROMPTS_PER_GAME;
   const i = answers.length;
   const prompt = prompts[Math.min(i, PROMPTS_PER_GAME - 1)];
-  const bestKey = practice ? 'long-shot-practice' : 'long-shot';
+  const bestKey = practice ? 'off-the-map-practice' : 'off-the-map';
   const best = getBest(bestKey);
 
   const answer = (c: Country) => {
@@ -56,7 +56,7 @@ export function LongShot() {
 
   return (
     <div className="dark play-screen">
-      <PageHeader dark crumbs={[{ to: '/games', label: 'Games' }, { label: 'Long shot' }]} title="Long shot">
+      <PageHeader dark crumbs={[{ to: '/games', label: 'Games' }, { label: 'Off the map' }]} title="Off the map">
         <p className="muted">Name a country that fits each prompt. Any fitting country scores, but the less well known it is, the more it's worth. Only the least-known fitting country gets the full {MAX_POINTS}.</p>
       </PageHeader>
       <div className="container play-body">
@@ -65,7 +65,7 @@ export function LongShot() {
           <button className={practice ? 'on' : ''} aria-pressed={practice} onClick={() => switchMode(true)}>Practice</button>
         </div>
 
-        <div className="quiz-card long-shot">
+        <div className="quiz-card off-the-map">
           <div className="quiz-progress"><span>{done ? 'Finished' : `Prompt ${i + 1} of ${PROMPTS_PER_GAME}`}</span><span>Score {total}</span></div>
           <div className="progress-bar" aria-hidden="true"><span style={{ width: `${(i / PROMPTS_PER_GAME) * 100}%` }} /></div>
 
@@ -107,7 +107,7 @@ export function LongShot() {
                       <Link to={countryPath(c)}>{c.name}</Link>
                       <strong className="ls-points">{pts > 0 ? `+${pts}` : "Doesn't fit · 0"}</strong>
                     </p>
-                    <p className="ls-rarest">Long shots: {top.map((t, n) => <span key={t.country.cca3}>{n > 0 && ', '}<Link to={countryPath(t.country)}>{t.country.name}</Link> ({t.points})</span>)}</p>
+                    <p className="ls-rarest">Rarest picks: {top.map((t, n) => <span key={t.country.cca3}>{n > 0 && ', '}<Link to={countryPath(t.country)}>{t.country.name}</Link> ({t.points})</span>)}</p>
                   </li>
                 );
               })}

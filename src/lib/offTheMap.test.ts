@@ -1,8 +1,8 @@
 import { describe, expect, it } from 'vitest';
-import { ALL_PROMPTS, MAX_POINTS, PROMPTS_PER_GAME, fitting, pointsFor, promptById, promptsFor, rarest, dailySeed, shareText } from './longShot';
+import { ALL_PROMPTS, MAX_POINTS, PROMPTS_PER_GAME, fitting, pointsFor, promptById, promptsFor, rarest, dailySeed, shareText } from './offTheMap';
 import { getCountry } from '../data/countries';
 
-describe('Long shot', () => {
+describe('Off the map', () => {
   it('has plenty of prompts, each with a real choice', () => {
     expect(ALL_PROMPTS.length).toBeGreaterThan(80);
     for (const p of ALL_PROMPTS) {

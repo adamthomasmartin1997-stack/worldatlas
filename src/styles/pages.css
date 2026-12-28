@@ -912,7 +912,7 @@ a.chip:hover { color: var(--ink); background: var(--sun); background: var(--tint
 .subject-theme-fit { font-size: var(--text-lg); color: var(--pen); }
 .subject-theme-go { margin-top: auto; }
 
-/* ---------- Long shot ---------- */
+/* ---------- Off the map ---------- */
 .ls-prompt { font-size: var(--text-2xl); line-height: 1.2; margin: 0 0 var(--space-2); }
 .ls-prompt .muted { display: block; font-family: var(--font-sans); font-weight: 700; font-stretch: 100%; font-size: var(--text-lg); }
 .ls-note { color: var(--pen); font-size: var(--text-lg); margin: var(--space-3) 0 0; }
