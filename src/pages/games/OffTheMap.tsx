@@ -8,9 +8,11 @@ import { dayKey } from '../../lib/daily';
 import { flagUrl } from '../../lib/difficulty';
 import { getBest, saveBest } from '../../lib/progress';
 import {
-  LIVES, MAX_POINTS, PROMPTS_PER_GAME, SECONDS_PER_PROMPT, dailySeed, fitting, pointsFor, promptsFor, rarest, readGame,
+  LIVES, MAX_POINTS, POINTS_LADDER, rarityRank, PROMPTS_PER_GAME, SECONDS_PER_PROMPT, dailySeed, fitting, pointsFor, promptsFor, rarest, readGame,
   saveGame, shareText, type SavedGame,
 } from '../../lib/offTheMap';
+
+const ordinal = (n: number) => `${n}${n % 100 >= 11 && n % 100 <= 13 ? 'th' : ['th', 'st', 'nd', 'rd'][n % 10] ?? 'th'}`;
 
 const EMPTY: SavedGame = { answers: [], wrong: [], startedAt: null };
 
@@ -111,6 +113,13 @@ export function OffTheMap() {
               <p>{i === 0
                 ? `Seven prompts. Each one gets ${SECONDS_PER_PROMPT} seconds and ${LIVES} lives, and the clock starts when you do.`
                 : `Prompt ${i + 1} is ready. The clock starts when you press the button.`}</p>
+              <div className="ls-ladder">
+                <p><strong>How points work.</strong> Every country that fits is ranked from the rarest pick to the most obvious. The rarest pick scores {MAX_POINTS}, and each place after it is worth less:</p>
+                <ol aria-label="Points by place">
+                  {POINTS_LADDER.map((pts, k) => <li key={k}><span>{ordinal(k + 1)}</span> <strong>{pts}</strong></li>)}
+                  <li><span>then</span> <strong>1–2</strong></li>
+                </ol>
+              </div>
               <button className="btn btn-primary" onClick={start}><Play size={18} aria-hidden="true" /> {i === 0 ? 'Start' : 'Next prompt'}</button>
             </div>
           )}
@@ -168,6 +177,7 @@ export function OffTheMap() {
                       ) : <span>{tried.length >= LIVES ? 'Out of lives' : 'Out of time'}</span>}
                       <strong className="ls-points">{pts > 0 ? `+${pts}` : '0'}</strong>
                     </p>
+                    {c && (() => { const r = rarityRank(p, c)!; return <p className="ls-rank">{r.rank === 1 ? `The rarest pick of the ${r.of} that fit.` : `${ordinal(r.rank)} rarest pick of the ${r.of} that fit.`}</p>; })()}
                     {tried.length > 0 && <p className="ls-tried">Didn't fit: {tried.join(', ')}</p>}
                     <p className="ls-rarest">Rarest picks: {rarest(p).map((t, m) => <span key={t.country.cca3}>{m > 0 && ', '}<Link to={countryPath(t.country)}>{t.country.name}</Link> ({t.points})</span>)}</p>
                   </li>

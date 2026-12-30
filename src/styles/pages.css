@@ -935,4 +935,10 @@ a.chip:hover { color: var(--ink); background: var(--sun); background: var(--tint
 .ls-lives svg.on { color: var(--ink); fill: var(--coral); }
 .ls-clock { height: 8px; border: var(--outline); border-radius: var(--radius-pill); overflow: hidden; margin-bottom: var(--space-4); background: var(--surface); }
 .ls-clock span { display: block; height: 100%; background: var(--sun); transition: width 250ms linear; }
+.ls-ladder p { font-size: var(--text-base); }
+.ls-ladder ol { list-style: none; margin: var(--space-2) 0 0; padding: 0; display: flex; flex-wrap: wrap; gap: var(--space-2); }
+.ls-ladder li { border: var(--outline); border-radius: var(--radius-tag); padding: var(--space-1) var(--space-2); background: var(--surface); }
+.ls-ladder li:first-child { background: var(--tint-sun); }
+.ls-ladder li span { color: var(--ink-muted); }
+.ls-rank { margin-top: var(--space-1) !important; color: var(--ink-muted); }
 .ls-tried { margin-top: var(--space-2) !important; color: var(--pen); }

@@ -110,6 +110,16 @@ export function pointsFor(p: Prompt, c: Country): number {
   return Math.max(1, Math.round(MAX_POINTS * DECAY ** fromRarest));
 }
 
+/** Where `c` sits among the fitting countries, counted from the rarest pick (1) — or null if it doesn't fit. */
+export function rarityRank(p: Prompt, c: Country): { rank: number; of: number } | null {
+  const list = fitting(p);
+  const i = list.findIndex((x) => x.cca3 === c.cca3);
+  return i < 0 ? null : { rank: list.length - i, of: list.length };
+}
+
+/** Points for the 1st, 2nd, 3rd… rarest pick, for explaining the scoring. */
+export const POINTS_LADDER = Array.from({ length: 8 }, (_, k) => Math.max(1, Math.round(MAX_POINTS * DECAY ** k)));
+
 /** The least-known fitting countries with their points, rarest first, for the reveal after each answer. */
 export function rarest(p: Prompt, n = 3) {
   return fitting(p).slice(-n).reverse().map((c) => ({ country: c, points: pointsFor(p, c) }));

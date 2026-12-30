@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { ALL_PROMPTS, MAX_POINTS, PROMPTS_PER_GAME, fitting, pointsFor, promptById, promptsFor, rarest, dailySeed, shareText } from './offTheMap';
+import { ALL_PROMPTS, MAX_POINTS, PROMPTS_PER_GAME, fitting, pointsFor, promptById, promptsFor, rarest, rarityRank, POINTS_LADDER, dailySeed, shareText } from './offTheMap';
 import { getCountry } from '../data/countries';
 
 describe('Off the map', () => {
@@ -29,6 +29,9 @@ describe('Off the map', () => {
     expect(pointsFor(p, getCountry('fra')!)).toBeLessThan(10);
     expect(pointsFor(p, getCountry('gbr')!)).toBe(0);
     expect(rarest(p)[0].points).toBe(MAX_POINTS);
+    expect(rarityRank(p, list[list.length - 1])).toEqual({ rank: 1, of: list.length });
+    expect(rarityRank(p, getCountry('gbr')!)).toBeNull();
+    expect(POINTS_LADDER.slice(0, 3)).toEqual([100, 60, 36]);
   });
 
   it('checks prompts against the data', () => {
