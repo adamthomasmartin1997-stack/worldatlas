@@ -12,7 +12,7 @@ import { SPORT } from '../data/sport';
 import { fameOf } from './difficulty';
 import { dayKey } from './daily';
 
-export const PROMPTS_PER_GAME = 5;
+export const PROMPTS_PER_GAME = 7;
 export const MAX_POINTS = 100;
 /** Each step down from the least-known answer keeps this share of the points: 100, 60, 36, 22, 13… */
 const DECAY = 0.6;
@@ -128,7 +128,7 @@ export function seeded(seed: string) {
   };
 }
 
-/** Five prompts of five different kinds, picked by the seed. */
+/** Seven prompts of seven different kinds, picked by the seed. */
 export function promptsFor(seed: string): Prompt[] {
   const rand = seeded(seed);
   const pool = [...ALL_PROMPTS];

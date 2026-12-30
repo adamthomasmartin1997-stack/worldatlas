@@ -13,7 +13,7 @@ describe('Off the map', () => {
     expect(new Set(ALL_PROMPTS.map((p) => p.id)).size).toBe(ALL_PROMPTS.length);
   });
 
-  it('deals the same five prompts of different kinds for everyone on a day', () => {
+  it('deals the same seven prompts of different kinds for everyone on a day', () => {
     const a = promptsFor(dailySeed(new Date(2026, 11, 28))), b = promptsFor(dailySeed(new Date(2026, 11, 28)));
     expect(a.map((p) => p.id)).toEqual(b.map((p) => p.id));
     expect(a).toHaveLength(PROMPTS_PER_GAME);
@@ -38,8 +38,8 @@ describe('Off the map', () => {
   });
 
   it('shares points without the answers', () => {
-    const text = shareText([100, 0, 13, 60, 1], '2026-12-28', 'https://example.org');
-    expect(text).toContain('Total 174 of 500');
+    const text = shareText([100, 0, 13, 60, 1, 0, 0], '2026-12-28', 'https://example.org');
+    expect(text).toContain('Total 174 of 700');
     expect(text).not.toMatch(/France|Mali/);
   });
 });

@@ -15,7 +15,7 @@ import {
 const EMPTY: SavedGame = { answers: [], wrong: [], startedAt: null };
 
 /**
- * Off the map: five prompts, one country each. Anything that fits scores, but only the least-known
+ * Off the map: seven prompts, one country each. Anything that fits scores, but only the least-known
  * fitting country is worth 100. Each prompt has a 30-second clock and three lives: a guess that
  * doesn't fit costs a life, and running out of either scores 0. The clock only runs while a prompt
  * is showing, so there's time to read each result. The daily game is the same for everyone and can
@@ -44,7 +44,8 @@ export function OffTheMap() {
   const misses = wrong[i] ?? [];
   const lives = LIVES - misses.length;
   const left = running ? Math.max(0, Math.ceil(SECONDS_PER_PROMPT - (now - startedAt) / 1000)) : SECONDS_PER_PROMPT;
-  const bestKey = practice ? 'off-the-map-practice' : 'off-the-map';
+  // '-7': games of seven prompts, kept apart from the first five-prompt version's bests.
+  const bestKey = practice ? 'off-the-map-7-practice' : 'off-the-map-7';
   const best = getBest(bestKey);
 
   const update = (next: SavedGame) => {
@@ -97,7 +98,7 @@ export function OffTheMap() {
       </PageHeader>
       <div className="container play-body">
         <div className="segmented" role="group" aria-label="Game">
-          <button className={!practice ? 'on' : ''} aria-pressed={!practice} onClick={() => switchMode(false)}>Today's five</button>
+          <button className={!practice ? 'on' : ''} aria-pressed={!practice} onClick={() => switchMode(false)}>Today's seven</button>
           <button className={practice ? 'on' : ''} aria-pressed={practice} onClick={() => switchMode(true)}>Practice</button>
         </div>
 
@@ -108,7 +109,7 @@ export function OffTheMap() {
           {!done && !running && (
             <div className="ls-start">
               <p>{i === 0
-                ? `Five prompts. Each one gets ${SECONDS_PER_PROMPT} seconds and ${LIVES} lives, and the clock starts when you do.`
+                ? `Seven prompts. Each one gets ${SECONDS_PER_PROMPT} seconds and ${LIVES} lives, and the clock starts when you do.`
                 : `Prompt ${i + 1} is ready. The clock starts when you press the button.`}</p>
               <button className="btn btn-primary" onClick={start}><Play size={18} aria-hidden="true" /> {i === 0 ? 'Start' : 'Next prompt'}</button>
             </div>
@@ -136,7 +137,7 @@ export function OffTheMap() {
           {done && (
             <div className="ls-final" aria-live="polite">
               <h2>You scored <span className="pen">{total}</span> of {PROMPTS_PER_GAME * MAX_POINTS}</h2>
-              <p className="muted">{best != null && best > total ? `Your best is ${best}.` : 'Your best so far.'} A perfect game means finding the single least-known answer five times.</p>
+              <p className="muted">{best != null && best > total ? `Your best is ${best}.` : 'Your best so far.'} A perfect game means finding the single least-known answer every time.</p>
               <div className="quiz-actions">
                 {practice
                   ? <button className="btn btn-primary" onClick={newPractice}><Shuffle size={18} aria-hidden="true" /> New prompts</button>
