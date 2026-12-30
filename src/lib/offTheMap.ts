@@ -146,13 +146,20 @@ export const dailySeed = (d = new Date()) => `off-the-map-${dayKey(d)}`;
 // ---- Saved daily games ------------------------------------------------------------------------
 
 const KEY = 'ww-off-the-map.v1';
-/** The countries picked so far today, one per prompt (cca3), in order. */
-export interface SavedGame { answers: string[] }
+export const SECONDS_PER_PROMPT = 30;
+export const LIVES = 3;
+
+/**
+ * Today's game so far. answers: one per finished prompt, in order (cca3, or null when the time or
+ * the lives ran out). wrong: the guesses that didn't fit, per prompt. startedAt: when the current
+ * prompt's clock started (ms), so reloading the page doesn't reset it.
+ */
+export interface SavedGame { answers: (string | null)[]; wrong?: string[][]; startedAt?: number | null }
 
 function readAll(): Record<string, SavedGame> {
   try { return JSON.parse(localStorage.getItem(KEY) ?? '{}'); } catch { return {}; }
 }
-export const readGame = (day = dayKey()): SavedGame => readAll()[day] ?? { answers: [] };
+export const readGame = (day = dayKey()): SavedGame => readAll()[day] ?? { answers: [], wrong: [], startedAt: null };
 export function saveGame(game: SavedGame, day = dayKey()) {
   const all = readAll();
   all[day] = game;

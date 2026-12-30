@@ -5,7 +5,7 @@ import { COUNTRIES, countryPath, type Country } from '../data/countries';
 import { normalize } from '../lib/answers';
 
 /** Accessible combobox for finding a country — the keyboard/screen-reader route into every map. */
-export function CountrySearch({ label = 'Search countries', placeholder = 'Search a country, e.g. France', onPick }: { label?: string; placeholder?: string; onPick?: (c: Country) => void }) {
+export function CountrySearch({ label = 'Search countries', placeholder = 'Search a country, e.g. France', onPick, autoFocus }: { label?: string; placeholder?: string; onPick?: (c: Country) => void; autoFocus?: boolean }) {
   const id = useId();
   const navigate = useNavigate();
   const [q, setQ] = useState('');
@@ -45,6 +45,7 @@ export function CountrySearch({ label = 'Search countries', placeholder = 'Searc
           placeholder={placeholder}
           value={q}
           autoComplete="off"
+          autoFocus={autoFocus}
           onChange={(e) => { setQ(e.target.value); setActive(0); setOpen(true); }}
           onBlur={() => setTimeout(() => setOpen(false), 150)}
           onKeyDown={(e) => {
